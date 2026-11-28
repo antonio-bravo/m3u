@@ -1,18 +1,17 @@
 #EXTM3U x-tvg-url=""
 
-#EXTINF:-1 tvg-name="Real Betis vs Rayo Vallecano --- CH 1" tvg-logo="https://pbs.twimg.com/profile_images/2101254000578277376/h8YfIsY3_400x400.jpg" group-title="AK47Sports - Eventos España",Real Betis vs Rayo Vallecano --- CH 1
-http://193.47.62.41/hls/R777AAAAA.m3u8
+#EXTINF:-1 tvg-name="Real Madrid vs Alaves --- CH 2" tvg-logo="https://pbs.twimg.com/profile_images/2101254000578277376/h8YfIsY3_400x400.jpg" group-title="AK47Sports - Eventos España",Real Madrid vs Alaves --- CH 2
+https://www.rtmpcdn.com/live/4de70e10-c44a-4132-93c0-e7aa14417695.m3u8
 
-#EXTINF:-1 tvg-name="Real Betis vs Rayo Vallecano --- CH 2" tvg-logo="https://pbs.twimg.com/profile_images/2101254000578277376/h8YfIsY3_400x400.jpg" group-title="AK47Sports - Eventos España",Real Betis vs Rayo Vallecano --- CH 2
-https://www.rtmpcdn.com/live/eada5324-7862-4fa0-990f-3d1d1e2392c7.m3u8
+#EXTINF:-1 tvg-name="Palmeiras vs Estudiantes LP --- CH 1" tvg-logo="https://pbs.twimg.com/profile_images/1611125838963003393/RbmZeotm_400x400.jpg" group-title="AK47Sports - Eventos España",Palmeiras vs Estudiantes LP --- CH 1
+http://193.47.62.41/hls/CTTTA.m3u8
 
-#EXTINF:-1 tvg-name="Las Palmas vs Andorra" tvg-logo="https://pbs.twimg.com/profile_images/2120097007951917056/NFB9obas_400x400.jpg" group-title="AK47Sports - Eventos España",Las Palmas vs Andorra
-http://193.47.62.41/hls/SASASAA.m3u8
+#EXTINF:-1 tvg-name="Palmeiras vs Estudiantes LP --- CH 2" tvg-logo="https://pbs.twimg.com/profile_images/1611125838963003393/RbmZeotm_400x400.jpg" group-title="AK47Sports - Eventos España",Palmeiras vs Estudiantes LP --- CH 2
+https://www.rtmpcdn.com/live/67f42190-d55f-40cf-911e-5e69c1b5b5c4.m3u8
 
-#EXTINF:-1 tvg-name="[DRM] ENG | Real Betis Vs Rayo Vallecano" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247698_53004_RB_RVL_FC-Web.png" group-title="AK47Sports - Eventos España",[DRM] ENG | Real Betis Vs Rayo Vallecano
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|{"keys":[{"k":"jxqdeqqniiktjrd9ecyw0g","kid":"v7rorxcmmpy1cnnpb_b2bq","kty":"oct"}],"type":"temporary"}
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"{"keys"":"[{"k":"jxqdeqqniiktjrd9ecyw0g","kid":"v7rorxcmmpy1cnnpb_b2bq","kty":"oct"}],"type":"temporary"}"}}}
-https://in-mc-flive.fancode.com/out/v1/ap-south-1/4247698_english_924643/ad-drm-h264/master.mpd
+#EXTINF:-1 tvg-name="Barcelona SC vs Aucas" tvg-logo="https://pbs.twimg.com/profile_images/2018798676844453888/qC9fH20A_400x400.jpg" group-title="AK47Sports - Eventos España",Barcelona SC vs Aucas
+http://193.47.62.41/hls/FUUUQQQQQ.m3u8
+
+#EXTINF:-1 tvg-name="Valladolid vs Real Sociedad B" tvg-logo="https://pbs.twimg.com/profile_images/2120097007951917056/NFB9obas_400x400.jpg" group-title="AK47Sports - Eventos España",Valladolid vs Real Sociedad B
+http://193.47.62.41/hls/CTTT.m3u8
 
