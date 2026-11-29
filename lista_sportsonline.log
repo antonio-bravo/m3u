@@ -1,11 +1,5 @@
-2026-11-29 17:45:07,963 [INFO] URL de programacion detectada en HTML: https://sportsonline.st/prog.txt
-2026-11-29 17:45:08,053 [INFO] Eventos encontrados en prog.txt: 118
-2026-11-29 17:45:08,054 [INFO] Descargando canales 24/7 desde https://sporrtsonline.top/247.txt...
-2026-11-29 17:45:16,060 [WARNING] Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ConnectTimeoutError(<HTTPSConnection(host='sporrtsonline.top', port=443) at 0x10a8979d0>, 'Connection to sporrtsonline.top timed out. (connect timeout=8)')': /247.txt
-2026-11-29 17:45:25,071 [WARNING] Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ConnectTimeoutError(<HTTPSConnection(host='sporrtsonline.top', port=443) at 0x10a896ad0>, 'Connection to sporrtsonline.top timed out. (connect timeout=8)')': /247.txt
-2026-11-29 17:45:33,078 [WARNING] No se pudo obtener 24/7 desde https://sporrtsonline.top/247.txt: HTTPSConnectionPool(host='sporrtsonline.top', port=443): Max retries exceeded with url: /247.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='sporrtsonline.top', port=443) at 0x10a897b10>, 'Connection to sporrtsonline.top timed out. (connect timeout=8)'))
-2026-11-29 17:45:33,078 [INFO] Descargando canales 24/7 desde https://sporrtsonline.top//247.txt...
-2026-11-29 17:45:41,081 [WARNING] Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ConnectTimeoutError(<HTTPSConnection(host='sporrtsonline.top', port=443) at 0x10a897c50>, 'Connection to sporrtsonline.top timed out. (connect timeout=8)')': /247.txt
-2026-11-29 17:45:50,088 [WARNING] Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'ConnectTimeoutError(<HTTPSConnection(host='sporrtsonline.top', port=443) at 0x10a897ed0>, 'Connection to sporrtsonline.top timed out. (connect timeout=8)')': /247.txt
-2026-11-29 17:45:58,095 [WARNING] No se pudo obtener 24/7 desde https://sporrtsonline.top//247.txt: HTTPSConnectionPool(host='sporrtsonline.top', port=443): Max retries exceeded with url: /247.txt (Caused by ConnectTimeoutError(<HTTPSConnection(host='sporrtsonline.top', port=443) at 0x10a9fc050>, 'Connection to sporrtsonline.top timed out. (connect timeout=8)'))
-2026-11-29 17:45:58,098 [INFO] Generado lista_sportsonline.m3u con 118 eventos y 0 canales 24/7
+2026-11-29 16:50:17,158 [INFO] URL de programacion detectada en HTML: https://sportsonline.st/prog.txt
+2026-11-29 16:50:17,641 [INFO] Eventos encontrados en prog.txt: 118
+2026-11-29 16:50:17,641 [INFO] Descargando canales 24/7 desde https://sporrtsonline.top/247.txt...
+2026-11-29 16:50:18,150 [INFO] Canales 24/7 obtenidos: 9
+2026-11-29 16:50:18,150 [INFO] Generado lista_sportsonline.m3u con 118 eventos y 9 canales 24/7
