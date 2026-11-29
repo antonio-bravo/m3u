@@ -579,10 +579,40 @@ if HAS_FASTAPI:
             document.getElementById('tokenModal').style.display = 'none';
         }}
 
-        function copyToClipboard(elementId, msg) {{
+        async function copyToClipboard(elementId, msg) {{
             const text = document.getElementById(elementId).innerText;
-            navigator.clipboard.writeText(text);
-            alert(msg);
+            try {{
+                if (navigator.clipboard && window.isSecureContext) {{
+                    await navigator.clipboard.writeText(text);
+                    alert(msg);
+                    return;
+                }}
+            }} catch (err) {{
+                // Fallback a execCommand si falla la API Clipboard
+            }}
+
+            const textarea = document.createElement('textarea');
+            textarea.value = text;
+            textarea.setAttribute('readonly', '');
+            textarea.style.position = 'fixed';
+            textarea.style.top = '0';
+            textarea.style.left = '-9999px';
+            document.body.appendChild(textarea);
+            textarea.focus();
+            textarea.select();
+
+            try {{
+                const ok = document.execCommand('copy');
+                if (ok) {{
+                    alert(msg);
+                }} else {{
+                    alert('No se pudo copiar al portapapeles.');
+                }}
+            }} catch (err) {{
+                alert('Error al copiar: ' + err);
+            }} finally {{
+                document.body.removeChild(textarea);
+            }}
         }}
 
         render(channels);
