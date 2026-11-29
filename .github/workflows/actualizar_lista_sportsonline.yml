@@ -1,0 +1,38 @@
+name: Actualizar Lista SportsOnline
+
+on:
+  schedule:
+    - cron: '29 * * * *'  # Ejecutar cada hora (minuto 29)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+
+    steps:
+      - name: Checkout repositorio
+        uses: actions/checkout@v7
+
+      - name: Set up Python
+        uses: actions/setup-python@v7
+        with:
+          python-version: '3.x'
+
+      - name: Instalar dependencias
+        run: |
+          python -m pip install --upgrade pip
+          pip install requests
+
+      - name: Run update script
+        run: python script_lista_sportsonline.py
+
+      - name: Verificar y Subir cambios
+        uses: ./.github/actions/commit-and-push
+        with:
+          files: lista_sportsonline.m3u lista_sportsonline.log
+          commit_message: "Update SportsOnline: ${{ github.run_id }}-${{ github.run_attempt }}"
