@@ -1,7 +1,7 @@
 #EXTM3U
-# IPFS Acestream Channels - 2026-11-30 08:09:03
-# Total Channels: 28
-# Generated: 2026-11-30T08:00:04Z
+# IPFS Acestream Channels - 2026-11-30 21:23:21
+# Total Channels: 26
+# Generated: 2026-11-30T21:00:04Z
 
 # -------- BALONCESTO --------
 #EXTINF:-1 tvg-id="DAZN Baloncesto" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2025/12/dazn-baloncesto-movistar-plus.png" group-title="BALONCESTO",DAZN Baloncesto 720p *
@@ -19,6 +19,9 @@ http://127.0.0.1:6878/ace/getstream?id=44ec6bd666d3e040b20aa38368767fdf6da66bdb
 #EXTINF:-1 tvg-id="DAZN Baloncesto 2" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2025/12/dazn-baloncesto-movistar-plus.png" group-title="BALONCESTO",DAZN Baloncesto 2 720p *
 http://127.0.0.1:6878/ace/getstream?id=add01077678e4ad3ddb9df802db926573f3ca089
 
+#EXTINF:-1 tvg-id="DAZN Baloncesto 2" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2025/12/dazn-baloncesto-movistar-plus.png" group-title="BALONCESTO",DAZN Baloncesto 2 1080p **
+http://127.0.0.1:6878/ace/getstream?id=540bb3f674abcbda804bcdfe6b92ff2f93e8ca45
+
 #EXTINF:-1 tvg-id="DAZN Baloncesto 3" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2025/12/dazn-baloncesto-movistar-plus.png" group-title="BALONCESTO",DAZN Baloncesto 3 720p *
 http://127.0.0.1:6878/ace/getstream?id=bafcab6b8c64994f362e3683a096cc0d2eedaceb
 
@@ -29,16 +32,7 @@ http://127.0.0.1:6878/ace/getstream?id=2ac4c51ddfd5985249c92778c2970eb12e251173
 http://127.0.0.1:6878/ace/getstream?id=c163653b1f2640f6e540ce7eb12f5dd5cb7207f1
 
 #EXTINF:-1 tvg-id="M+ Baloncesto" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2026/04/baloncesto-movistar-plus-canales.jpg" group-title="BALONCESTO",M+ Baloncesto 1080p **
-http://127.0.0.1:6878/ace/getstream?id=233e274ba59ca4144a62a1013c49474a6b23d2e0
-
-#EXTINF:-1 tvg-id="M+ Baloncesto 2" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2026/04/baloncesto-movistar-plus-canales.jpg" group-title="BALONCESTO",M+ Baloncesto 2 1080p *
-http://127.0.0.1:6878/ace/getstream?id=d8141538ee44f1a0f441b4457111187b980a758b
-
-#EXTINF:-1 tvg-id="M+ Baloncesto 2" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2026/04/baloncesto-movistar-plus-canales.jpg" group-title="BALONCESTO",M+ Baloncesto 2 1080p **
-http://127.0.0.1:6878/ace/getstream?id=c12335cb0657295e559ecbca57b1ab720fd3d802
-
-#EXTINF:-1 tvg-id="" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2026/04/baloncesto-movistar-plus-canales.jpg" group-title="BALONCESTO",M+ Baloncesto 3 1080p *
-http://127.0.0.1:6878/ace/getstream?id=38baf312943a30256ffcb1a604e43939555aff9f
+http://127.0.0.1:6878/ace/getstream?id=a392f5187d4af5959d7eed5653e6d167cea32708
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2026/04/baloncesto-movistar-plus-canales.jpg" group-title="BALONCESTO",M+ Baloncesto 3 1080p **
 http://127.0.0.1:6878/ace/getstream?id=1a03d0a200849796398f508e950d3c3a41c59f4d
@@ -46,11 +40,14 @@ http://127.0.0.1:6878/ace/getstream?id=1a03d0a200849796398f508e950d3c3a41c59f4d
 #EXTINF:-1 tvg-id="" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2026/04/baloncesto-movistar-plus-canales.jpg" group-title="BALONCESTO",M+ Baloncesto 4 1080p *
 http://127.0.0.1:6878/ace/getstream?id=fdde7f38688aaf033eb05388915afc65b07db1d6
 
+#EXTINF:-1 tvg-id="" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2026/04/baloncesto-movistar-plus-canales.jpg" group-title="BALONCESTO",M+ Baloncesto 4 1080p **
+http://127.0.0.1:6878/ace/getstream?id=6a9da101b68835b428cb08c2c42efb69da656eb8
+
 #EXTINF:-1 tvg-id="" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2026/04/baloncesto-movistar-plus-canales.jpg" group-title="BALONCESTO",M+ Baloncesto 5 1080p *
 http://127.0.0.1:6878/ace/getstream?id=604c09ed995f81adc86c32631517394f9efb1bbf
 
 #EXTINF:-1 tvg-id="" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2026/04/baloncesto-movistar-plus-canales.jpg" group-title="BALONCESTO",M+ Baloncesto 5 1080p **
-http://127.0.0.1:6878/ace/getstream?id=443e47cd5c08a249b707e6c1fcddd20257e0daae
+http://127.0.0.1:6878/ace/getstream?id=194fe19cb8bc0e6e93af9d47105bb163827a0124
 
 # -------- HYPERMOTION --------
 #EXTINF:-1 tvg-id="LaLiga TV Hypermotion HD" tvg-logo="https://i.ibb.co/CBdGc9f/hypermotion1.png" group-title="HYPERMOTION",LaLiga TV Hypermotion 720p *
@@ -58,9 +55,6 @@ http://127.0.0.1:6878/ace/getstream?id=5226f51965d8321d09b2ec76584b0db88879e155
 
 #EXTINF:-1 tvg-id="LaLiga TV Hypermotion HD" tvg-logo="https://i.ibb.co/CBdGc9f/hypermotion1.png" group-title="HYPERMOTION",LaLiga TV Hypermotion 1080p *
 http://127.0.0.1:6878/ace/getstream?id=19e2061cfd1f523e45263d16cf824f2bda4ca22f
-
-#EXTINF:-1 tvg-id="LaLiga TV Hypermotion HD" tvg-logo="https://i.ibb.co/CBdGc9f/hypermotion1.png" group-title="HYPERMOTION",LaLiga TV Hypermotion 1080p **
-http://127.0.0.1:6878/ace/getstream?id=97e7683753979a441b4c88d2fbf085fa0d6d29f4
 
 #EXTINF:-1 tvg-id="LaLiga TV Hypermotion 2" tvg-logo="https://i.ibb.co/8K0VrQV/hypermotion2.png" group-title="HYPERMOTION",LaLiga TV Hypermotion 2 720p *
 http://127.0.0.1:6878/ace/getstream?id=422afb32da823e83fcca5702f907628423da8286
