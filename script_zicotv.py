@@ -22,7 +22,8 @@ except ImportError:
 
 BASE_URLS = [
     'https://bp.zicotv.cc',
-    'https://zicotv.cc'
+    'https://zicotv.cc',
+    'https://zicotv.gcorecdn.com'
 ]
 
 OUTPUT_M3U = 'lista_zicotv.m3u'
