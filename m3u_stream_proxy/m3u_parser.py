@@ -102,7 +102,9 @@ def parse_m3u_lines(lines: Generator[str, None, None], source_id: str = "") -> G
                 "acestream_id": None,
                 "stream_type": "direct",
                 "license_type": None,
-                "license_key": None
+                "license_key": None,
+                "http_referer": None,
+                "http_user_agent": None
             }
 
             meta_part, title_part = split_extinf_line(line)
@@ -164,8 +166,17 @@ def parse_m3u_lines(lines: Generator[str, None, None], source_id: str = "") -> G
             if current_channel is not None:
                 current_channel["license_key"] = line.split("=", 1)[1].strip()
 
+        elif line.startswith("#EXTVLCOPT:"):
+            if current_channel is not None:
+                opt = line[11:].strip()
+                opt_low = opt.lower()
+                if opt_low.startswith("http-referrer=") or opt_low.startswith("http-referer="):
+                    current_channel["http_referer"] = opt.split("=", 1)[1].strip()
+                elif opt_low.startswith("http-user-agent="):
+                    current_channel["http_user_agent"] = opt.split("=", 1)[1].strip()
+
         elif line.startswith("#"):
-            # Otras directivas M3U (#EXTM3U, #EXTVLCOPT, etc.)
+            # Otras directivas M3U (#EXTM3U, etc.)
             continue
         else:
             # Es una línea de URL

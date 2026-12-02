@@ -1072,7 +1072,14 @@ async def get_channel_live_m3u8(
         return RedirectResponse(url=clean_target)
 
     buf_offset = offset if offset is not None else manager.settings.get("buffer_offset_seconds", 16.0)
-    return await proxy_m3u8_manifest(target_url, request_base_url=base_url, buffer_offset=buf_offset, stream_id=channel_id)
+    return await proxy_m3u8_manifest(
+        target_url,
+        request_base_url=base_url,
+        buffer_offset=buf_offset,
+        custom_ref=ch.get("http_referer"),
+        custom_ua=ch.get("http_user_agent"),
+        stream_id=channel_id,
+    )
 
 
 @app.get("/live/{channel_id}.ts")
