@@ -1,6 +1,6 @@
-2026-12-02 22:07:35,250 [INFO] Semillas descubiertas dinamicamente (6): ['https://www.fctv33go.skin', 'https://www.fctv33hd.host', 'https://www.fctv33hd.club', 'http://rbtv77.com', 'http://superabbit77.com', 'https://superabbit77.com']
-2026-12-02 22:07:35,593 [INFO] SITE_BASE resuelto dinamicamente (score 3) desde semilla 'https://www.fctv33hd.host': https://www.fctv33go.skin
-2026-12-02 22:07:36,076 [INFO] Plantilla de ruta de partidos descubierta dinamicamente desde JS: '/football/:leagueLink([^/]+)-match-:matchId/:teamLink([^/]+)-:matchDateMMYYYY([^/]+)/:tabType.html'
-2026-12-02 22:07:36,076 [INFO] DATA_HOSTS extraidos dinamicamente desde JS (2): ['https://apis-data10.tcpwe138stya.ru', 'https://apis-data-defra10.tcpwe138stya.ru']
-2026-12-02 22:07:36,790 [INFO] OK https://apis-data10.tcpwe138stya.ru: 199 partidos recibidos
-2026-12-02 22:07:36,794 [INFO] Generado lista_rbtv_futbol.m3u con 196 partidos de futbol (SITE_BASE: https://www.fctv33go.skin)
+2026-12-03 21:51:39,698 [INFO] Semillas descubiertas dinamicamente (6): ['https://www.fctv33go.skin', 'https://www.fctv33hd.host', 'https://www.fctv33hd.club', 'http://rbtv77.com', 'http://superabbit77.com', 'https://superabbit77.com']
+2026-12-03 21:51:40,427 [INFO] SITE_BASE resuelto dinamicamente (score 3) desde semilla 'https://www.fctv33go.skin': https://www.fctv33go.quest
+2026-12-03 21:51:40,776 [INFO] Plantilla de ruta de partidos descubierta dinamicamente desde JS: '/football/:leagueLink([^/]+)-match-:matchId/:teamLink([^/]+)-:matchDateMMYYYY([^/]+)/:tabType.html'
+2026-12-03 21:51:40,776 [INFO] DATA_HOSTS extraidos dinamicamente desde JS (2): ['https://apis-data10.tcpwe138stya.ru', 'https://apis-data-defra10.tcpwe138stya.ru']
+2026-12-03 21:51:41,404 [INFO] OK https://apis-data10.tcpwe138stya.ru: 194 partidos recibidos
+2026-12-03 21:51:41,408 [INFO] Generado lista_rbtv_futbol.m3u con 194 partidos de futbol (SITE_BASE: https://www.fctv33go.quest)
