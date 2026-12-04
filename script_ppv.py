@@ -176,7 +176,20 @@ def recolectar_candidatos(categorias, logos_dict):
     return candidatos
 
 
-def resolver_m3u8_playwright(candidatos, max_wait_ms=12000):
+def _launch_chromium(p):
+    """Lanza Chromium completo (--headless=new via channel='chromium') con fallback."""
+    launch_args = [
+        "--disable-blink-features=AutomationControlled",
+        "--no-sandbox",
+        "--disable-dev-shm-usage",
+    ]
+    try:
+        return p.chromium.launch(channel="chromium", headless=True, args=launch_args)
+    except Exception:
+        return p.chromium.launch(headless=True, args=launch_args)
+
+
+def resolver_m3u8_playwright(candidatos, max_wait_ms=20000):
     """
     Abre cada embed en Playwright (Chromium headless) bloqueando anuncios/imágenes
     para interceptar la petición .m3u8 real.
@@ -186,15 +199,20 @@ def resolver_m3u8_playwright(candidatos, max_wait_ms=12000):
         return resueltos
 
     with sync_playwright() as p:
-        browser = p.chromium.launch(
-            headless=True,
-            args=[
-                "--disable-blink-features=AutomationControlled",
-                "--no-sandbox",
-                "--disable-dev-shm-usage",
-            ],
+        browser = _launch_chromium(p)
+
+        # Obtener el User-Agent nativo del navegador para evitar inconsistencias
+        # entre OS/plataforma (Linux en GitHub Actions) y cabeceras Sec-CH-UA.
+        probe_ctx = browser.new_context()
+        native_ua = probe_ctx.new_page().evaluate("navigator.userAgent")
+        probe_ctx.close()
+        clean_ua = native_ua.replace("HeadlessChrome/", "Chrome/")
+
+        context = browser.new_context(
+            user_agent=clean_ua,
+            viewport={"width": 1280, "height": 720},
+            locale="en-US",
         )
-        context = browser.new_context(user_agent=USER_AGENT)
         context.add_init_script(
             'Object.defineProperty(navigator, "webdriver", {get: () => undefined})'
         )
@@ -204,7 +222,7 @@ def resolver_m3u8_playwright(candidatos, max_wait_ms=12000):
             url_low = req.url.lower()
             if any(ad in url_low for ad in AD_DOMAINS):
                 return route.abort()
-            if req.resource_type in ("image", "stylesheet", "font"):
+            if req.resource_type in ("image", "font"):
                 return route.abort()
             return route.continue_()
 
@@ -216,19 +234,31 @@ def resolver_m3u8_playwright(candidatos, max_wait_ms=12000):
             parsed = urlparse(iframe_url)
             embed_origin = f"{parsed.scheme}://{parsed.netloc}"
             m3u8_found = []
+            diag_errors = []
+            goto_status = None
 
             def on_request(req):
-                if ".m3u8" in req.url and not m3u8_found:
+                if ".m3u8" in req.url.lower() and not m3u8_found:
                     m3u8_found.append(req.url)
 
+            def on_response(resp):
+                if resp.status >= 400 and (parsed.netloc in resp.url or "/fetch" in resp.url):
+                    diag_errors.append(f"{resp.status} {resp.url}")
+
+            def on_pageerror(err):
+                diag_errors.append(f"JS:{str(err)[:80]}")
+
             page.on("request", on_request)
+            page.on("response", on_response)
+            page.on("pageerror", on_pageerror)
             try:
-                page.goto(
+                resp = page.goto(
                     iframe_url,
                     referer=DEFAULT_REFERER,
                     wait_until="domcontentloaded",
-                    timeout=18000,
+                    timeout=25000,
                 )
+                goto_status = resp.status if resp else None
                 elapsed = 0
                 clicked = False
                 while not m3u8_found and elapsed < max_wait_ms:
@@ -244,6 +274,8 @@ def resolver_m3u8_playwright(candidatos, max_wait_ms=12000):
                 print(f"  ✗ [{idx}/{len(candidatos)}] {item['name']}: {e}")
             finally:
                 page.remove_listener("request", on_request)
+                page.remove_listener("response", on_response)
+                page.remove_listener("pageerror", on_pageerror)
 
             if m3u8_found:
                 stream_url = m3u8_found[0]
@@ -255,7 +287,16 @@ def resolver_m3u8_playwright(candidatos, max_wait_ms=12000):
                     "origin": embed_origin,
                 })
             else:
-                print(f"  - [{idx}/{len(candidatos)}] Sin .m3u8: {item['name']}")
+                try:
+                    title = page.title()
+                except Exception:
+                    title = ""
+                diag = f"status={goto_status}"
+                if title:
+                    diag += f", title={title!r}"
+                if diag_errors:
+                    diag += f", errors={diag_errors[:3]}"
+                print(f"  - [{idx}/{len(candidatos)}] Sin .m3u8: {item['name']} ({diag})")
 
             # Pausa breve para reducir riesgo de rate-limit
             time.sleep(0.6)
