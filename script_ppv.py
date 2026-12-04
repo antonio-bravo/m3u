@@ -161,10 +161,8 @@ def recolectar_candidatos(categorias, logos_dict):
             if iframe and sid and sid not in vistos:
                 vistos.add(sid)
                 display_name = name
-                if tag and tag.lower() not in name.lower():
+                if not always_live and tag and tag.lower() not in name.lower():
                     display_name = f"{name} ({tag})"
-                if source_tag and "24/7" not in source_tag:
-                    display_name = f"{display_name} [{source_tag}]"
 
                 candidatos.append({
                     "id": sid,
@@ -227,7 +225,6 @@ def resolver_m3u8_playwright(candidatos, max_wait_ms=20000):
             return route.continue_()
 
         context.route("**/*", route_handler)
-        page = context.new_page()
 
         for idx, item in enumerate(candidatos, 1):
             iframe_url = item["iframe"]
@@ -236,9 +233,11 @@ def resolver_m3u8_playwright(candidatos, max_wait_ms=20000):
             m3u8_found = []
             diag_errors = []
             goto_status = None
+            page = context.new_page()
 
             def on_request(req):
-                if ".m3u8" in req.url.lower() and not m3u8_found:
+                url_low = req.url.lower()
+                if ".m3u8" in url_low and "mono.ts.m3u8" not in url_low and not m3u8_found:
                     m3u8_found.append(req.url)
 
             def on_response(resp):
@@ -273,9 +272,11 @@ def resolver_m3u8_playwright(candidatos, max_wait_ms=20000):
             except Exception as e:
                 print(f"  ✗ [{idx}/{len(candidatos)}] {item['name']}: {e}")
             finally:
-                page.remove_listener("request", on_request)
-                page.remove_listener("response", on_response)
-                page.remove_listener("pageerror", on_pageerror)
+                try:
+                    title = page.title() if not m3u8_found else ""
+                except Exception:
+                    title = ""
+                page.close()
 
             if m3u8_found:
                 stream_url = m3u8_found[0]
@@ -287,10 +288,6 @@ def resolver_m3u8_playwright(candidatos, max_wait_ms=20000):
                     "origin": embed_origin,
                 })
             else:
-                try:
-                    title = page.title()
-                except Exception:
-                    title = ""
                 diag = f"status={goto_status}"
                 if title:
                     diag += f", title={title!r}"
@@ -332,7 +329,6 @@ def generar_lista_m3u(canales, archivo_salida=OUTPUT_M3U):
         )
         lines.append(f'#EXTVLCOPT:http-referrer={c["referer"]}')
         lines.append(f'#EXTVLCOPT:http-origin={c["origin"]}')
-        lines.append(f"#EXTVLCOPT:http-user-agent={USER_AGENT}")
         lines.append(c["url"])
 
     with open(archivo_salida, "w", encoding="utf-8") as f:
