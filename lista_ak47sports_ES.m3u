@@ -1,2 +1,21 @@
 #EXTM3U x-tvg-url=""
 
+#EXTINF:-1 tvg-name="Tenerife vs Eldense" tvg-logo="https://pbs.twimg.com/profile_images/2120097007951917056/NFB9obas_400x400.jpg" group-title="AK47Sports - Eventos España",Tenerife vs Eldense
+http://193.47.62.41/hls/GRRR.m3u8
+
+#EXTINF:-1 tvg-name="Villarreal vs Real Sociedad --- CH 1" tvg-logo="https://pbs.twimg.com/profile_images/2120101039265214464/-Ral76vm.jpg" group-title="AK47Sports - Eventos España",Villarreal vs Real Sociedad --- CH 1
+http://193.47.62.41/hls/GNNNAAAAA.m3u8
+
+#EXTINF:-1 tvg-name="Villarreal vs Real Sociedad --- CH 2" tvg-logo="https://pbs.twimg.com/profile_images/2120101039265214464/-Ral76vm.jpg" group-title="AK47Sports - Eventos España",Villarreal vs Real Sociedad --- CH 2
+https://live01-cn-ali.kdptepw.cn/live/18623115_tsc.m3u8
+
+#EXTINF:-1 tvg-name="Andorra vs Real Oviedo" tvg-logo="https://pbs.twimg.com/profile_images/2120097007951917056/NFB9obas_400x400.jpg" group-title="AK47Sports - Eventos España",Andorra vs Real Oviedo
+http://193.47.62.41/hls/GNNNA.m3u8
+
+#EXTINF:-1 tvg-name="[DRM] ENG | Villarreal Cf Vs Real Sociedad" tvg-logo="https://www.fancode.com/skillup-uploads/cms-media/4247712_53004_VIL_RS_FC-App.png" group-title="AK47Sports - Eventos España",[DRM] ENG | Villarreal Cf Vs Real Sociedad
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|{"keys":[{"k":"8h9uorlyqp2nncj5qfywpw","kid":"shtvuuh9pgirdsixb4wklq","kty":"oct"}],"type":"temporary"}
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"{"keys"":"[{"k":"8h9uorlyqp2nncj5qfywpw","kid":"shtvuuh9pgirdsixb4wklq","kty":"oct"}],"type":"temporary"}"}}}
+https://in-mc-flive.fancode.com/out/v1/ap-south-1/4247712_english_853235/ad-drm-h264/master.mpd
+
