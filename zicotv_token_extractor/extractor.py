@@ -41,6 +41,48 @@ HEADERS = {
     "Accept-Language": "es-ES,es;q=0.9,en;q=0.8",
 }
 
+PREFERRED_CDNS = [
+    "s7.zicotvhd.xyz",
+    "93.domhsd.com",
+]
+
+
+def ordered_fallback_sources(valid_sources: List[Dict]) -> List[Dict]:
+    """Devuelve las fuentes de PREFERRED_CDNS en orden de prioridad, excluyendo valid_sources[0]."""
+    primary_url = valid_sources[0].get("url", "")
+    preferred = []
+    seen_urls = {primary_url}
+    for pref in PREFERRED_CDNS:
+        pref_lower = pref.lower()
+        for source in valid_sources[1:]:
+            url = source.get("url", "")
+            hostname = (urlparse(url).hostname or "").lower()
+            if hostname == pref_lower and url not in seen_urls:
+                preferred.append(source)
+                seen_urls.add(url)
+                break
+    return preferred
+
+
+async def _is_url_available_async(client: "httpx.AsyncClient", url: str) -> bool:
+    """Comprueba si una URL de stream responde con estado HTTP < 400."""
+    try:
+        async with client.stream("GET", url, headers=HEADERS, timeout=3.0) as resp:
+            return resp.status_code < 400
+    except Exception:
+        return False
+
+
+def _is_url_available_sync(url: str) -> bool:
+    """Comprueba de forma síncrona si una URL de stream responde con estado HTTP < 400."""
+    import urllib.request
+    req = urllib.request.Request(url, headers=HEADERS, method="GET")
+    try:
+        with urllib.request.urlopen(req, timeout=3.0) as resp:
+            return resp.status < 400
+    except Exception:
+        return False
+
 # Canales fijos 24/7 de ZicoTV
 CANALES_FIJOS = {
     1: {"name": "DAZN LaLiga", "group": "Fútbol"},
@@ -225,6 +267,11 @@ class TokenExtractor:
             raise HTTPException(status_code=503, detail=f"Canal {channel_id} sin fuentes activas disponibles")
 
         chosen_source = valid_sources[0]
+        if not await _is_url_available_async(client, chosen_source["url"]):
+            for candidate in ordered_fallback_sources(valid_sources):
+                if await _is_url_available_async(client, candidate["url"]):
+                    chosen_source = candidate
+                    break
         stream_url = chosen_source["url"]
         upstream_ttl = int(data.get("ttl", 10800 if native else 1200))
         effective_ttl = min(upstream_ttl, secs)
@@ -296,6 +343,11 @@ class TokenExtractor:
             raise RuntimeError("No hay fuentes disponibles")
 
         chosen = valid_sources[0]
+        if not _is_url_available_sync(chosen["url"]):
+            for candidate in ordered_fallback_sources(valid_sources):
+                if _is_url_available_sync(candidate["url"]):
+                    chosen = candidate
+                    break
         stream_url = chosen["url"]
         parsed = urlparse(stream_url)
         params = parse_qs(parsed.query)
