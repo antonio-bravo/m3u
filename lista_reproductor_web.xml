@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='utf-8'?>
 <events>
   <event>
-    <datetime>2026-12-07 20:00</datetime>
-    <league>Liga de Argentina</league>
-    <teams>Rosario Central vs Boca Juniors</teams>
+    <datetime>2026-12-08 12:30</datetime>
+    <league>Serie A</league>
+    <teams>Venezia vs Sassuolo</teams>
     <channels>
       <channel>
         <channel_name>Capo Deportes 2</channel_name>
@@ -11,93 +11,174 @@
         <url>https://pirlotv.la/capo-deportes-2.php</url>
       </channel>
       <channel>
-        <channel_name>Canal 35</channel_name>
+        <channel_name>Canal 19</channel_name>
         <channel_id>1-2</channel_id>
-        <url>https://pirlotv.la/canal-35.php</url>
+        <url>https://pirlotv.la/canal-19.php</url>
       </channel>
       <channel>
-        <channel_name>Canal 36 (HD)</channel_name>
+        <channel_name>Canal 20 (HD)</channel_name>
         <channel_id>1-3</channel_id>
-        <url>https://pirlotv.la/canal-36.php</url>
+        <url>https://pirlotv.la/canal-20.php</url>
       </channel>
       <channel>
-        <channel_name>Canal 37 (HD)</channel_name>
+        <channel_name>Canal 21 (HD)</channel_name>
         <channel_id>1-4</channel_id>
-        <url>https://pirlotv.la/canal-37.php</url>
+        <url>https://pirlotv.la/canal-21.php</url>
       </channel>
       <channel>
-        <channel_name>Canal 38 (HD)</channel_name>
+        <channel_name>Canal 22 (HD)</channel_name>
         <channel_id>1-5</channel_id>
-        <url>https://pirlotv.la/canal-38.php</url>
+        <url>https://pirlotv.la/canal-22.php</url>
       </channel>
     </channels>
   </event>
   <event>
-    <datetime>2026-12-07 20:20</datetime>
-    <league>NFL</league>
-    <teams>Houston Texans vs Pittsburgh Steelers</teams>
+    <datetime>2026-12-08 13:15</datetime>
+    <league>AFC Champions League</league>
+    <teams>Al Hilal vs Al Ain</teams>
     <channels>
       <channel>
-        <channel_name>Capo Deportes 9</channel_name>
+        <channel_name>Canal 23 (HD)</channel_name>
         <channel_id>2-1</channel_id>
-        <url>https://pirlotv.la/capo-deportes-9.php</url>
+        <url>https://pirlotv.la/canal-23.php</url>
       </channel>
       <channel>
-        <channel_name>Canal 39</channel_name>
+        <channel_name>Canal 24 (HD)</channel_name>
         <channel_id>2-2</channel_id>
-        <url>https://pirlotv.la/canal-39.php</url>
-      </channel>
-      <channel>
-        <channel_name>Canal 40 (HD)</channel_name>
-        <channel_id>2-3</channel_id>
-        <url>https://pirlotv.la/canal-40.php</url>
-      </channel>
-      <channel>
-        <channel_name>Canal 41 (HD)</channel_name>
-        <channel_id>2-4</channel_id>
-        <url>https://pirlotv.la/canal-41.php</url>
-      </channel>
-      <channel>
-        <channel_name>Canal 42 (HD)</channel_name>
-        <channel_id>2-5</channel_id>
-        <url>https://pirlotv.la/canal-42.php</url>
+        <url>https://pirlotv.la/canal-24.php</url>
       </channel>
     </channels>
   </event>
   <event>
-    <datetime>2026-12-07 21:07</datetime>
-    <league>Liga MX</league>
-    <teams>Guadalajara Chivas vs Monterrey Rayados</teams>
+    <datetime>2026-12-08 14:45</datetime>
+    <league>Serie A</league>
+    <teams>Fiorentina vs Cagliari</teams>
+    <channels>
+      <channel>
+        <channel_name>Capo Deportes 2</channel_name>
+        <channel_id>3-1</channel_id>
+        <url>https://pirlotv.la/capo-deportes-2.php</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 25</channel_name>
+        <channel_id>3-2</channel_id>
+        <url>https://pirlotv.la/canal-25.php</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 26 (HD)</channel_name>
+        <channel_id>3-3</channel_id>
+        <url>https://pirlotv.la/canal-26.php</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 27 (HD)</channel_name>
+        <channel_id>3-4</channel_id>
+        <url>https://pirlotv.la/canal-27.php</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 28 (HD)</channel_name>
+        <channel_id>3-5</channel_id>
+        <url>https://pirlotv.la/canal-28.php</url>
+      </channel>
+    </channels>
+  </event>
+  <event>
+    <datetime>2026-12-08 15:00</datetime>
+    <league>LaLiga</league>
+    <teams>Sevilla vs Málaga</teams>
     <channels>
       <channel>
         <channel_name>Capo Deportes</channel_name>
-        <channel_id>3-1</channel_id>
+        <channel_id>4-1</channel_id>
         <url>https://pirlotv.la/capo-deportes.php</url>
       </channel>
       <channel>
         <channel_name>Canal 1</channel_name>
-        <channel_id>3-2</channel_id>
-        <url>https://pirlotv.la/eventos.php?r=aHR0cHM6Ly9jZHBsYXkubGl2ZS9saWdhbXgxLnBocA==</url>
+        <channel_id>4-2</channel_id>
+        <url>https://pirlotv.la/eventos.php?r=aHR0cHM6Ly9jZHBsYXkubGl2ZS9sYWxpZ2ExLnBocA==</url>
       </channel>
       <channel>
         <channel_name>Canal 2 (HD)</channel_name>
-        <channel_id>3-3</channel_id>
-        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9jZHBsYXkubGl2ZS9saWdhbXgyLnBocA==</url>
+        <channel_id>4-3</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9jZHBsYXkubGl2ZS9sYWxpZ2EyLnBocA==</url>
       </channel>
       <channel>
         <channel_name>Canal 3 (HD)</channel_name>
-        <channel_id>3-4</channel_id>
-        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9jZHBsYXkubGl2ZS9saWdhbXgzLnBocA==</url>
+        <channel_id>4-4</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9jZHBsYXkubGl2ZS9sYWxpZ2EzLnBocA==</url>
       </channel>
       <channel>
         <channel_name>Canal 4 (HD)</channel_name>
-        <channel_id>3-5</channel_id>
-        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9jZHBsYXkubGl2ZS9saWdhbXg0LnBocA==</url>
+        <channel_id>4-5</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9jZHBsYXkubGl2ZS9sYWxpZ2E0LnBocA==</url>
       </channel>
       <channel>
-        <channel_name>Canal 9 (HD)</channel_name>
-        <channel_id>3-6</channel_id>
-        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9jZHBsYXkubGl2ZS9saWdhbXg5LnBocA==</url>
+        <channel_name>Canal 4 (HD)</channel_name>
+        <channel_id>4-6</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9jZHBsYXkubGl2ZS9sYWxpZ2E5LnBocA==</url>
+      </channel>
+    </channels>
+  </event>
+  <event>
+    <datetime>2026-12-08 19:00</datetime>
+    <league>NBA</league>
+    <teams>Miami Heat vs Indiana Pacers</teams>
+    <channels>
+      <channel>
+        <channel_name>Capo Deportes</channel_name>
+        <channel_id>5-1</channel_id>
+        <url>https://pirlotv.la/capo-deportes.php</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 29</channel_name>
+        <channel_id>5-2</channel_id>
+        <url>https://pirlotv.la/canal-29.php</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 30 (HD)</channel_name>
+        <channel_id>5-3</channel_id>
+        <url>https://pirlotv.la/canal-30.php</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 31 (HD)</channel_name>
+        <channel_id>5-4</channel_id>
+        <url>https://pirlotv.la/canal-31.php</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 32 (HD)</channel_name>
+        <channel_id>5-5</channel_id>
+        <url>https://pirlotv.la/canal-32.php</url>
+      </channel>
+    </channels>
+  </event>
+  <event>
+    <datetime>2026-12-08 20:15</datetime>
+    <league>NFL</league>
+    <teams>Dallas Cowboys vs Seattle Seahawks</teams>
+    <channels>
+      <channel>
+        <channel_name>Capo Deportes 2</channel_name>
+        <channel_id>6-1</channel_id>
+        <url>https://pirlotv.la/capo-deportes-2.php</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 33</channel_name>
+        <channel_id>6-2</channel_id>
+        <url>https://pirlotv.la/canal-33.php</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 34 (HD)</channel_name>
+        <channel_id>6-3</channel_id>
+        <url>https://pirlotv.la/canal-34.php</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 35 (HD)</channel_name>
+        <channel_id>6-4</channel_id>
+        <url>https://pirlotv.la/canal-35.php</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 36 (HD)</channel_name>
+        <channel_id>6-5</channel_id>
+        <url>https://pirlotv.la/canal-36.php</url>
       </channel>
     </channels>
   </event>
