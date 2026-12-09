@@ -1,320 +1,164 @@
 <?xml version='1.0' encoding='utf-8'?>
 <events>
   <event>
-    <datetime>2026-12-08 15:00</datetime>
-    <league>UEFA Champions League</league>
-    <teams>Barcelona vs Manchester City</teams>
+    <datetime>2026-12-09 17:45</datetime>
+    <league>Liga B de Colombia</league>
+    <teams>Real Cartagena vs Envigado</teams>
     <channels>
       <channel>
-        <channel_name>Capo Deportes</channel_name>
+        <channel_name>Win Sports +</channel_name>
         <channel_id>1-1</channel_id>
-        <url>https://pirlotv.la/capo-deportes.php</url>
+        <url>https://pirlotv.la/en-vivo/win-sports-plus.php</url>
       </channel>
       <channel>
-        <channel_name>Canal 1</channel_name>
+        <channel_name>Canal 5</channel_name>
         <channel_id>1-2</channel_id>
-        <url>https://pirlotv.la/eventos.php?r=aHR0cHM6Ly9jZHBsYXkubGl2ZS9sYWxpZ2ExLnBocA==</url>
+        <url>https://pirlotv.la/canal-5.php</url>
       </channel>
       <channel>
-        <channel_name>Canal 2 (HD)</channel_name>
+        <channel_name>Canal 6 (HD)</channel_name>
         <channel_id>1-3</channel_id>
-        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9jZHBsYXkubGl2ZS9sYWxpZ2EyLnBocA==</url>
+        <url>https://pirlotv.la/canal-6.php</url>
       </channel>
       <channel>
-        <channel_name>Canal 3 (HD)</channel_name>
+        <channel_name>Canal 7 (HD)</channel_name>
         <channel_id>1-4</channel_id>
-        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9jZHBsYXkubGl2ZS9sYWxpZ2EzLnBocA==</url>
+        <url>https://pirlotv.la/canal-7.php</url>
       </channel>
       <channel>
-        <channel_name>Canal 4 (HD)</channel_name>
+        <channel_name>Canal 8 (HD)</channel_name>
         <channel_id>1-5</channel_id>
-        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9jZHBsYXkubGl2ZS9sYWxpZ2E0LnBocA==</url>
-      </channel>
-      <channel>
-        <channel_name>Canal 9 (HD)</channel_name>
-        <channel_id>1-6</channel_id>
-        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9jZHBsYXkubGl2ZS9sYWxpZ2E5LnBocA==</url>
+        <url>https://pirlotv.la/canal-8.php</url>
       </channel>
     </channels>
   </event>
   <event>
-    <datetime>2026-12-08 15:00</datetime>
-    <league>UEFA Champions League</league>
-    <teams>Bayern Munich vs Slavia Praga</teams>
-    <channels>
-      <channel>
-        <channel_name>Capo Deportes 2</channel_name>
-        <channel_id>2-1</channel_id>
-        <url>https://pirlotv.la/capo-deportes-2.php</url>
-      </channel>
-      <channel>
-        <channel_name>Canal 5</channel_name>
-        <channel_id>2-2</channel_id>
-        <url>https://pirlotv.la/eventos.php?r=aHR0cHM6Ly9jZHBsYXkubGl2ZS9sYWxpZ2E1LnBocA==</url>
-      </channel>
-      <channel>
-        <channel_name>Canal 6 (HD)</channel_name>
-        <channel_id>2-3</channel_id>
-        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9jZHBsYXkubGl2ZS9sYWxpZ2E2LnBocA==</url>
-      </channel>
-      <channel>
-        <channel_name>Canal 7 (HD)</channel_name>
-        <channel_id>2-4</channel_id>
-        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9jZHBsYXkubGl2ZS9sYWxpZ2E3LnBocA==</url>
-      </channel>
-      <channel>
-        <channel_name>Canal 8 (HD)</channel_name>
-        <channel_id>2-5</channel_id>
-        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9jZHBsYXkubGl2ZS9sYWxpZ2E4LnBocA==</url>
-      </channel>
-      <channel>
-        <channel_name>Canal 10 (HD)</channel_name>
-        <channel_id>2-6</channel_id>
-        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9jZHBsYXkubGl2ZS9sYWxpZ2ExMC5waHA=</url>
-      </channel>
-    </channels>
-  </event>
-  <event>
-    <datetime>2026-12-08 15:00</datetime>
-    <league>UEFA Champions League</league>
-    <teams>AS Roma vs Sporting CP</teams>
-    <channels>
-      <channel>
-        <channel_name>Capo Deportes 3</channel_name>
-        <channel_id>3-1</channel_id>
-        <url>https://pirlotv.la/capo-deportes-3.php</url>
-      </channel>
-      <channel>
-        <channel_name>Canal 1</channel_name>
-        <channel_id>3-2</channel_id>
-        <url>https://pirlotv.la/eventos.php?r=aHR0cHM6Ly9jZHBsYXkubGl2ZS9zZXJpZWExLnBocA==</url>
-      </channel>
-      <channel>
-        <channel_name>Canal 2 (HD)</channel_name>
-        <channel_id>3-3</channel_id>
-        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9jZHBsYXkubGl2ZS9zZXJpZWEyLnBocA==</url>
-      </channel>
-      <channel>
-        <channel_name>Canal 3 (HD)</channel_name>
-        <channel_id>3-4</channel_id>
-        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9jZHBsYXkubGl2ZS9zZXJpZWEzLnBocA==</url>
-      </channel>
-      <channel>
-        <channel_name>Canal 4 (HD)</channel_name>
-        <channel_id>3-5</channel_id>
-        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9jZHBsYXkubGl2ZS9zZXJpZWE0LnBocA==</url>
-      </channel>
-      <channel>
-        <channel_name>Canal 9 (HD)</channel_name>
-        <channel_id>3-6</channel_id>
-        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9jZHBsYXkubGl2ZS9zZXJpZWE5LnBocA==</url>
-      </channel>
-    </channels>
-  </event>
-  <event>
-    <datetime>2026-12-08 15:00</datetime>
-    <league>UEFA Champions League</league>
-    <teams>Napoli vs Club Brugge</teams>
-    <channels>
-      <channel>
-        <channel_name>Capo Deportes 4</channel_name>
-        <channel_id>4-1</channel_id>
-        <url>https://pirlotv.la/capo-deportes-4.php</url>
-      </channel>
-      <channel>
-        <channel_name>Canal 5</channel_name>
-        <channel_id>4-2</channel_id>
-        <url>https://pirlotv.la/eventos.php?r=aHR0cHM6Ly9jZHBsYXkubGl2ZS9zZXJpZWE1LnBocA==</url>
-      </channel>
-      <channel>
-        <channel_name>Canal 6 (HD)</channel_name>
-        <channel_id>4-3</channel_id>
-        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9jZHBsYXkubGl2ZS9zZXJpZWE2LnBocA==</url>
-      </channel>
-      <channel>
-        <channel_name>Canal 7 (HD)</channel_name>
-        <channel_id>4-4</channel_id>
-        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9jZHBsYXkubGl2ZS9zZXJpZWE3LnBocA==</url>
-      </channel>
-      <channel>
-        <channel_name>Canal 8 (HD)</channel_name>
-        <channel_id>4-5</channel_id>
-        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9jZHBsYXkubGl2ZS9zZXJpZWE4LnBocA==</url>
-      </channel>
-      <channel>
-        <channel_name>Canal 10 (HD)</channel_name>
-        <channel_id>4-6</channel_id>
-        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9jZHBsYXkubGl2ZS9zZXJpZWExMC5waHA=</url>
-      </channel>
-    </channels>
-  </event>
-  <event>
-    <datetime>2026-12-08 15:00</datetime>
-    <league>UEFA Champions League</league>
-    <teams>Aston Villa vs Paris Saint-Germain</teams>
-    <channels>
-      <channel>
-        <channel_name>Capo Deportes 5</channel_name>
-        <channel_id>5-1</channel_id>
-        <url>https://pirlotv.la/capo-deportes-5.php</url>
-      </channel>
-      <channel>
-        <channel_name>Canal 1</channel_name>
-        <channel_id>5-2</channel_id>
-        <url>https://pirlotv.la/eventos.php?r=aHR0cHM6Ly9jZHBsYXkubGl2ZS9wcmVtaWVyMS5waHA=</url>
-      </channel>
-      <channel>
-        <channel_name>Canal 2 (HD)</channel_name>
-        <channel_id>5-3</channel_id>
-        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9jZHBsYXkubGl2ZS9wcmVtaWVyMi5waHA=</url>
-      </channel>
-      <channel>
-        <channel_name>Canal 3 (HD)</channel_name>
-        <channel_id>5-4</channel_id>
-        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9jZHBsYXkubGl2ZS9wcmVtaWVyMy5waHA=</url>
-      </channel>
-      <channel>
-        <channel_name>Canal 4 (HD)</channel_name>
-        <channel_id>5-5</channel_id>
-        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9jZHBsYXkubGl2ZS9wcmVtaWVyNC5waHA=</url>
-      </channel>
-      <channel>
-        <channel_name>Canal 9 (HD)</channel_name>
-        <channel_id>5-6</channel_id>
-        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9jZHBsYXkubGl2ZS9wcmVtaWVyOS5waHA=</url>
-      </channel>
-    </channels>
-  </event>
-  <event>
-    <datetime>2026-12-08 15:00</datetime>
-    <league>UEFA Champions League</league>
-    <teams>Manchester United vs RB Leipzig</teams>
-    <channels>
-      <channel>
-        <channel_name>Capo Deportes 10</channel_name>
-        <channel_id>6-1</channel_id>
-        <url>https://pirlotv.la/capo-deportes-10.php</url>
-      </channel>
-      <channel>
-        <channel_name>Canal 5</channel_name>
-        <channel_id>6-2</channel_id>
-        <url>https://pirlotv.la/eventos.php?r=aHR0cHM6Ly9jZHBsYXkubGl2ZS9wcmVtaWVyNS5waHA=</url>
-      </channel>
-      <channel>
-        <channel_name>Canal 6 (HD)</channel_name>
-        <channel_id>6-3</channel_id>
-        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9jZHBsYXkubGl2ZS9wcmVtaWVyNi5waHA=</url>
-      </channel>
-      <channel>
-        <channel_name>Canal 7 (HD)</channel_name>
-        <channel_id>6-4</channel_id>
-        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9jZHBsYXkubGl2ZS9wcmVtaWVyNy5waHA=</url>
-      </channel>
-      <channel>
-        <channel_name>Canal 8 (HD)</channel_name>
-        <channel_id>6-5</channel_id>
-        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9jZHBsYXkubGl2ZS9wcmVtaWVyOC5waHA=</url>
-      </channel>
-      <channel>
-        <channel_name>Canal 10 (HD)</channel_name>
-        <channel_id>6-6</channel_id>
-        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9jZHBsYXkubGl2ZS9wcmVtaWVyMTAucGhw</url>
-      </channel>
-    </channels>
-  </event>
-  <event>
-    <datetime>2026-12-08 15:00</datetime>
-    <league>UEFA Champions League</league>
-    <teams>AEK Athens vs Slavia Prague</teams>
-    <channels>
-      <channel>
-        <channel_name>Capo Deportes</channel_name>
-        <channel_id>7-1</channel_id>
-        <url>https://pirlotv.la/capo-deportes.php</url>
-      </channel>
-      <channel>
-        <channel_name>Canal 14</channel_name>
-        <channel_id>7-2</channel_id>
-        <url>https://pirlotv.la/canal-14.php</url>
-      </channel>
-      <channel>
-        <channel_name>Canal 15 (HD)</channel_name>
-        <channel_id>7-3</channel_id>
-        <url>https://pirlotv.la/canal-15.php</url>
-      </channel>
-      <channel>
-        <channel_name>Canal 16 (HD)</channel_name>
-        <channel_id>7-4</channel_id>
-        <url>https://pirlotv.la/canal-16.php</url>
-      </channel>
-      <channel>
-        <channel_name>Canal 17 (HD)</channel_name>
-        <channel_id>7-5</channel_id>
-        <url>https://pirlotv.la/canal-17.php</url>
-      </channel>
-    </channels>
-  </event>
-  <event>
-    <datetime>2026-12-08 18:00</datetime>
+    <datetime>2026-12-09 18:00</datetime>
     <league>Liga de Perú</league>
     <teams>Universitario vs Alianza Lima</teams>
     <channels>
       <channel>
         <channel_name>Liga 1 Max</channel_name>
-        <channel_id>8-1</channel_id>
+        <channel_id>2-1</channel_id>
         <url>https://pirlotv.la/en-vivo/liga-1-max.php</url>
       </channel>
       <channel>
         <channel_name>Canal 1</channel_name>
-        <channel_id>8-2</channel_id>
+        <channel_id>2-2</channel_id>
         <url>https://pirlotv.la/canal-1.php</url>
       </channel>
       <channel>
         <channel_name>Canal 2 (HD)</channel_name>
-        <channel_id>8-3</channel_id>
+        <channel_id>2-3</channel_id>
         <url>https://pirlotv.la/canal-2.php</url>
       </channel>
       <channel>
         <channel_name>Canal 3 (HD)</channel_name>
-        <channel_id>8-4</channel_id>
+        <channel_id>2-4</channel_id>
         <url>https://pirlotv.la/canal-3.php</url>
       </channel>
       <channel>
         <channel_name>Canal 4 (HD)</channel_name>
-        <channel_id>8-5</channel_id>
+        <channel_id>2-5</channel_id>
         <url>https://pirlotv.la/canal-4.php</url>
       </channel>
     </channels>
   </event>
   <event>
-    <datetime>2026-12-08 11:00</datetime>
-    <league>Liga B de Colombia</league>
-    <teams>Al-Gharafa vs Al Nassr</teams>
+    <datetime>2026-12-09 19:00</datetime>
+    <league>NBA</league>
+    <teams>Boston Celtics vs Atlanta Hawks</teams>
     <channels>
       <channel>
-        <channel_name>Win Sports +</channel_name>
-        <channel_id>9-1</channel_id>
-        <url>https://pirlotv.la/en-vivo/win-sports-plus.php</url>
+        <channel_name>Canal 9 (HD)</channel_name>
+        <channel_id>3-1</channel_id>
+        <url>https://pirlotv.la/canal-9.php</url>
       </channel>
       <channel>
-        <channel_name>Canal 5</channel_name>
-        <channel_id>9-2</channel_id>
-        <url>https://pirlotv.la/canal-5.php</url>
+        <channel_name>Canal 10 (HD)</channel_name>
+        <channel_id>3-2</channel_id>
+        <url>https://pirlotv.la/canal-10.php</url>
+      </channel>
+    </channels>
+  </event>
+  <event>
+    <datetime>2026-12-09 20:15</datetime>
+    <league>Liga Dimayor</league>
+    <teams>Millonarios vs Deportivo Cali</teams>
+    <channels>
+      <channel>
+        <channel_name>Capo Deportes</channel_name>
+        <channel_id>4-1</channel_id>
+        <url>https://pirlotv.la/capo-deportes.php</url>
       </channel>
       <channel>
-        <channel_name>Canal 6 (HD)</channel_name>
-        <channel_id>9-3</channel_id>
-        <url>https://pirlotv.la/canal-6.php</url>
+        <channel_name>Canal 11</channel_name>
+        <channel_id>4-2</channel_id>
+        <url>https://pirlotv.la/canal-11.php</url>
       </channel>
       <channel>
-        <channel_name>Canal 7 (HD)</channel_name>
-        <channel_id>9-4</channel_id>
-        <url>https://pirlotv.la/canal-7.php</url>
+        <channel_name>Canal 12 (HD)</channel_name>
+        <channel_id>4-3</channel_id>
+        <url>https://pirlotv.la/canal-12.php</url>
       </channel>
       <channel>
-        <channel_name>Canal 8 (HD)</channel_name>
-        <channel_id>9-5</channel_id>
-        <url>https://pirlotv.la/canal-8.php</url>
+        <channel_name>Canal 13 (HD)</channel_name>
+        <channel_id>4-4</channel_id>
+        <url>https://pirlotv.la/canal-13.php</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 14 (HD)</channel_name>
+        <channel_id>4-5</channel_id>
+        <url>https://pirlotv.la/canal-14.php</url>
+      </channel>
+    </channels>
+  </event>
+  <event>
+    <datetime>2026-12-09 20:15</datetime>
+    <league>Liga Dimayor</league>
+    <teams>América de Cali vs Atlético Bucaramanga</teams>
+    <channels>
+      <channel>
+        <channel_name>Capo Deportes 2</channel_name>
+        <channel_id>5-1</channel_id>
+        <url>https://pirlotv.la/capo-deportes-2.php</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 15</channel_name>
+        <channel_id>5-2</channel_id>
+        <url>https://pirlotv.la/canal-15.php</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 16 (HD)</channel_name>
+        <channel_id>5-3</channel_id>
+        <url>https://pirlotv.la/canal-16.php</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 17 (HD)</channel_name>
+        <channel_id>5-4</channel_id>
+        <url>https://pirlotv.la/canal-17.php</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 18 (HD)</channel_name>
+        <channel_id>5-5</channel_id>
+        <url>https://pirlotv.la/canal-18.php</url>
+      </channel>
+    </channels>
+  </event>
+  <event>
+    <datetime>2026-12-09 21:30</datetime>
+    <league>NBA</league>
+    <teams>San Antonio Spurs vs Memphis Grizzlies</teams>
+    <channels>
+      <channel>
+        <channel_name>Canal 19 (HD)</channel_name>
+        <channel_id>6-1</channel_id>
+        <url>https://pirlotv.la/canal-19.php</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 20 (HD)</channel_name>
+        <channel_id>6-2</channel_id>
+        <url>https://pirlotv.la/canal-20.php</url>
       </channel>
     </channels>
   </event>
