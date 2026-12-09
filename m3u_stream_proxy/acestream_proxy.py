@@ -8,6 +8,8 @@ import httpx
 from fastapi import HTTPException
 from fastapi.responses import Response, StreamingResponse
 
+from cors_hls_proxy import get_http_client, parse_playlist_body, window_manager
+
 logger = logging.getLogger("m3u_stream_proxy.acestream")
 
 
@@ -325,6 +327,10 @@ class AceStreamProxy:
 
         last_error = None
         audio_param = f"&preferred_audio_language={preferred_audio_language}" if preferred_audio_language else ""
+        ace_sid = f"ace_{acestream_id}"
+        buf_offset = float(val.get("buffer_offset_seconds", 16.0)) if isinstance(val, dict) else 16.0
+        client = get_http_client()
+        req_timeout = httpx.Timeout(connect=5.0, read=45.0, write=10.0, pool=5.0)
 
         for base_url, s_id, s_name in candidates:
             manifest_url = f"{base_url}/ace/manifest.m3u8?id={acestream_id}{audio_param}"
@@ -335,57 +341,82 @@ class AceStreamProxy:
 
             try:
                 # Se asigna timeout generoso (45s) para permitir el prebuffering P2P inicial en arranques en frío
-                transport_limits = httpx.Limits(max_keepalive_connections=5, max_connections=10)
-                async with httpx.AsyncClient(timeout=httpx.Timeout(45.0, connect=5.0), limits=transport_limits, follow_redirects=True) as client:
-                    r = await client.get(manifest_url, headers=headers)
+                r = await client.get(manifest_url, headers=headers, timeout=req_timeout)
 
-                    # Si el motor devuelve 500, significa que la sesión HLS previa expiró o se colgó en el motor.
-                    # Solicitamos una nueva sesión limpia pasando un sid único basado en timestamp.
-                    if r.status_code == 500:
-                        logger.info(f"Sesión HLS previa en {s_name} expirada (500). Solicitando nueva sesión limpia...")
-                        fresh_url = f"{base_url}/ace/manifest.m3u8?id={acestream_id}&sid={int(time.time())}{audio_param}"
-                        r = await client.get(fresh_url, headers=headers)
+                # Si el motor devuelve 500/503, esperar brevemente por si está en prebuffering antes de reiniciar sesión con sid
+                if r.status_code in (500, 503):
+                    await asyncio.sleep(1.5)
+                    r = await client.get(manifest_url, headers=headers, timeout=req_timeout)
 
-                    if r.status_code != 200:
-                        last_error = f"{s_name} devolvió código HTTP {r.status_code}"
-                        logger.warning(f"AceStream engine {s_name} devolvió {r.status_code} para {manifest_url}")
-                        continue
+                if r.status_code == 500:
+                    logger.info(f"Sesión HLS previa en {s_name} expirada (500). Solicitando nueva sesión limpia...")
+                    fresh_url = f"{base_url}/ace/manifest.m3u8?id={acestream_id}&sid={int(time.time())}{audio_param}"
+                    r = await client.get(fresh_url, headers=headers, timeout=req_timeout)
 
-                    original_manifest = r.text
-                    if not original_manifest or not original_manifest.strip().startswith("#EXTM3U"):
-                        last_error = f"{s_name} devolvió respuesta no válida"
-                        logger.warning(f"AceStream {s_name} devolvió respuesta no M3U8 para {manifest_url}")
-                        continue
+                if r.status_code != 200:
+                    last_error = f"{s_name} devolvió código HTTP {r.status_code}"
+                    logger.warning(f"AceStream engine {s_name} devolvió {r.status_code} para {manifest_url}")
+                    continue
 
-                    effective_url = str(r.url)
+                original_manifest = r.text
+                if not original_manifest or not original_manifest.strip().startswith("#EXTM3U"):
+                    last_error = f"{s_name} devolvió respuesta no válida"
+                    logger.warning(f"AceStream {s_name} devolvió respuesta no M3U8 para {manifest_url}")
+                    continue
+
+                effective_url = str(r.url)
 
                 # Si respondió correctamente, reescribir manifiesto
                 logger.info(f"Stream AceStream {acestream_id} obtenido con éxito desde '{s_name}' ({base_url})")
 
-                lines = original_manifest.splitlines()
-                rewritten_lines = []
+                media_seq, target_dur, incoming_segs, key_lines, is_master = parse_playlist_body(original_manifest, effective_url)
+                if not is_master and incoming_segs:
+                    rewritten_keys = []
+                    for kl in key_lines:
+                        def replace_key_uri(m):
+                            k_uri = m.group(1)
+                            full_k = urljoin(effective_url, k_uri)
+                            proxy_k = f"{request_base_url}/ace/segment?url={quote(full_k, safe='')}&server_id={s_id}"
+                            return f'URI="{proxy_k}"'
+                        rewritten_keys.append(re.sub(r'URI="([^"]+)"', replace_key_uri, kl))
 
-                for line in lines:
-                    s_line = line.strip()
-                    if not s_line:
-                        rewritten_lines.append(line)
-                        continue
+                    content = window_manager.process_and_extend(
+                        channel_id=ace_sid,
+                        media_seq=media_seq,
+                        target_dur=target_dur,
+                        incoming=incoming_segs,
+                        request_base_url=request_base_url,
+                        extra_query=f"&server_id={s_id}",
+                        buffer_offset=buf_offset,
+                        key_lines=rewritten_keys,
+                        segment_endpoint="/ace/segment",
+                    )
+                else:
+                    lines = original_manifest.splitlines()
+                    rewritten_lines = []
 
-                    if s_line.startswith("#"):
-                        if 'URI="' in s_line:
-                            def replace_uri(m):
-                                target_uri = m.group(1)
-                                full_target = urljoin(effective_url, target_uri)
-                                proxy_uri = f"{request_base_url}/ace/segment?url={quote(full_target, safe='')}&server_id={s_id}"
-                                return f'URI="{proxy_uri}"'
-                            s_line = re.sub(r'URI="([^"]+)"', replace_uri, s_line)
-                        rewritten_lines.append(s_line)
-                    else:
-                        full_segment_url = urljoin(effective_url, s_line)
-                        proxy_segment_url = f"{request_base_url}/ace/segment?url={quote(full_segment_url, safe='')}&server_id={s_id}"
-                        rewritten_lines.append(proxy_segment_url)
+                    for line in lines:
+                        s_line = line.strip()
+                        if not s_line:
+                            rewritten_lines.append(line)
+                            continue
 
-                content = "\n".join(rewritten_lines)
+                        if s_line.startswith("#"):
+                            if 'URI="' in s_line:
+                                def replace_uri(m):
+                                    target_uri = m.group(1)
+                                    full_target = urljoin(effective_url, target_uri)
+                                    proxy_uri = f"{request_base_url}/ace/segment?url={quote(full_target, safe='')}&server_id={s_id}"
+                                    return f'URI="{proxy_uri}"'
+                                s_line = re.sub(r'URI="([^"]+)"', replace_uri, s_line)
+                            rewritten_lines.append(s_line)
+                        else:
+                            full_segment_url = urljoin(effective_url, s_line)
+                            proxy_segment_url = f"{request_base_url}/ace/segment?url={quote(full_segment_url, safe='')}&server_id={s_id}"
+                            rewritten_lines.append(proxy_segment_url)
+
+                    content = "\n".join(rewritten_lines)
+
                 return Response(
                     content=content,
                     media_type="application/vnd.apple.mpegurl",
@@ -409,6 +440,21 @@ class AceStreamProxy:
                 last_error = str(e)
                 logger.warning(f"Error comunicando con AceStream {s_name} ({base_url}): {e}")
                 continue
+
+        # Si ningún candidato respondió pero tenemos ventana reciente en memoria, entregarla para evitar corte brusco
+        cached_m3u = window_manager.get_last_rendered(ace_sid)
+        if cached_m3u:
+            logger.warning(f"AceStream {acestream_id} sin respuesta temporal ({last_error}). Entregando última ventana en memoria.")
+            return Response(
+                content=cached_m3u,
+                media_type="application/vnd.apple.mpegurl",
+                headers={
+                    "Access-Control-Allow-Origin": "*",
+                    "Access-Control-Allow-Methods": "GET, HEAD, OPTIONS",
+                    "Cache-Control": "no-cache, no-store, must-revalidate",
+                    "X-AceStream-Cache": "STALE-FALLBACK"
+                }
+            )
 
         # Si ningún candidato respondió
         raise HTTPException(
@@ -436,23 +482,28 @@ class AceStreamProxy:
                     candidates.append((s_url, s_id, s_name))
 
         async def stream_generator() -> AsyncGenerator[bytes, None]:
-            client = httpx.AsyncClient(timeout=None)
-            connected = False
+            client = httpx.AsyncClient(timeout=httpx.Timeout(connect=5.0, read=30.0, write=10.0, pool=5.0))
             try:
                 for base_url, sid, sname in candidates:
                     stream_url = f"{base_url}/ace/getstream?id={acestream_id}"
-                    try:
-                        async with client.stream("GET", stream_url, headers={"User-Agent": "M3U-Stream-Hub-Proxy/1.0"}) as response:
-                            if response.status_code == 200:
-                                connected = True
-                                async for chunk in response.aiter_bytes(chunk_size=65536):
-                                    yield chunk
-                                break
-                            else:
+                    for attempt in range(2):
+                        try:
+                            async with client.stream("GET", stream_url, headers={"User-Agent": "M3U-Stream-Hub-Proxy/1.0"}) as response:
+                                if response.status_code == 200:
+                                    async for chunk in response.aiter_bytes(chunk_size=65536):
+                                        yield chunk
+                                    return
+                                if response.status_code in (500, 503) and attempt == 0:
+                                    await asyncio.sleep(2.0)
+                                    continue
                                 logger.warning(f"AceStream TS {sname} devolvió {response.status_code}, probando siguiente...")
-                    except (httpx.ConnectError, httpx.ConnectTimeout) as e:
-                        logger.warning(f"Error de conexión TS con {sname} ({base_url}): {e}")
-                        continue
+                                break
+                        except (httpx.ConnectError, httpx.ConnectTimeout) as e:
+                            logger.warning(f"Error de conexión TS con {sname} ({base_url}): {e}")
+                            break
+                        except httpx.ReadTimeout:
+                            logger.warning(f"ReadTimeout en flujo TS con {sname} ({base_url}), probando siguiente...")
+                            break
             except asyncio.CancelledError:
                 pass
             except Exception as e:

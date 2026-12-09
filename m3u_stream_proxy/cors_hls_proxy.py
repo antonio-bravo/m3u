@@ -5,9 +5,10 @@ import time
 import gzip
 import json
 import base64
+import asyncio
 import logging
 from typing import Dict, List, Optional, Tuple
-from urllib.parse import urljoin, urlparse, quote, unquote
+from urllib.parse import urljoin, urlparse, quote, unquote, parse_qsl, urlencode
 from collections import OrderedDict
 
 import httpx
@@ -17,7 +18,22 @@ from fastapi.responses import Response
 logger = logging.getLogger("m3u_stream_proxy.cors_proxy")
 
 DEFAULT_USER_AGENT = "Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/18.3 Safari/605.1.15"
-WINDOW_MAX_SEGMENTS = int(os.environ.get("WINDOW_MAX_SEGMENTS", 14))
+WINDOW_MAX_SEGMENTS = int(os.environ.get("WINDOW_MAX_SEGMENTS", 20))
+
+# Cliente HTTP compartido con pool de conexiones keep-alive para evitar latencia TCP/TLS por segmento
+_shared_http_client: Optional[httpx.AsyncClient] = None
+
+
+def get_http_client() -> httpx.AsyncClient:
+    """Devuelve un httpx.AsyncClient compartido con pool de conexiones keep-alive."""
+    global _shared_http_client
+    if _shared_http_client is None or _shared_http_client.is_closed:
+        _shared_http_client = httpx.AsyncClient(
+            timeout=httpx.Timeout(connect=5.0, read=35.0, write=10.0, pool=5.0),
+            limits=httpx.Limits(max_keepalive_connections=40, max_connections=100, keepalive_expiry=30.0),
+            follow_redirects=True,
+        )
+    return _shared_http_client
 
 
 # ---------------------------------------------------------------------------
@@ -144,7 +160,15 @@ def get_canonical_segment_key(raw_url: str) -> str:
         clean_q = re.sub(r'[?&]token=[^&]+', '', clean_q).strip('&')
         return f"{path}?{clean_q}" if clean_q else raw_url
 
-    # 3. CDN directa con path único (ej. TikTok CDN)
+    # 3. CDN directa con path único: conservar query params identificadores, descartando solo tokens/firmas efímeros
+    if parsed.query:
+        volatile_params = {
+            "ts", "token", "expires", "signature", "x-signature", "x-expires",
+            "policy", "key-pair-id", "hdnts", "auth", "sid", "wmsauthsign"
+        }
+        kept = [(k, v) for k, v in parse_qsl(parsed.query, keep_blank_values=True) if k.lower() not in volatile_params]
+        if kept:
+            return f"{path}?{urlencode(kept)}"
     return path
 
 
@@ -186,7 +210,8 @@ class ChannelWindowManager:
         request_base_url: str,
         extra_query: str = "",
         buffer_offset: float = 16.0,
-        key_lines: Optional[List[str]] = None
+        key_lines: Optional[List[str]] = None,
+        segment_endpoint: str = "/stream/segment"
     ) -> str:
         now = time.time()
         last_t = self.last_updated.get(channel_id, 0.0)
@@ -281,7 +306,7 @@ class ChannelWindowManager:
             lines.append(f"#EXT-X-START:TIME-OFFSET={offset_val:.1f},PRECISE=NO")
 
         for item in contiguous:
-            proxy_seg_url = f"{request_base_url}/stream/segment?url={quote(item.raw_url, safe='')}{extra_query}"
+            proxy_seg_url = f"{request_base_url}{segment_endpoint}?url={quote(item.raw_url, safe='')}{extra_query}"
             lines.append(item.inf)
             lines.append(proxy_seg_url)
 
@@ -457,18 +482,18 @@ async def proxy_m3u8_manifest(
     }
 
     try:
-        async with httpx.AsyncClient(timeout=10.0, follow_redirects=True) as client:
-            r = await client.get(clean_target_url, headers=headers)
-            if r.status_code != 200:
-                # Si upstream falla momentáneamente, intentar devolver la última ventana buena en memoria
-                cached_m3u = window_manager.get_last_rendered(sid)
-                if cached_m3u:
-                    logger.warning(f"Upstream devolvió {r.status_code}. Entregando última ventana en memoria para {sid}")
-                    return Response(content=cached_m3u, media_type="application/vnd.apple.mpegurl", headers=cors_headers)
-                raise HTTPException(status_code=r.status_code, detail=f"Error obteniendo stream remoto: {r.status_code}")
+        client = get_http_client()
+        r = await client.get(clean_target_url, headers=headers, timeout=httpx.Timeout(connect=5.0, read=15.0, write=10.0, pool=5.0))
+        if r.status_code != 200:
+            # Si upstream falla momentáneamente, intentar devolver la última ventana buena en memoria
+            cached_m3u = window_manager.get_last_rendered(sid)
+            if cached_m3u:
+                logger.warning(f"Upstream devolvió {r.status_code}. Entregando última ventana en memoria para {sid}")
+                return Response(content=cached_m3u, media_type="application/vnd.apple.mpegurl", headers=cors_headers)
+            raise HTTPException(status_code=r.status_code, detail=f"Error obteniendo stream remoto: {r.status_code}")
 
-            content = r.text
-            final_url = str(r.url)
+        content = r.text
+        final_url = str(r.url)
 
     except HTTPException:
         raise
@@ -554,10 +579,73 @@ async def proxy_m3u8_manifest(
 # ---------------------------------------------------------------------------
 # Proxificación de Segmentos (.ts, .m4s, WebP/EXIF, PNG) con Desofuscación y Caché
 # ---------------------------------------------------------------------------
+_inflight_segments: Dict[str, asyncio.Future] = {}
+
+
+async def _fetch_and_cache_segment(
+    clean_target_url: str,
+    req_headers: Dict[str, str],
+    canonical_key: str,
+    is_range_req: bool
+) -> Tuple[bytes, str, int, Dict[str, str]]:
+    """Descarga un segmento con reintento ante fallos transitorios y lo guarda en caché si aplica."""
+    client = get_http_client()
+    last_exc: Optional[Exception] = None
+    r: Optional[httpx.Response] = None
+
+    for attempt in range(2):
+        try:
+            r = await client.get(clean_target_url, headers=req_headers)
+            if r.status_code in (200, 206):
+                break
+            if r.status_code in (500, 502, 503, 504) and attempt == 0:
+                await asyncio.sleep(0.5)
+                continue
+            raise HTTPException(status_code=r.status_code, detail="Error descargando fragmento")
+        except HTTPException:
+            raise
+        except httpx.TransportError as e:
+            last_exc = e
+            if attempt == 0:
+                await asyncio.sleep(0.5)
+                continue
+            raise
+
+    if r is None:
+        raise last_exc or HTTPException(status_code=502, detail="Error descargando fragmento")
+
+    raw_data = r.content
+    data = deobfuscate_segment(raw_data)
+
+    c_type = r.headers.get("content-type", "")
+    if (
+        data.startswith(b"\x47")
+        or not c_type
+        or "octet-stream" in c_type
+        or "text/html" in c_type
+        or "text/plain" in c_type
+        or "image/" in c_type
+        or ".ts" in clean_target_url.lower()
+        or "/ace/c/" in clean_target_url
+    ):
+        c_type = "video/mp2t"
+
+    if r.status_code == 200 and not is_range_req and len(data) <= 12 * 1024 * 1024:
+        segment_cache.set(canonical_key, data, c_type)
+
+    extra_hdrs: Dict[str, str] = {}
+    if "content-range" in r.headers:
+        extra_hdrs["Content-Range"] = r.headers["content-range"]
+    if "accept-ranges" in r.headers:
+        extra_hdrs["Accept-Ranges"] = r.headers["accept-ranges"]
+
+    return data, c_type, r.status_code, extra_hdrs
+
+
 async def proxy_segment_request(target_url: str, request: Request) -> Response:
     """
     Descarga, desofusca (WebP/PNG a MPEG-TS si procede) y sirve un fragmento de vídeo
-    con caché en memoria RAM, soporte Range (206 Partial Content) y cabeceras CORS.
+    con caché en memoria RAM, deduplicación en vuelo, soporte Range (206) y cabeceras CORS.
     """
     clean_target_url, req_headers = parse_stream_url_and_headers(target_url)
 
@@ -590,68 +678,59 @@ async def proxy_segment_request(target_url: str, request: Request) -> Response:
         req_headers["Range"] = range_header
 
     try:
-        async with httpx.AsyncClient(timeout=20.0, follow_redirects=True) as client:
-            r = await client.get(clean_target_url, headers=req_headers)
-            if r.status_code not in (200, 206):
-                raise HTTPException(status_code=r.status_code, detail="Error descargando fragmento")
-
-            raw_data = r.content
-
-            # Desofuscar segmento si viene empaquetado en WebP EXIF, PNG o GZIP
-            data = deobfuscate_segment(raw_data)
-
-            c_type = r.headers.get("content-type", "")
-            if (
-                data.startswith(b"\x47")
-                or not c_type
-                or "octet-stream" in c_type
-                or "text/html" in c_type
-                or "text/plain" in c_type
-                or "image/" in c_type
-                or ".ts" in clean_target_url.lower()
-                or "/ace/c/" in clean_target_url
-            ):
-                c_type = "video/mp2t"
-
-            # Guardar en caché si fue un 200 completo y no excede 12MB
-            if r.status_code == 200 and len(data) <= 12 * 1024 * 1024:
-                segment_cache.set(canonical_key, data, c_type)
-
-            resp_headers = {
-                "Access-Control-Allow-Origin": "*",
-                "Access-Control-Allow-Methods": "GET, HEAD, OPTIONS",
-                "Access-Control-Expose-Headers": "Content-Length, Content-Range, Accept-Ranges",
-                "Cache-Control": "public, max-age=86400, immutable",
-                "X-Proxy-Cache": "MISS"
-            }
-            if "content-range" in r.headers:
-                resp_headers["Content-Range"] = r.headers["content-range"]
-            if "accept-ranges" in r.headers:
-                resp_headers["Accept-Ranges"] = r.headers["accept-ranges"]
-
-            total_len = len(data)
-            # Soporte Range si el contenido fue modificado o desofuscado
-            if range_header and range_header.startswith("bytes="):
-                try:
-                    parts = range_header.replace("bytes=", "").split("-")
-                    start = int(parts[0]) if parts[0] else 0
-                    end = int(parts[1]) if len(parts) > 1 and parts[1] else total_len - 1
-                    if start < total_len:
-                        end = min(end, total_len - 1)
-                        chunk = data[start:end + 1]
-                        resp_headers["Content-Range"] = f"bytes {start}-{end}/{total_len}"
-                        resp_headers["Content-Length"] = str(len(chunk))
-                        return Response(content=chunk, status_code=206, headers=resp_headers, media_type=c_type)
-                except Exception:
-                    pass
-
-            resp_headers["Content-Length"] = str(total_len)
-            return Response(
-                content=data,
-                status_code=r.status_code,
-                media_type=c_type,
-                headers=resp_headers
+        if not range_header and canonical_key in _inflight_segments:
+            data, c_type, status_code, extra_hdrs = await _inflight_segments[canonical_key]
+        elif not range_header:
+            loop = asyncio.get_running_loop()
+            fut = loop.create_future()
+            _inflight_segments[canonical_key] = fut
+            try:
+                result = await _fetch_and_cache_segment(clean_target_url, req_headers, canonical_key, False)
+                fut.set_result(result)
+                data, c_type, status_code, extra_hdrs = result
+            except Exception as exc:
+                if not fut.done():
+                    fut.set_exception(exc)
+                raise
+            finally:
+                _inflight_segments.pop(canonical_key, None)
+        else:
+            data, c_type, status_code, extra_hdrs = await _fetch_and_cache_segment(
+                clean_target_url, req_headers, canonical_key, True
             )
+
+        resp_headers = {
+            "Access-Control-Allow-Origin": "*",
+            "Access-Control-Allow-Methods": "GET, HEAD, OPTIONS",
+            "Access-Control-Expose-Headers": "Content-Length, Content-Range, Accept-Ranges",
+            "Cache-Control": "public, max-age=86400, immutable",
+            "X-Proxy-Cache": "MISS",
+            **extra_hdrs,
+        }
+
+        total_len = len(data)
+        # Soporte Range si el contenido fue modificado o desofuscado
+        if range_header and range_header.startswith("bytes="):
+            try:
+                parts = range_header.replace("bytes=", "").split("-")
+                start = int(parts[0]) if parts[0] else 0
+                end = int(parts[1]) if len(parts) > 1 and parts[1] else total_len - 1
+                if start < total_len:
+                    end = min(end, total_len - 1)
+                    chunk = data[start:end + 1]
+                    resp_headers["Content-Range"] = f"bytes {start}-{end}/{total_len}"
+                    resp_headers["Content-Length"] = str(len(chunk))
+                    return Response(content=chunk, status_code=206, headers=resp_headers, media_type=c_type)
+            except Exception:
+                pass
+
+        resp_headers["Content-Length"] = str(total_len)
+        return Response(
+            content=data,
+            status_code=status_code,
+            media_type=c_type,
+            headers=resp_headers
+        )
 
     except HTTPException:
         raise
