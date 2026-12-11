@@ -947,7 +947,7 @@ async def get_zico_segment_alias(
 # ---------------------------------------------------------------------------
 # Interfaz Web PRO: Reproductor Moderno con Control de Búfer y Explorador
 # ---------------------------------------------------------------------------
-def render_pro_web_player(base_url: str, initial_cid: str = "303") -> str:
+def render_pro_web_player(base_url: str, initial_cid: str = "302") -> str:
     """Genera una interfaz web premium con Hls.js optimizado, medidor de búfer y selector de canales."""
     return f"""<!DOCTYPE html>
 <html lang="es">
@@ -2183,7 +2183,7 @@ def render_pro_web_player(base_url: str, initial_cid: str = "303") -> str:
 async def index_web_player(request: Request):
     """Página principal: Reproductor Web PRO de alta fidelidad con control de búfer y explorador."""
     base_url = str(request.base_url).rstrip("/")
-    return render_pro_web_player(base_url, initial_cid="303")
+    return render_pro_web_player(base_url, initial_cid="302")
 
 
 @app.get("/player/{channel_id}", response_class=HTMLResponse)
