@@ -1516,6 +1516,7 @@ def render_pro_web_player(base_url: str, initial_cid: str = "303") -> str:
                 </div>
                 <div class="filter-tabs">
                     <button class="filter-tab active" onclick="setCategoryFilter('ALL', this)">Todos</button>
+                    <button class="filter-tab" onclick="setCategoryFilter('TVNOW', this)">📺 TVNow247</button>
                     <button class="filter-tab" onclick="setCategoryFilter('ZICO', this)">⚽ ZicoTV</button>
                     <button class="filter-tab" onclick="setCategoryFilter('US', this)">USA</button>
                     <button class="filter-tab" onclick="setCategoryFilter('ES', this)">España</button>
@@ -1586,6 +1587,7 @@ def render_pro_web_player(base_url: str, initial_cid: str = "303") -> str:
     <script>
         const INITIAL_CHANNEL_ID = "{initial_cid}";
         const BASE_URL = "{base_url}";
+        const FALLBACK_SVG = 'data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MCIgaGVpZ2h0PSI0MCIgdmlld0JveD0iMCAwIDI0IDI0IiBmaWxsPSJub25lIiBzdHJva2U9IiM5NGEzYjgiIHN0cm9rZS13aWR0aD0iMiI+PHJlY3QgeD0iMiIgeT0iNyIgd2lkdGg9IjIwIiBoZWlnaHQ9IjE1IiByeD0iMiIvPjxwb2x5bGluZSBwb2ludHM9IjE3IDIgMTIgNyA3IDIiLz48L3N2Zz4=';
         const video = document.getElementById('video-player');
         let hls = null;
         let allChannels = [];
@@ -1652,7 +1654,7 @@ def render_pro_web_player(base_url: str, initial_cid: str = "303") -> str:
                     }}));
                 }}
 
-                allChannels = [...zicoChannels, ...tvChannels];
+                allChannels = [...tvChannels, ...zicoChannels];
                 renderChannelList(allChannels);
 
                 // Seleccionar canal inicial
@@ -1681,7 +1683,7 @@ def render_pro_web_player(base_url: str, initial_cid: str = "303") -> str:
                     : '';
                 return `
                 <div class="channel-item ${{isActive ? 'active' : ''}}" data-uid="${{escapeHtml(c.uid)}}" onclick="onChannelClick('${{escapeHtml(c.uid)}}')">
-                    <img class="channel-item-logo" src="${{escapeHtml(c.logo || '/placeholder.png')}}" alt="" onerror="this.src='data:image/svg+xml;utf8,<svg xmlns=\\'http://www.w3.org/2000/svg\\' width=\\'30\\' height=\\'30\\' viewBox=\\'0 0 24 24\\' fill=\\'none\\' stroke=\\'%2394a3b8\\' stroke-width=\\'2\\'><rect x=\\'2\\' y=\\'7\\' width=\\'20\\' height=\\'15\\' rx=\\'2\\'/><polyline points=\\'17 2 12 7 7 2\\'/></svg>'">
+                    <img class="channel-item-logo" src="${{escapeHtml(c.logo || '') || FALLBACK_SVG}}" alt="" onerror="this.onerror=null;this.src=FALLBACK_SVG;">
                     <span class="channel-item-name">${{escapeHtml(c.name)}}</span>
                     ${{sourceBadge}}
                     <span class="channel-item-group">${{escapeHtml(c.group || 'Live')}}</span>
@@ -2088,6 +2090,7 @@ def render_pro_web_player(base_url: str, initial_cid: str = "303") -> str:
                     || sourceLabel.includes(query);
                 if (!matchesQuery) return false;
                 if (activeCategory === 'ALL') return true;
+                if (activeCategory === 'TVNOW') return c.source === 'tvnow';
                 if (activeCategory === 'ZICO') return c.source === 'zico';
                 if (activeCategory === 'US') return c.group && (c.group.includes('US') || c.group.includes('USA'));
                 if (activeCategory === 'ES') return (c.group && (c.group.includes('ES') || c.group.includes('Spain')))
