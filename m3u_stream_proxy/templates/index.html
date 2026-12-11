@@ -3947,7 +3947,14 @@
         // --------------------------------------------------------------------
         // Consulta y Renderizado de Canales
         // --------------------------------------------------------------------
+        let channelsAbortController = null;
+
         async function fetchChannels() {
+            if (channelsAbortController) {
+                channelsAbortController.abort();
+            }
+            channelsAbortController = new AbortController();
+
             const listEl = document.getElementById("channel-list");
             listEl.innerHTML = `<div style="text-align:center; padding:2rem; color:var(--text-muted); font-size:0.85rem;">Cargando canales...</div>`;
 
@@ -3962,7 +3969,9 @@
             });
 
             try {
-                const res = await fetch(`/api/channels?${params.toString()}`);
+                const res = await fetch(`/api/channels?${params.toString()}`, {
+                    signal: channelsAbortController.signal
+                });
                 const data = await res.json();
 
                 currentLoadedChannels = data.channels || [];
@@ -3974,6 +3983,7 @@
                     playChannel(data.channels[0]);
                 }
             } catch (e) {
+                if (e.name === "AbortError") return;
                 listEl.innerHTML = `<div style="text-align:center; padding:2rem; color:var(--danger); font-size:0.85rem;">Error cargando canales. Comprueba la conexión.</div>`;
             }
         }
@@ -5083,8 +5093,8 @@
                             </div>
                             <div style="display:flex; align-items:center; gap:6px;">
                                 <button class="btn" style="padding:4px 8px; font-size:0.75rem;" onclick="syncSource('${s.id}')">🔄 Sync</button>
-                                ${s.readonly ? '' : `<button class="btn" style="padding:4px 8px; font-size:0.75rem;" onclick="toggleSource('${s.id}')">${s.enabled ? 'Pausar' : 'Activar'}</button>
-                                <button class="btn btn-danger" style="padding:4px 8px; font-size:0.75rem;" onclick="deleteSource('${s.id}')">🗑️</button>`}
+                                ${(!s.readonly || s.can_toggle) ? `<button class="btn" style="padding:4px 8px; font-size:0.75rem;" onclick="toggleSource('${s.id}')">${s.enabled ? 'Pausar' : 'Activar'}</button>` : ''}
+                                ${s.readonly ? '' : `<button class="btn btn-danger" style="padding:4px 8px; font-size:0.75rem;" onclick="deleteSource('${s.id}')">🗑️</button>`}
                             </div>
                         </div>
                     `;

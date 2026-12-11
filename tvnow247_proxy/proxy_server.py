@@ -465,7 +465,7 @@ async def fetch_and_deobfuscate_segment(raw_url: str) -> bytes:
     last_err = None
     for attempt in range(3):
         try:
-            r = await client.get(raw_url, headers=HEADERS, timeout=8.0)
+            r = await client.get(raw_url, headers=HEADERS, timeout=8.0, follow_redirects=True)
             if r.status_code == 200:
                 raw_bytes = r.content
                 break

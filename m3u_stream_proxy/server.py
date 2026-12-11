@@ -321,7 +321,10 @@ async def get_channels(
     page: int = Query(1, ge=1),
     limit: int = Query(60, ge=1, le=500)
 ):
-    include_zico_source = (source_id is None or source_id == "" or source_id == ZICO_SOURCE_ID)
+    zico_enabled = manager.settings.get("zicotv_enabled", True)
+    include_zico_source = (source_id == ZICO_SOURCE_ID) or (
+        (source_id is None or source_id == "") and (zico_enabled or stream_type == "zicotv")
+    )
 
     # Si piden explícitamente la fuente ZicoTV o el filtro de tipo ZicoTV, combinamos con el catálogo en vivo
     if stream_type == "zicotv" or include_zico_source:
@@ -588,7 +591,9 @@ async def get_channel_alternative_sources(channel_id: str):
 
 @app.get("/api/groups")
 async def get_groups(source_id: Optional[str] = Query(None)):
-    zico_items = await get_zico_virtual_channels() if (source_id is None or source_id == "" or source_id == ZICO_SOURCE_ID) else []
+    zico_enabled = manager.settings.get("zicotv_enabled", True)
+    include_zico = (source_id == ZICO_SOURCE_ID) or ((source_id is None or source_id == "") and zico_enabled)
+    zico_items = await get_zico_virtual_channels() if include_zico else []
     if source_id == ZICO_SOURCE_ID:
         counts: Dict[str, int] = {}
         for ch in zico_items:
@@ -624,17 +629,19 @@ async def toggle_favorite(channel_id: str):
 async def get_sources():
     summary = manager.get_sources_summary()
     zico_catalog = await zico_manager.get_channel_catalog()
+    zico_enabled = manager.settings.get("zicotv_enabled", True)
     summary.insert(0, {
         "id": ZICO_SOURCE_ID,
         "name": ZICO_SOURCE_NAME,
         "type": "zicotv",
         "url_or_path": "/zico/playlist.m3u",
-        "enabled": True,
+        "enabled": zico_enabled,
         "channel_count": len(zico_catalog),
         "last_synced": int(zico_manager.catalog_last_updated) or int(time.time()),
-        "status": "ok",
+        "status": "ok" if zico_enabled else "disabled",
         "error_message": "",
-        "readonly": True
+        "readonly": True,
+        "can_toggle": True
     })
     return JSONResponse(summary)
 
@@ -657,7 +664,10 @@ async def add_source(payload: AddSourcePayload):
 @app.post("/api/sources/{source_id}/toggle")
 async def toggle_source(source_id: str):
     if source_id == ZICO_SOURCE_ID:
-        return JSONResponse({"source_id": source_id, "enabled": True})
+        new_state = not manager.settings.get("zicotv_enabled", True)
+        manager.settings["zicotv_enabled"] = new_state
+        manager.save_settings()
+        return JSONResponse({"source_id": source_id, "enabled": new_state})
     try:
         new_state = await manager.toggle_source(source_id)
         return JSONResponse({"source_id": source_id, "enabled": new_state})
@@ -1448,7 +1458,8 @@ async def export_m3u_playlist(
     if source_id == ZICO_SOURCE_ID:
         candidate_channels = await get_zico_virtual_channels()
     else:
-        if source_id is None or source_id == "" or (filter_type and filter_type.lower() == "zicotv"):
+        zico_enabled = manager.settings.get("zicotv_enabled", True)
+        if ((source_id is None or source_id == "") and zico_enabled) or (filter_type and filter_type.lower() == "zicotv"):
             candidate_channels.extend(await get_zico_virtual_channels())
         candidate_channels.extend(manager.channels.values())
 
