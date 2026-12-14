@@ -25,6 +25,11 @@ jobs:
 
       - name: Instalar dependencias
         run: |
+          for f in /etc/apt/sources.list.d/*; do
+            if grep -q "packages.microsoft.com" "$f" 2>/dev/null; then
+              sudo rm -f "$f"
+            fi
+          done
           python -m pip install --upgrade pip
           pip install requests playwright
           playwright install chromium --with-deps
