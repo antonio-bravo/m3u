@@ -10,6 +10,7 @@ Genera listas M3U estándar compatibles con VLC, TiviMate, OTT Navigator, etc.
 """
 
 import urllib.request
+import urllib.parse
 import ssl
 import json
 import re
@@ -28,8 +29,8 @@ DLHD_DOMAINS = [
 
 HEADERS = {
     "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
-    "Accept": "application/json, text/plain, */*",
-    "Referer": "https://daddylive.li/channel"
+    "Accept": "*/*",
+    "Accept-Language": "en-US,en;q=0.9",
 }
 
 OUTPUT_ALL = "lista_daddylive.m3u"
@@ -47,10 +48,21 @@ def get_ssl_context():
 def fetch_json(url: str, timeout: int = 12) -> Any:
     """Descarga y decodifica un archivo JSON con manejo de BOM y caracteres escapados."""
     ctx = get_ssl_context()
-    req = urllib.request.Request(url, headers=HEADERS)
+    parts = urllib.parse.urlsplit(url)
+    origin = f"{parts.scheme}://{parts.netloc}"
+    headers = {
+        **HEADERS,
+        "Referer": f"{origin}/channel",
+        "Sec-Fetch-Site": "same-origin",
+        "Sec-Fetch-Mode": "cors",
+        "Sec-Fetch-Dest": "empty",
+    }
+    req = urllib.request.Request(url, headers=headers)
     with urllib.request.urlopen(req, timeout=timeout, context=ctx) as r:
         raw = r.read().decode("utf-8", errors="ignore").strip()
         raw = raw.replace("\ufeff", "")
+        if not raw:
+            return {}
         # Corregir posibles comas finales antes de llaves
         raw = re.sub(r",\s*([\]}])", r"\1", raw)
         return json.loads(raw)
