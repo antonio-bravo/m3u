@@ -1,5 +1,9 @@
-2026-12-13 13:14:54,397 [INFO] 🚀 Iniciando extracción de Arena4Viewer...
-2026-12-13 13:14:54,397 [INFO] 📡 Probando servidor: https://www.arena4viewer.in
-2026-12-13 13:14:56,021 [INFO] ✅ ¡Éxito! Encontrados 143 canales en https://www.arena4viewer.in
-2026-12-13 13:14:56,022 [INFO] ✨ Archivo 'arena4viewer.m3u' generado correctamente.
-2026-12-13 13:14:56,022 [INFO] 📺 Rango de canales: 1 al 163
+2026-12-14 04:59:07,734 [INFO] 🚀 Iniciando extracción de Arena4Viewer...
+2026-12-14 04:59:07,735 [INFO] 📡 Probando servidor: https://www.arena4viewer.in
+2026-12-14 04:59:08,110 [ERROR] ❌ Error conectando a https://www.arena4viewer.in: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
+2026-12-14 04:59:08,110 [INFO] 📡 Probando servidor: https://www.arena4viewer.pl
+2026-12-14 04:59:08,604 [ERROR] ❌ Error conectando a https://www.arena4viewer.pl: HTTPSConnectionPool(host='www.arena4viewer.pl', port=443): Max retries exceeded with url: /misguia2.php (Caused by NameResolutionError("HTTPSConnection(host='www.arena4viewer.pl', port=443): Failed to resolve 'www.arena4viewer.pl' ([Errno -2] Name or service not known)"))
+2026-12-14 04:59:08,604 [INFO] 📡 Probando servidor: https://www.arena4viewer.co.in
+2026-12-14 04:59:10,989 [INFO] ✅ ¡Éxito! Encontrados 143 canales en https://www.arena4viewer.co.in
+2026-12-14 04:59:10,990 [INFO] ✨ Archivo 'arena4viewer.m3u' generado correctamente.
+2026-12-14 04:59:10,990 [INFO] 📺 Rango de canales: 1 al 163
