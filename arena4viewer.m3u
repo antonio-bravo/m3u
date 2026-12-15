@@ -1,9 +1,9 @@
 #EXTM3U
-# Arena4Viewer - Actualizado: 2026-12-14 22:23:37
+# Arena4Viewer - Actualizado: 2026-12-15 16:42:39
 # Fuente: https://www.arena4viewer.co.in
 
 #EXTINF:-1 tvg-id="AV1" tvg-logo="" group-title="VACIO",AV1 
-http://127.0.0.1:6878/ace/getstream?id=ba7ae8913bc07a8221273768a49b0dd79b577b10
+http://127.0.0.1:6878/ace/getstream?id=52d05e0ed165b29dad70868cc5551c3b6e32a29d
 
 #EXTINF:-1 tvg-id="AV2" tvg-logo="" group-title="VACIO",AV2 
 http://127.0.0.1:6878/ace/getstream?id=3c867b7e274faf7250911ea50c829ee28df2d3af
@@ -14,301 +14,154 @@ http://127.0.0.1:6878/ace/getstream?id=ab4c5fa2ed40ef8badd883edb8c6b342e9488bea
 #EXTINF:-1 tvg-id="AV4" tvg-logo="" group-title="VACIO",AV4 
 http://127.0.0.1:6878/ace/getstream?id=2f16a6b197c10774a8b518f3c62dbe562c52d2d8
 
-#EXTINF:-1 tvg-id="AV5" tvg-logo="" group-title="TENNIS",AV 5 - TENNIS - NEXT GEN ATP FINALS - SEMIFINAL 1 [12/12/2026 - 19:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=590a76f5956024c75d3c0b0d8897723677845726
-
-#EXTINF:-1 tvg-id="AV5" tvg-logo="" group-title="TENNIS",AV 5 - TENNIS - NEXT GEN ATP FINALS - SEMIFINAL 2 [12/12/2026 - 20:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=590a76f5956024c75d3c0b0d8897723677845726
-
-#EXTINF:-1 tvg-id="AV5" tvg-logo="" group-title="TENNIS",AV 5 - TENNIS - NEXT GEN ATP FINALS - FINAL [13/12/2026 - 17:00 CET]
+#EXTINF:-1 tvg-id="AV5" tvg-logo="" group-title="VACIO",AV5 
 http://127.0.0.1:6878/ace/getstream?id=590a76f5956024c75d3c0b0d8897723677845726
 
 #EXTINF:-1 tvg-id="AV6" tvg-logo="" group-title="VACIO",AV6 
 http://127.0.0.1:6878/ace/getstream?id=ddbaea5fa3e707d2bd3f94b1dca30c1130f86783
 
-#EXTINF:-1 tvg-id="AV7" tvg-logo="" group-title="SOCCER",AV 7 - SOCCER - SPANISH LEAGUE - ELCHE-SEVILLA [11/12/2026 - 21:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=cd101f9de15832fe55317a092fc3d1644e4ff291
+#EXTINF:-1 tvg-id="AV7" tvg-logo="" group-title="SOCCER",AV 7 - SOCCER - SPANISH CUP - CARTAGENA-SEVILLA [15/12/2026 - 21:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=5e70d92b0bb5d520867937bd4fb5fb7a5248e938
 
-#EXTINF:-1 tvg-id="AV7" tvg-logo="" group-title="SOCCER",AV 7 - SOCCER - SPANISH LEAGUE - LEVANTE-ALAVES [12/12/2026 - 14:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=cd101f9de15832fe55317a092fc3d1644e4ff291
+#EXTINF:-1 tvg-id="AV7" tvg-logo="" group-title="SOCCER",AV 7 - SOCCER - SPANISH CUP - AROSA-ATLETICO DE MADRID [16/12/2026 - 21:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=5e70d92b0bb5d520867937bd4fb5fb7a5248e938
 
-#EXTINF:-1 tvg-id="AV7" tvg-logo="" group-title="SOCCER",AV 7 - SOCCER - SPANISH LEAGUE - VILLARREAL-RAYO VALLECANO [12/12/2026 - 16:15 CET]
-http://127.0.0.1:6878/ace/getstream?id=cd101f9de15832fe55317a092fc3d1644e4ff291
+#EXTINF:-1 tvg-id="AV7" tvg-logo="" group-title="SOCCER",AV 7 - SOCCER - SPANISH CUP - REAL AVILA-REAL MADRID [17/12/2026 - 21:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=5e70d92b0bb5d520867937bd4fb5fb7a5248e938
 
-#EXTINF:-1 tvg-id="AV7" tvg-logo="" group-title="SOCCER",AV 7 - SOCCER - SPANISH LEAGUE - MALAGA-BARCELONA [12/12/2026 - 18:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=cd101f9de15832fe55317a092fc3d1644e4ff291
+#EXTINF:-1 tvg-id="AV8" tvg-logo="" group-title="SOCCER",AV 8 - SOCCER - SPANISH CUP - CARTAGENA-SEVILLA [15/12/2026 - 21:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=43c4c353da63ad806e2c26a4ec747965c2ee045c
 
-#EXTINF:-1 tvg-id="AV7" tvg-logo="" group-title="SOCCER",AV 7 - SOCCER - SPANISH LEAGUE - DEPORTIVO-ATHLETIC CLUB [13/12/2026 - 16:15 CET]
-http://127.0.0.1:6878/ace/getstream?id=cd101f9de15832fe55317a092fc3d1644e4ff291
+#EXTINF:-1 tvg-id="AV8" tvg-logo="" group-title="SOCCER",AV 8 - SOCCER - SPANISH CUP - AROSA-ATLETICO DE MADRID [16/12/2026 - 21:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=43c4c353da63ad806e2c26a4ec747965c2ee045c
 
-#EXTINF:-1 tvg-id="AV8" tvg-logo="" group-title="SOCCER",AV 8 - SOCCER - SPANISH LEAGUE - ELCHE-SEVILLA [11/12/2026 - 21:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=a9c1c281f7968ad258de289ab2e26ef76f16991a
+#EXTINF:-1 tvg-id="AV8" tvg-logo="" group-title="SOCCER",AV 8 - SOCCER - SPANISH CUP - REAL AVILA-REAL MADRID [17/12/2026 - 21:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=43c4c353da63ad806e2c26a4ec747965c2ee045c
 
-#EXTINF:-1 tvg-id="AV8" tvg-logo="" group-title="SOCCER",AV 8 - SOCCER - SPANISH LEAGUE - LEVANTE-ALAVES [12/12/2026 - 14:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=a9c1c281f7968ad258de289ab2e26ef76f16991a
+#EXTINF:-1 tvg-id="AV9" tvg-logo="" group-title="SOCCER",AV 9 - SOCCER - SPANISH CUP - ZAMORA-REAL BETIS [15/12/2026 - 19:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=42c89fd560083de889fa3569f19a3cbd67abbf55
 
-#EXTINF:-1 tvg-id="AV8" tvg-logo="" group-title="SOCCER",AV 8 - SOCCER - SPANISH LEAGUE - VILLARREAL-RAYO VALLECANO [12/12/2026 - 16:15 CET]
-http://127.0.0.1:6878/ace/getstream?id=a9c1c281f7968ad258de289ab2e26ef76f16991a
+#EXTINF:-1 tvg-id="AV9" tvg-logo="" group-title="SOCCER",AV 9 - SOCCER - SPANISH CUP - SANT ANDREU-VALENCIA [16/12/2026 - 21:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=42c89fd560083de889fa3569f19a3cbd67abbf55
 
-#EXTINF:-1 tvg-id="AV8" tvg-logo="" group-title="SOCCER",AV 8 - SOCCER - SPANISH LEAGUE - MALAGA-BARCELONA [12/12/2026 - 18:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=a9c1c281f7968ad258de289ab2e26ef76f16991a
+#EXTINF:-1 tvg-id="AV9" tvg-logo="" group-title="SOCCER",AV 9 - SOCCER - SPANISH CUP - GRANADA-ATHLETIC CLUB [17/12/2026 - 21:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=42c89fd560083de889fa3569f19a3cbd67abbf55
 
-#EXTINF:-1 tvg-id="AV8" tvg-logo="" group-title="SOCCER",AV 8 - SOCCER - SPANISH LEAGUE - DEPORTIVO-ATHLETIC CLUB [13/12/2026 - 16:15 CET]
-http://127.0.0.1:6878/ace/getstream?id=a9c1c281f7968ad258de289ab2e26ef76f16991a
+#EXTINF:-1 tvg-id="AV10" tvg-logo="" group-title="SOCCER",AV 10 - SOCCER - SPANISH CUP - ZAMORA-REAL BETIS [15/12/2026 - 19:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=1e5d8d31adec1ec4483d549ed0d082a3bab91499
 
-#EXTINF:-1 tvg-id="AV9" tvg-logo="" group-title="SOCCER",AV 9 - SOCCER - SPANISH LEAGUE - VILLARREAL-RAYO VALLECANO [12/12/2026 - 16:15 CET]
-http://127.0.0.1:6878/ace/getstream?id=f063f909e29602ae8ba8207ecb0880dcc520c8a7
+#EXTINF:-1 tvg-id="AV10" tvg-logo="" group-title="SOCCER",AV 10 - SOCCER - SPANISH CUP - SANT ANDREU-VALENCIA [16/12/2026 - 21:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=1e5d8d31adec1ec4483d549ed0d082a3bab91499
 
-#EXTINF:-1 tvg-id="AV9" tvg-logo="" group-title="SOCCER",AV 9 - SOCCER - SPANISH LEAGUE - DEPORTIVO-ATHLETIC CLUB [13/12/2026 - 16:15 CET]
-http://127.0.0.1:6878/ace/getstream?id=f063f909e29602ae8ba8207ecb0880dcc520c8a7
+#EXTINF:-1 tvg-id="AV10" tvg-logo="" group-title="SOCCER",AV 10 - SOCCER - SPANISH CUP - GRANADA-ATHLETIC CLUB [17/12/2026 - 21:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=1e5d8d31adec1ec4483d549ed0d082a3bab91499
 
-#EXTINF:-1 tvg-id="AV10" tvg-logo="" group-title="SOCCER",AV 10 - SOCCER - SPANISH LEAGUE - VILLARREAL-RAYO VALLECANO [12/12/2026 - 16:15 CET]
-http://127.0.0.1:6878/ace/getstream?id=242980457bacfb9ac430557c7d7a21dbf492aa74
+#EXTINF:-1 tvg-id="AV11" tvg-logo="" group-title="SOCCER",AV 11 - SOCCER - SAUDI PRO LEAGUE - AL AHLI-AL ETTIFAQ [15/12/2026 - 18:30 CET]
+http://127.0.0.1:6878/ace/getstream?id=5c3503694678989bf60972a3aa4b2051feaacbeb
 
-#EXTINF:-1 tvg-id="AV10" tvg-logo="" group-title="SOCCER",AV 10 - SOCCER - SPANISH LEAGUE - DEPORTIVO-ATHLETIC CLUB [13/12/2026 - 16:15 CET]
-http://127.0.0.1:6878/ace/getstream?id=242980457bacfb9ac430557c7d7a21dbf492aa74
+#EXTINF:-1 tvg-id="AV11" tvg-logo="" group-title="SOCCER",AV 11 - SOCCER - SAUDI PRO LEAGUE - AL FAYHA-AL NASSR [16/12/2026 - 18:30 CET]
+http://127.0.0.1:6878/ace/getstream?id=5c3503694678989bf60972a3aa4b2051feaacbeb
 
-#EXTINF:-1 tvg-id="AV11" tvg-logo="" group-title="SOCCER",AV 11 - SOCCER - PREMIER LEAGUE - MANCHESTER CITY-CHELSEA [12/12/2026 - 18:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=3a9f779394def3b1000551ea26b2c7f17b32e9eb
+#EXTINF:-1 tvg-id="AV11" tvg-logo="" group-title="SOCCER",AV 11 - SOCCER - SAUDI PRO LEAGUE - AL HILAL-ABHA CLUB [17/12/2026 - 18:30 CET]
+http://127.0.0.1:6878/ace/getstream?id=5c3503694678989bf60972a3aa4b2051feaacbeb
 
-#EXTINF:-1 tvg-id="AV11" tvg-logo="" group-title="SOCCER",AV 11 - SOCCER - ARGENTINA LEAGUE - ROSARIO CENTRAL-RIVER PLATE [12/12/2026 - 23:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=3a9f779394def3b1000551ea26b2c7f17b32e9eb
+#EXTINF:-1 tvg-id="AV11" tvg-logo="" group-title="SOCCER",AV 11 - SOCCER - UEFA CONFERENCE LEAGUE - AJAX-GETAFE [17/12/2026 - 21:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=5c3503694678989bf60972a3aa4b2051feaacbeb
 
-#EXTINF:-1 tvg-id="AV12" tvg-logo="" group-title="SOCCER",AV 12 - SOCCER - PREMIER LEAGUE - MANCHESTER CITY-CHELSEA [12/12/2026 - 18:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=15d2861a5994b398aecd5b176fa11e42b24b601e
+#EXTINF:-1 tvg-id="AV12" tvg-logo="" group-title="SOCCER",AV 12 - SOCCER - SAUDI PRO LEAGUE - AL AHLI-AL ETTIFAQ [15/12/2026 - 18:30 CET]
+http://127.0.0.1:6878/ace/getstream?id=0dcdaef919482b61a0b2c5fba7c1d5ae3d29d5c5
 
-#EXTINF:-1 tvg-id="AV12" tvg-logo="" group-title="SOCCER",AV 12 - SOCCER - ARGENTINA LEAGUE - ROSARIO CENTRAL-RIVER PLATE [12/12/2026 - 23:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=15d2861a5994b398aecd5b176fa11e42b24b601e
+#EXTINF:-1 tvg-id="AV12" tvg-logo="" group-title="SOCCER",AV 12 - SOCCER - SAUDI PRO LEAGUE - AL FAYHA-AL NASSR [16/12/2026 - 18:30 CET]
+http://127.0.0.1:6878/ace/getstream?id=0dcdaef919482b61a0b2c5fba7c1d5ae3d29d5c5
 
-#EXTINF:-1 tvg-id="AV13" tvg-logo="" group-title="PADDLE",AV 13 - PADDLE - PREMIER PADDLE - MASTER FINAL-WOMEN QUARTERS [11/12/2026 - 13:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=7334617fd5256ee9d60f4178efbe8992eed215a2
+#EXTINF:-1 tvg-id="AV12" tvg-logo="" group-title="SOCCER",AV 12 - SOCCER - SAUDI PRO LEAGUE - AL HILAL-ABHA CLUB [17/12/2026 - 18:30 CET]
+http://127.0.0.1:6878/ace/getstream?id=0dcdaef919482b61a0b2c5fba7c1d5ae3d29d5c5
 
-#EXTINF:-1 tvg-id="AV13" tvg-logo="" group-title="PADDLE",AV 13 - PADDLE - PREMIER PADDLE - MASTER FINAL-MEN QUARTERS [11/12/2026 - 14:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=7334617fd5256ee9d60f4178efbe8992eed215a2
+#EXTINF:-1 tvg-id="AV12" tvg-logo="" group-title="SOCCER",AV 12 - SOCCER - UEFA CONFERENCE LEAGUE - AJAX-GETAFE [17/12/2026 - 21:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=0dcdaef919482b61a0b2c5fba7c1d5ae3d29d5c5
 
-#EXTINF:-1 tvg-id="AV13" tvg-logo="" group-title="PADDLE",AV 13 - PADDLE - PREMIER PADDLE - MASTER FINAL-WOMEN QUARTERS [11/12/2026 - 16:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=7334617fd5256ee9d60f4178efbe8992eed215a2
+#EXTINF:-1 tvg-id="AV13" tvg-logo="" group-title="VACIO",AV13 
+http://127.0.0.1:6878/ace/getstream?id=d89fe597b289bc7cbad08d88a23d47f6f86e5ac4
 
-#EXTINF:-1 tvg-id="AV13" tvg-logo="" group-title="PADDLE",AV 13 - PADDLE - PREMIER PADDLE - MASTER FINAL-MEN QUARTERS [11/12/2026 - 17:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=7334617fd5256ee9d60f4178efbe8992eed215a2
+#EXTINF:-1 tvg-id="AV14" tvg-logo="" group-title="VACIO",AV14 
+http://127.0.0.1:6878/ace/getstream?id=b4e0679a52fe398cda00850236dfdc0ce17631f6
 
-#EXTINF:-1 tvg-id="AV13" tvg-logo="" group-title="PADDLE",AV 13 - PADDLE - PREMIER PADDLE - MASTER FINAL-WOMEN SEMIFINAL [12/12/2026 - 11:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=7334617fd5256ee9d60f4178efbe8992eed215a2
+#EXTINF:-1 tvg-id="AV15" tvg-logo="" group-title="BASKETBALL",AV 15 - BASKETBALL - EUROLEAGUE - VALENCIA-DUBAI [15/12/2026 - 20:30 CET]
+http://127.0.0.1:6878/ace/getstream?id=b65df41ddfe4562f33f8988f4d58be79bf11321d
 
-#EXTINF:-1 tvg-id="AV13" tvg-logo="" group-title="PADDLE",AV 13 - PADDLE - PREMIER PADDLE - MASTER FINAL-MEN SEMIFINAL [12/12/2026 - 13:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=7334617fd5256ee9d60f4178efbe8992eed215a2
+#EXTINF:-1 tvg-id="AV15" tvg-logo="" group-title="BASKETBALL",AV 15 - BASKETBALL - EUROCUP - ROMA-TENERIFE [16/12/2026 - 20:30 CET]
+http://127.0.0.1:6878/ace/getstream?id=b65df41ddfe4562f33f8988f4d58be79bf11321d
 
-#EXTINF:-1 tvg-id="AV13" tvg-logo="" group-title="PADDLE",AV 13 - PADDLE - PREMIER PADDLE - MASTER FINAL-WOMEN SEMIFINAL [12/12/2026 - 15:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=7334617fd5256ee9d60f4178efbe8992eed215a2
+#EXTINF:-1 tvg-id="AV15" tvg-logo="" group-title="BASKETBALL",AV 15 - BASKETBALL - EUROLEAGUE - REAL MADRID-VALENCIA [17/12/2026 - 20:45 CET]
+http://127.0.0.1:6878/ace/getstream?id=b65df41ddfe4562f33f8988f4d58be79bf11321d
 
-#EXTINF:-1 tvg-id="AV13" tvg-logo="" group-title="PADDLE",AV 13 - PADDLE - PREMIER PADDLE - MASTER FINAL-MEN SEMIFINAL [12/12/2026 - 17:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=7334617fd5256ee9d60f4178efbe8992eed215a2
+#EXTINF:-1 tvg-id="AV16" tvg-logo="" group-title="BASKETBALL",AV 16 - BASKETBALL - EUROLEAGUE - VALENCIA-DUBAI [15/12/2026 - 20:30 CET]
+http://127.0.0.1:6878/ace/getstream?id=cf84c9645d065b4dc733f149193fa5e721ee4b42
 
-#EXTINF:-1 tvg-id="AV13" tvg-logo="" group-title="PADDLE",AV 13 - PADDLE - PREMIER PADDLE - MASTER FINAL-WOMEN FINAL [13/12/2026 - 16:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=7334617fd5256ee9d60f4178efbe8992eed215a2
+#EXTINF:-1 tvg-id="AV16" tvg-logo="" group-title="BASKETBALL",AV 16 - BASKETBALL - EUROCUP - ROMA-TENERIFE [16/12/2026 - 20:30 CET]
+http://127.0.0.1:6878/ace/getstream?id=cf84c9645d065b4dc733f149193fa5e721ee4b42
 
-#EXTINF:-1 tvg-id="AV13" tvg-logo="" group-title="PADDLE",AV 13 - PADDLE - PREMIER PADDLE - MASTER FINAL-MEN FINAL [13/12/2026 - 18:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=7334617fd5256ee9d60f4178efbe8992eed215a2
+#EXTINF:-1 tvg-id="AV16" tvg-logo="" group-title="BASKETBALL",AV 16 - BASKETBALL - EUROLEAGUE - REAL MADRID-VALENCIA [17/12/2026 - 20:45 CET]
+http://127.0.0.1:6878/ace/getstream?id=cf84c9645d065b4dc733f149193fa5e721ee4b42
 
-#EXTINF:-1 tvg-id="AV14" tvg-logo="" group-title="PADDLE",AV 14 - PADDLE - PREMIER PADDLE - MASTER FINAL-WOMEN QUARTERS [11/12/2026 - 13:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=8322b1a5299dad6fbb4630500457b930dc874a30
+#EXTINF:-1 tvg-id="AV17" tvg-logo="" group-title="VACIO",AV17 
+http://127.0.0.1:6878/ace/getstream?id=8984eba370167ec1dbaf7e1a3625f7390a1fa5de
 
-#EXTINF:-1 tvg-id="AV14" tvg-logo="" group-title="PADDLE",AV 14 - PADDLE - PREMIER PADDLE - MASTER FINAL-MEN QUARTERS [11/12/2026 - 14:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=8322b1a5299dad6fbb4630500457b930dc874a30
+#EXTINF:-1 tvg-id="AV18" tvg-logo="" group-title="VACIO",AV18 
+http://127.0.0.1:6878/ace/getstream?id=ae3df9af80673891226817f0f8839542745b06e8
 
-#EXTINF:-1 tvg-id="AV14" tvg-logo="" group-title="PADDLE",AV 14 - PADDLE - PREMIER PADDLE - MASTER FINAL-WOMEN QUARTERS [11/12/2026 - 16:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=8322b1a5299dad6fbb4630500457b930dc874a30
+#EXTINF:-1 tvg-id="AV19" tvg-logo="" group-title="SOCCER",AV 19 - SOCCER - ITALIAN CUP - BOLOGNA-PALERMO [15/12/2026 - 21:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=716a1ac0a0145f58fcf956f4f0f498cda3508a7b
 
-#EXTINF:-1 tvg-id="AV14" tvg-logo="" group-title="PADDLE",AV 14 - PADDLE - PREMIER PADDLE - MASTER FINAL-MEN QUARTERS [11/12/2026 - 17:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=8322b1a5299dad6fbb4630500457b930dc874a30
+#EXTINF:-1 tvg-id="AV19" tvg-logo="" group-title="SOCCER (W)",AV 19 - SOCCER (W) - SPANISH LEAGUE - COSTA ADEJE TENERIFE-ALAVES [16/12/2026 - 20:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=716a1ac0a0145f58fcf956f4f0f498cda3508a7b
 
-#EXTINF:-1 tvg-id="AV14" tvg-logo="" group-title="PADDLE",AV 14 - PADDLE - PREMIER PADDLE - MASTER FINAL-WOMEN SEMIFINAL [12/12/2026 - 11:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=8322b1a5299dad6fbb4630500457b930dc874a30
+#EXTINF:-1 tvg-id="AV20" tvg-logo="" group-title="SOCCER",AV 20 - SOCCER - ITALIAN CUP - BOLOGNA-PALERMO [15/12/2026 - 21:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=53a19b9569bc86e3a596042ddd33c4a63605f1e4
 
-#EXTINF:-1 tvg-id="AV14" tvg-logo="" group-title="PADDLE",AV 14 - PADDLE - PREMIER PADDLE - MASTER FINAL-MEN SEMIFINAL [12/12/2026 - 13:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=8322b1a5299dad6fbb4630500457b930dc874a30
+#EXTINF:-1 tvg-id="AV20" tvg-logo="" group-title="SOCCER (W)",AV 20 - SOCCER (W) - SPANISH LEAGUE - COSTA ADEJE TENERIFE-ALAVES [16/12/2026 - 20:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=53a19b9569bc86e3a596042ddd33c4a63605f1e4
 
-#EXTINF:-1 tvg-id="AV14" tvg-logo="" group-title="PADDLE",AV 14 - PADDLE - PREMIER PADDLE - MASTER FINAL-WOMEN SEMIFINAL [12/12/2026 - 15:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=8322b1a5299dad6fbb4630500457b930dc874a30
+#EXTINF:-1 tvg-id="AV21" tvg-logo="" group-title="SOCCER",AV 21 - SOCCER - SPANISH CUP - MIRANDES-DEPORTIVO [16/12/2026 - 21:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=6b953b17bc380f95252637b6259025e31029f8e1
 
-#EXTINF:-1 tvg-id="AV14" tvg-logo="" group-title="PADDLE",AV 14 - PADDLE - PREMIER PADDLE - MASTER FINAL-MEN SEMIFINAL [12/12/2026 - 17:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=8322b1a5299dad6fbb4630500457b930dc874a30
+#EXTINF:-1 tvg-id="AV21" tvg-logo="" group-title="SOCCER",AV 21 - SOCCER - SPANISH CUP - CADIZ-SPORTING GIJON [17/12/2026 - 19:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=6b953b17bc380f95252637b6259025e31029f8e1
 
-#EXTINF:-1 tvg-id="AV14" tvg-logo="" group-title="PADDLE",AV 14 - PADDLE - PREMIER PADDLE - MASTER FINAL-WOMEN FINAL [13/12/2026 - 16:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=8322b1a5299dad6fbb4630500457b930dc874a30
-
-#EXTINF:-1 tvg-id="AV14" tvg-logo="" group-title="PADDLE",AV 14 - PADDLE - PREMIER PADDLE - MASTER FINAL-MEN FINAL [13/12/2026 - 18:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=8322b1a5299dad6fbb4630500457b930dc874a30
-
-#EXTINF:-1 tvg-id="AV15" tvg-logo="" group-title="PADDLE",AV 15 - PADDLE - PREMIER PADDLE - MASTER FINAL-WOMEN QUARTERS [11/12/2026 - 13:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=e8cb140fd464e9c981526eb9bf914b930368203d
-
-#EXTINF:-1 tvg-id="AV15" tvg-logo="" group-title="PADDLE",AV 15 - PADDLE - PREMIER PADDLE - MASTER FINAL-MEN QUARTERS [11/12/2026 - 14:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=e8cb140fd464e9c981526eb9bf914b930368203d
-
-#EXTINF:-1 tvg-id="AV15" tvg-logo="" group-title="PADDLE",AV 15 - PADDLE - PREMIER PADDLE - MASTER FINAL-WOMEN SEMIFINAL [12/12/2026 - 11:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=e8cb140fd464e9c981526eb9bf914b930368203d
-
-#EXTINF:-1 tvg-id="AV15" tvg-logo="" group-title="PADDLE",AV 15 - PADDLE - PREMIER PADDLE - MASTER FINAL-MEN SEMIFINAL [12/12/2026 - 13:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=e8cb140fd464e9c981526eb9bf914b930368203d
-
-#EXTINF:-1 tvg-id="AV15" tvg-logo="" group-title="PADDLE",AV 15 - PADDLE - PREMIER PADDLE - MASTER FINAL-MEN SEMIFINAL [12/12/2026 - 17:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=e8cb140fd464e9c981526eb9bf914b930368203d
-
-#EXTINF:-1 tvg-id="AV15" tvg-logo="" group-title="SOCCER",AV 15 - SOCCER - SAUDI PRO LEAGUE - AL NASSR-AL SHABAB [12/12/2026 - 18:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=e8cb140fd464e9c981526eb9bf914b930368203d
-
-#EXTINF:-1 tvg-id="AV15" tvg-logo="" group-title="SOCCER",AV 15 - SOCCER - ARGENTINA LEAGUE - ROSARIO CENTRAL-RIVER PLATE [12/12/2026 - 23:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=e8cb140fd464e9c981526eb9bf914b930368203d
-
-#EXTINF:-1 tvg-id="AV15" tvg-logo="" group-title="BASKETBALL",AV 15 - BASKETBALL - SPANISH LEAGUE - CORUÑA-BASKONIA [13/12/2026 - 12:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=e8cb140fd464e9c981526eb9bf914b930368203d
-
-#EXTINF:-1 tvg-id="AV15" tvg-logo="" group-title="PADDLE",AV 15 - PADDLE - PREMIER PADDLE - MASTER FINAL-WOMEN FINAL [13/12/2026 - 16:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=e8cb140fd464e9c981526eb9bf914b930368203d
-
-#EXTINF:-1 tvg-id="AV15" tvg-logo="" group-title="PADDLE",AV 15 - PADDLE - PREMIER PADDLE - MASTER FINAL-MEN FINAL [13/12/2026 - 18:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=e8cb140fd464e9c981526eb9bf914b930368203d
-
-#EXTINF:-1 tvg-id="AV16" tvg-logo="" group-title="PADDLE",AV 16 - PADDLE - PREMIER PADDLE - MASTER FINAL-WOMEN QUARTERS [11/12/2026 - 13:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=067cb27a186f2d8807e9628de72eef18c7fcfdab
-
-#EXTINF:-1 tvg-id="AV16" tvg-logo="" group-title="PADDLE",AV 16 - PADDLE - PREMIER PADDLE - MASTER FINAL-MEN QUARTERS [11/12/2026 - 14:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=067cb27a186f2d8807e9628de72eef18c7fcfdab
-
-#EXTINF:-1 tvg-id="AV16" tvg-logo="" group-title="PADDLE",AV 16 - PADDLE - PREMIER PADDLE - MASTER FINAL-WOMEN SEMIFINAL [12/12/2026 - 11:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=067cb27a186f2d8807e9628de72eef18c7fcfdab
-
-#EXTINF:-1 tvg-id="AV16" tvg-logo="" group-title="PADDLE",AV 16 - PADDLE - PREMIER PADDLE - MASTER FINAL-MEN SEMIFINAL [12/12/2026 - 13:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=067cb27a186f2d8807e9628de72eef18c7fcfdab
-
-#EXTINF:-1 tvg-id="AV16" tvg-logo="" group-title="PADDLE",AV 16 - PADDLE - PREMIER PADDLE - MASTER FINAL-MEN SEMIFINAL [12/12/2026 - 17:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=067cb27a186f2d8807e9628de72eef18c7fcfdab
-
-#EXTINF:-1 tvg-id="AV16" tvg-logo="" group-title="SOCCER",AV 16 - SOCCER - SAUDI PRO LEAGUE - AL NASSR-AL SHABAB [12/12/2026 - 18:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=067cb27a186f2d8807e9628de72eef18c7fcfdab
-
-#EXTINF:-1 tvg-id="AV16" tvg-logo="" group-title="SOCCER",AV 16 - SOCCER - ARGENTINA LEAGUE - ROSARIO CENTRAL-RIVER PLATE [12/12/2026 - 23:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=067cb27a186f2d8807e9628de72eef18c7fcfdab
-
-#EXTINF:-1 tvg-id="AV16" tvg-logo="" group-title="BASKETBALL",AV 16 - BASKETBALL - SPANISH LEAGUE - CORUÑA-BASKONIA [13/12/2026 - 12:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=067cb27a186f2d8807e9628de72eef18c7fcfdab
-
-#EXTINF:-1 tvg-id="AV16" tvg-logo="" group-title="PADDLE",AV 16 - PADDLE - PREMIER PADDLE - MASTER FINAL-WOMEN FINAL [13/12/2026 - 16:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=067cb27a186f2d8807e9628de72eef18c7fcfdab
-
-#EXTINF:-1 tvg-id="AV16" tvg-logo="" group-title="PADDLE",AV 16 - PADDLE - PREMIER PADDLE - MASTER FINAL-MEN FINAL [13/12/2026 - 18:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=067cb27a186f2d8807e9628de72eef18c7fcfdab
-
-#EXTINF:-1 tvg-id="AV17" tvg-logo="" group-title="SOCCER",AV 17 - SOCCER - PREMIER LEAGUE - LIVERPOOL-LEEDS [12/12/2026 - 16:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=00ed130ae83bfe4db7825b6568269168b2696786
-
-#EXTINF:-1 tvg-id="AV17" tvg-logo="" group-title="SOCCER",AV 17 - SOCCER - PREMIER LEAGUE - MANCHESTER CITY-CHELSEA [12/12/2026 - 18:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=00ed130ae83bfe4db7825b6568269168b2696786
-
-#EXTINF:-1 tvg-id="AV17" tvg-logo="" group-title="SOCCER (W)",AV 17 - SOCCER (W) - SPANISH LEAGUE - ALAVES-REAL MADRID [12/12/2026 - 20:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=00ed130ae83bfe4db7825b6568269168b2696786
-
-#EXTINF:-1 tvg-id="AV17" tvg-logo="" group-title="SOCCER (W)",AV 17 - SOCCER (W) - SPANISH LEAGUE - REAL SOCIEDAD-ATLETICO DE MADRID [13/12/2026 - 12:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=00ed130ae83bfe4db7825b6568269168b2696786
-
-#EXTINF:-1 tvg-id="AV17" tvg-logo="" group-title="SOCCER",AV 17 - SOCCER - PREMIER LEAGUE - ARSENAL-BOURNEMOUTH [13/12/2026 - 15:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=00ed130ae83bfe4db7825b6568269168b2696786
-
-#EXTINF:-1 tvg-id="AV17" tvg-logo="" group-title="SOCCER",AV 17 - SOCCER - PREMIER LEAGUE - COVENTRY-ASTON VILLA [13/12/2026 - 17:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=00ed130ae83bfe4db7825b6568269168b2696786
-
-#EXTINF:-1 tvg-id="AV17" tvg-logo="" group-title="SOCCER",AV 17 - SOCCER - PREMIER LEAGUE - CRYSTAL PALACE-MANCHESTER UNITED [13/12/2026 - 20:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=00ed130ae83bfe4db7825b6568269168b2696786
-
-#EXTINF:-1 tvg-id="AV17" tvg-logo="" group-title="SOCCER",AV 17 - SOCCER - PREMIER LEAGUE - HULL CITY-TOTTENHAM [14/12/2026 - 21:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=00ed130ae83bfe4db7825b6568269168b2696786
-
-#EXTINF:-1 tvg-id="AV18" tvg-logo="" group-title="SOCCER",AV 18 - SOCCER - PREMIER LEAGUE - LIVERPOOL-LEEDS [12/12/2026 - 16:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=08a599ef7a03d88708a7e9f4d7b2d2136b29ebf8
-
-#EXTINF:-1 tvg-id="AV18" tvg-logo="" group-title="SOCCER",AV 18 - SOCCER - PREMIER LEAGUE - MANCHESTER CITY-CHELSEA [12/12/2026 - 18:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=08a599ef7a03d88708a7e9f4d7b2d2136b29ebf8
-
-#EXTINF:-1 tvg-id="AV18" tvg-logo="" group-title="SOCCER (W)",AV 18 - SOCCER (W) - SPANISH LEAGUE - ALAVES-REAL MADRID [12/12/2026 - 20:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=08a599ef7a03d88708a7e9f4d7b2d2136b29ebf8
-
-#EXTINF:-1 tvg-id="AV18" tvg-logo="" group-title="SOCCER (W)",AV 18 - SOCCER (W) - SPANISH LEAGUE - REAL SOCIEDAD-ATLETICO DE MADRID [13/12/2026 - 12:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=08a599ef7a03d88708a7e9f4d7b2d2136b29ebf8
-
-#EXTINF:-1 tvg-id="AV18" tvg-logo="" group-title="SOCCER",AV 18 - SOCCER - PREMIER LEAGUE - ARSENAL-BOURNEMOUTH [13/12/2026 - 15:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=08a599ef7a03d88708a7e9f4d7b2d2136b29ebf8
-
-#EXTINF:-1 tvg-id="AV18" tvg-logo="" group-title="SOCCER",AV 18 - SOCCER - PREMIER LEAGUE - COVENTRY-ASTON VILLA [13/12/2026 - 17:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=08a599ef7a03d88708a7e9f4d7b2d2136b29ebf8
-
-#EXTINF:-1 tvg-id="AV18" tvg-logo="" group-title="SOCCER",AV 18 - SOCCER - PREMIER LEAGUE - CRYSTAL PALACE-MANCHESTER UNITED [13/12/2026 - 20:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=08a599ef7a03d88708a7e9f4d7b2d2136b29ebf8
-
-#EXTINF:-1 tvg-id="AV18" tvg-logo="" group-title="SOCCER",AV 18 - SOCCER - PREMIER LEAGUE - HULL CITY-TOTTENHAM [14/12/2026 - 21:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=08a599ef7a03d88708a7e9f4d7b2d2136b29ebf8
-
-#EXTINF:-1 tvg-id="AV19" tvg-logo="" group-title="SOCCER (W)",AV 19 - SOCCER (W) - SPANISH LEAGUE - VALENCIA-BARCELONA [12/12/2026 - 16:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=4c39f7ca19dd7300ec8b2d8594897a672064c421
-
-#EXTINF:-1 tvg-id="AV19" tvg-logo="" group-title="SOCCER (W)",AV 19 - SOCCER (W) - SPANISH LEAGUE - GRANADA-ATHLETIC CLUB [13/12/2026 - 12:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=4c39f7ca19dd7300ec8b2d8594897a672064c421
-
-#EXTINF:-1 tvg-id="AV19" tvg-logo="" group-title="SOCCER",AV 19 - SOCCER - PREMIER LEAGUE - BRIGHTON-EVERTON [13/12/2026 - 15:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=4c39f7ca19dd7300ec8b2d8594897a672064c421
-
-#EXTINF:-1 tvg-id="AV19" tvg-logo="" group-title="SOCCER (W)",AV 19 - SOCCER (W) - SPANISH LEAGUE - TENERIFE-EIBAR [13/12/2026 - 17:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=4c39f7ca19dd7300ec8b2d8594897a672064c421
-
-#EXTINF:-1 tvg-id="AV19" tvg-logo="" group-title="FOOTBALL",AV 19 - FOOTBALL - USA NFL - PACKERS-BILLS [14/12/2026 - 02:20 CET]
-http://127.0.0.1:6878/ace/getstream?id=4c39f7ca19dd7300ec8b2d8594897a672064c421
-
-#EXTINF:-1 tvg-id="AV20" tvg-logo="" group-title="SOCCER (W)",AV 20 - SOCCER (W) - SPANISH LEAGUE - VALENCIA-BARCELONA [12/12/2026 - 16:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=4d4cfd9d2cc76db9630f78b6c73c630c7d49e55c
-
-#EXTINF:-1 tvg-id="AV20" tvg-logo="" group-title="SOCCER (W)",AV 20 - SOCCER (W) - SPANISH LEAGUE - GRANADA-ATHLETIC CLUB [13/12/2026 - 12:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=4d4cfd9d2cc76db9630f78b6c73c630c7d49e55c
-
-#EXTINF:-1 tvg-id="AV20" tvg-logo="" group-title="SOCCER",AV 20 - SOCCER - PREMIER LEAGUE - BRIGHTON-EVERTON [13/12/2026 - 15:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=4d4cfd9d2cc76db9630f78b6c73c630c7d49e55c
-
-#EXTINF:-1 tvg-id="AV20" tvg-logo="" group-title="SOCCER (W)",AV 20 - SOCCER (W) - SPANISH LEAGUE - TENERIFE-EIBAR [13/12/2026 - 17:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=4d4cfd9d2cc76db9630f78b6c73c630c7d49e55c
-
-#EXTINF:-1 tvg-id="AV20" tvg-logo="" group-title="FOOTBALL",AV 20 - FOOTBALL - USA NFL - PACKERS-BILLS [14/12/2026 - 02:20 CET]
-http://127.0.0.1:6878/ace/getstream?id=4d4cfd9d2cc76db9630f78b6c73c630c7d49e55c
-
-#EXTINF:-1 tvg-id="AV21" tvg-logo="" group-title="SOCCER",AV 21 - SOCCER - SPANISH LEAGUE - LEVANTE-ALAVES [12/12/2026 - 14:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=2480f58444c930657635c2303ca48afc14ee82a1
-
-#EXTINF:-1 tvg-id="AV21" tvg-logo="" group-title="SOCCER",AV 21 - SOCCER - SPANISH LEAGUE - VILLARREAL-RAYO VALLECANO [12/12/2026 - 16:15 CET]
-http://127.0.0.1:6878/ace/getstream?id=2480f58444c930657635c2303ca48afc14ee82a1
-
-#EXTINF:-1 tvg-id="AV21" tvg-logo="" group-title="SOCCER",AV 21 - SOCCER - SPANISH LEAGUE - MALAGA-BARCELONA [12/12/2026 - 18:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=2480f58444c930657635c2303ca48afc14ee82a1
-
-#EXTINF:-1 tvg-id="AV22" tvg-logo="" group-title="SOCCER",AV 22 - SOCCER - SPANISH LEAGUE - LEVANTE-ALAVES [12/12/2026 - 14:00 CET]
+#EXTINF:-1 tvg-id="AV22" tvg-logo="" group-title="SOCCER",AV 22 - SOCCER - SPANISH CUP - MIRANDES-DEPORTIVO [16/12/2026 - 21:00 CET]
 http://127.0.0.1:6878/ace/getstream?id=469d921f4452a279b76dc4df1d3146dfba900a35
 
-#EXTINF:-1 tvg-id="AV22" tvg-logo="" group-title="SOCCER",AV 22 - SOCCER - SPANISH LEAGUE - VILLARREAL-RAYO VALLECANO [12/12/2026 - 16:15 CET]
+#EXTINF:-1 tvg-id="AV22" tvg-logo="" group-title="SOCCER",AV 22 - SOCCER - SPANISH CUP - CADIZ-SPORTING GIJON [17/12/2026 - 19:00 CET]
 http://127.0.0.1:6878/ace/getstream?id=469d921f4452a279b76dc4df1d3146dfba900a35
 
-#EXTINF:-1 tvg-id="AV22" tvg-logo="" group-title="SOCCER",AV 22 - SOCCER - SPANISH LEAGUE - MALAGA-BARCELONA [12/12/2026 - 18:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=469d921f4452a279b76dc4df1d3146dfba900a35
-
-#EXTINF:-1 tvg-id="AV23" tvg-logo="" group-title="VACIO",AV23 
+#EXTINF:-1 tvg-id="AV23" tvg-logo="" group-title="SOCCER",AV 23 - SOCCER - SPANISH CUP - CASTELLON-ALBACETE [16/12/2026 - 19:00 CET]
 http://127.0.0.1:6878/ace/getstream?id=4d05f479161dfc47c7fa99156ad35d6f255ce4ab
 
-#EXTINF:-1 tvg-id="AV24" tvg-logo="" group-title="VACIO",AV24 
+#EXTINF:-1 tvg-id="AV23" tvg-logo="" group-title="SOCCER",AV 23 - SOCCER - SPANISH CUP - ANDORRA-TENERIFE [17/12/2026 - 19:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=4d05f479161dfc47c7fa99156ad35d6f255ce4ab
+
+#EXTINF:-1 tvg-id="AV24" tvg-logo="" group-title="SOCCER",AV 24 - SOCCER - SPANISH CUP - CASTELLON-ALBACETE [16/12/2026 - 19:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=03ca98771e5977e4e2336a446755b78bc758fd95
+
+#EXTINF:-1 tvg-id="AV24" tvg-logo="" group-title="SOCCER",AV 24 - SOCCER - SPANISH CUP - ANDORRA-TENERIFE [17/12/2026 - 19:00 CET]
 http://127.0.0.1:6878/ace/getstream?id=03ca98771e5977e4e2336a446755b78bc758fd95
 
 #EXTINF:-1 tvg-id="AV25" tvg-logo="" group-title="VACIO",AV25 
 http://127.0.0.1:6878/ace/getstream?id=f8b0eae8fda973cf426311541d1668aa592f0a8c
 
-#EXTINF:-1 tvg-id="AV26" tvg-logo="" group-title="VACIO",AV26 
+#EXTINF:-1 tvg-id="AV26" tvg-logo="" group-title="SOCCER",AV 26 - SOCCER - SPANISH CUP - CE EUROPA-MALAGA [15/12/2026 - 19:00 CET]
 http://127.0.0.1:6878/ace/getstream?id=898687650f0735e2cb74669f6fb499cd4b8b25b6
 
-#EXTINF:-1 tvg-id="AV27" tvg-logo="" group-title="VACIO",AV27 
+#EXTINF:-1 tvg-id="AV26" tvg-logo="" group-title="SOCCER",AV 26 - SOCCER - SPANISH CUP - GIRONA-ALAVES [16/12/2026 - 19:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=898687650f0735e2cb74669f6fb499cd4b8b25b6
+
+#EXTINF:-1 tvg-id="AV26" tvg-logo="" group-title="SOCCER",AV 26 - SOCCER - UEFA CONFERENCE LEAGUE - PANATHINAIKOS-BRIGHTON [17/12/2026 - 21:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=898687650f0735e2cb74669f6fb499cd4b8b25b6
+
+#EXTINF:-1 tvg-id="AV27" tvg-logo="" group-title="SOCCER",AV 27 - SOCCER - SPANISH CUP - RAYO MAJADAHONDA-OSASUNA [16/12/2026 - 21:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=53c1336a95fc25289ecc027763509a9bc95f0d27
+
+#EXTINF:-1 tvg-id="AV27" tvg-logo="" group-title="SOCCER",AV 27 - SOCCER - UEFA CONFERENCE LEAGUE - SIMULCAST [17/12/2026 - 21:00 CET]
 http://127.0.0.1:6878/ace/getstream?id=53c1336a95fc25289ecc027763509a9bc95f0d27
 
 #EXTINF:-1 tvg-id="AV28" tvg-logo="" group-title="VACIO",AV28 
@@ -324,21 +177,30 @@ http://127.0.0.1:6878/ace/getstream?id=7bd9d072b65919352bda907b472961641e6e2930
 http://127.0.0.1:6878/ace/getstream?id=7a8c26ece4d1ce106225a2bc66260f6a5b9be913
 
 #EXTINF:-1 tvg-id="AV32" tvg-logo="" group-title="VACIO",AV32 
-http://127.0.0.1:6878/ace/getstream?id=e33f30c8bd21ea5f8231566efa3eb95f4dcaa301
+http://127.0.0.1:6878/ace/getstream?id=64753ffd1200963be82cd6d88433f973704b8dec
 
 #EXTINF:-1 tvg-id="AV33" tvg-logo="" group-title="VACIO",AV33 
-http://127.0.0.1:6878/ace/getstream?id=81fdcf0191fac6115e282720e9961bb15972a870
+http://127.0.0.1:6878/ace/getstream?id=a69ee34b6a1760accab78b709c80e86b16a1399f
 
 #EXTINF:-1 tvg-id="AV34" tvg-logo="" group-title="VACIO",AV34 
-http://127.0.0.1:6878/ace/getstream?id=8d20c81769b0892115495f456111ffdf2a2eb9e0
+http://127.0.0.1:6878/ace/getstream?id=47b8132d8b6e7989eac9506666cdebc3069b53fb
 
 #EXTINF:-1 tvg-id="AV35" tvg-logo="" group-title="VACIO",AV35 
-http://127.0.0.1:6878/ace/getstream?id=456ec9a0fa96937b0e29feb502ef5a4f86ed2f19
+http://127.0.0.1:6878/ace/getstream?id=74a8260e43eff7e9744b2172acaf69d21086b87a
 
-#EXTINF:-1 tvg-id="AV36" tvg-logo="" group-title="VACIO",AV36 
+#EXTINF:-1 tvg-id="AV36" tvg-logo="" group-title="SOCCER",AV 36 - SOCCER - SPANISH CUP - CE EUROPA-MALAGA [15/12/2026 - 19:00 CET]
 http://127.0.0.1:6878/ace/getstream?id=08a08761320d722f21f5cd9d43062805ea848be6
 
-#EXTINF:-1 tvg-id="AV37" tvg-logo="" group-title="VACIO",AV37 
+#EXTINF:-1 tvg-id="AV36" tvg-logo="" group-title="SOCCER",AV 36 - SOCCER - SPANISH CUP - GIRONA-ALAVES [16/12/2026 - 19:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=08a08761320d722f21f5cd9d43062805ea848be6
+
+#EXTINF:-1 tvg-id="AV36" tvg-logo="" group-title="SOCCER",AV 36 - SOCCER - UEFA CONFERENCE LEAGUE - PANATHINAIKOS-BRIGHTON [17/12/2026 - 21:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=08a08761320d722f21f5cd9d43062805ea848be6
+
+#EXTINF:-1 tvg-id="AV37" tvg-logo="" group-title="SOCCER",AV 37 - SOCCER - SPANISH CUP - RAYO MAJADAHONDA-OSASUNA [16/12/2026 - 21:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=4a8c459ada61a43bd27832acb4167e3fd38d1744
+
+#EXTINF:-1 tvg-id="AV37" tvg-logo="" group-title="SOCCER",AV 37 - SOCCER - UEFA CONFERENCE LEAGUE - SIMULCAST [17/12/2026 - 21:00 CET]
 http://127.0.0.1:6878/ace/getstream?id=4a8c459ada61a43bd27832acb4167e3fd38d1744
 
 #EXTINF:-1 tvg-id="AV38" tvg-logo="" group-title="VACIO",AV38 
@@ -350,41 +212,38 @@ http://127.0.0.1:6878/ace/getstream?id=e41352c657506cfe6eecc4f17982f69275f1660b
 #EXTINF:-1 tvg-id="AV40" tvg-logo="" group-title="VACIO",AV40 
 http://127.0.0.1:6878/ace/getstream?id=f588f41735c0c8ec0c412ef25ca5e5ac3b3626b9
 
-#EXTINF:-1 tvg-id="AV41" tvg-logo="" group-title="VACIO",AV41 
-http://127.0.0.1:6878/ace/getstream?id=f94015513af2881028d7e1313fa0d3c9acd38326
+#EXTINF:-1 tvg-id="AV41" tvg-logo="" group-title="SOCCER",AV 41 - SOCCER - SPANISH CUP - CE EUROPA-MALAGA [15/12/2026 - 19:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=424065d6d1e52f7aa752d17d8edc3a445ce14923
 
-#EXTINF:-1 tvg-id="AV42" tvg-logo="" group-title="VACIO",AV42 
-http://127.0.0.1:6878/ace/getstream?id=85b8ceae9fb20398728547ac4718140e7eff5bc0
+#EXTINF:-1 tvg-id="AV41" tvg-logo="" group-title="SOCCER",AV 41 - SOCCER - SPANISH CUP - GIRONA-ALAVES [16/12/2026 - 19:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=424065d6d1e52f7aa752d17d8edc3a445ce14923
 
-#EXTINF:-1 tvg-id="AV43" tvg-logo="" group-title="SOCCER",AV 43 - SOCCER - PREMIER LEAGUE - FULHAM-BRENTFORD [12/12/2026 - 16:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=63633adafa955d7d720e0f2753b4b59185056dcb
+#EXTINF:-1 tvg-id="AV41" tvg-logo="" group-title="SOCCER",AV 41 - SOCCER - UEFA CONFERENCE LEAGUE - PANATHINAIKOS-BRIGHTON [17/12/2026 - 21:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=424065d6d1e52f7aa752d17d8edc3a445ce14923
 
-#EXTINF:-1 tvg-id="AV43" tvg-logo="" group-title="SOCCER",AV 43 - SOCCER - PREMIER LEAGUE - SUNDERLAND-NOTTINGHAM FOREST [13/12/2026 - 15:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=63633adafa955d7d720e0f2753b4b59185056dcb
+#EXTINF:-1 tvg-id="AV42" tvg-logo="" group-title="SOCCER",AV 42 - SOCCER - SPANISH CUP - RAYO MAJADAHONDA-OSASUNA [16/12/2026 - 21:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=fc3d482dd17e5652d64bac025b0050dcb15f1dac
 
-#EXTINF:-1 tvg-id="AV44" tvg-logo="" group-title="SOCCER",AV 44 - SOCCER - PREMIER LEAGUE - IPSWICH-NEWCASTLE [12/12/2026 - 16:00 CET]
+#EXTINF:-1 tvg-id="AV42" tvg-logo="" group-title="SOCCER",AV 42 - SOCCER - UEFA CONFERENCE LEAGUE - SIMULCAST [17/12/2026 - 21:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=fc3d482dd17e5652d64bac025b0050dcb15f1dac
+
+#EXTINF:-1 tvg-id="AV43" tvg-logo="" group-title="VACIO",AV43 
+http://127.0.0.1:6878/ace/getstream?id=1a8dec8296b7811b96d8890ab58d50999544d873
+
+#EXTINF:-1 tvg-id="AV44" tvg-logo="" group-title="VACIO",AV44 
 http://127.0.0.1:6878/ace/getstream?id=6630f03a4f6dac7ec64fcf70e16fb7710f5f29de
 
-#EXTINF:-1 tvg-id="AV44" tvg-logo="" group-title="SOCCER (W)",AV 44 - SOCCER (W) - SPANISH LEAGUE - ESPANYOL-SEVILLA [13/12/2026 - 16:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=6630f03a4f6dac7ec64fcf70e16fb7710f5f29de
-
-#EXTINF:-1 tvg-id="AV45" tvg-logo="" group-title="TENNIS",AV 45 - TENNIS - NEXT GEN ATP FINALS - SEMIFINAL 1 [12/12/2026 - 19:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=953cc70ed58aad83879f65793495b63f14d4efff
-
-#EXTINF:-1 tvg-id="AV45" tvg-logo="" group-title="TENNIS",AV 45 - TENNIS - NEXT GEN ATP FINALS - SEMIFINAL 2 [12/12/2026 - 20:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=953cc70ed58aad83879f65793495b63f14d4efff
-
-#EXTINF:-1 tvg-id="AV45" tvg-logo="" group-title="TENNIS",AV 45 - TENNIS - NEXT GEN ATP FINALS - FINAL [13/12/2026 - 17:00 CET]
+#EXTINF:-1 tvg-id="AV45" tvg-logo="" group-title="VACIO",AV45 
 http://127.0.0.1:6878/ace/getstream?id=953cc70ed58aad83879f65793495b63f14d4efff
 
 #EXTINF:-1 tvg-id="AV46" tvg-logo="" group-title="VACIO",AV46 
-http://127.0.0.1:6878/ace/getstream?id=8634feefd06d5d299a5f131ebd339c220ff3bc23
+http://127.0.0.1:6878/ace/getstream?id=a93f8769ca7272172c8928ebb0c1a94a31f79b13
 
 #EXTINF:-1 tvg-id="AV47" tvg-logo="" group-title="VACIO",AV47 
 http://127.0.0.1:6878/ace/getstream?id=32196b54adce1f3d8927192fe9a4f9f19c63d867
 
 #EXTINF:-1 tvg-id="AV48" tvg-logo="" group-title="VACIO",AV48 
-http://127.0.0.1:6878/ace/getstream?id=75502f91dcb15c0cc33829b16f83c6f8956b7296
+http://127.0.0.1:6878/ace/getstream?id=2c977d4c3ba3ccde68f6bab9d3f4f1d245eb6b6d
 
 #EXTINF:-1 tvg-id="AV49" tvg-logo="" group-title="VACIO",AV49 
 http://127.0.0.1:6878/ace/getstream?id=dccce18ddbcda2cc399b5a1502f2ddf810a3ce5e
@@ -393,24 +252,18 @@ http://127.0.0.1:6878/ace/getstream?id=dccce18ddbcda2cc399b5a1502f2ddf810a3ce5e
 http://127.0.0.1:6878/ace/getstream?id=103960d205a386d093beb4b220ca94d0050aea1e
 
 #EXTINF:-1 tvg-id="AV51" tvg-logo="" group-title="VACIO",AV51 
-http://127.0.0.1:6878/ace/getstream?id=a41c0654c3f7b5f7bdf3f397499ac08c4cbbcdff
+http://127.0.0.1:6878/ace/getstream?id=d5ed3a3b48d04ce41e444e0ff4a7979afb14997a
 
 #EXTINF:-1 tvg-id="AV52" tvg-logo="" group-title="VACIO",AV52 
-http://127.0.0.1:6878/ace/getstream?id=7b0a0b63c51a3a038db9a4623edd1d4ece86107a
+http://127.0.0.1:6878/ace/getstream?id=34c9911d444359cb399bef96e3eadc7224bcb9c8
 
 #EXTINF:-1 tvg-id="AV53" tvg-logo="" group-title="VACIO",AV53 
-http://127.0.0.1:6878/ace/getstream?id=17e9380a12173c2185f1ecf8ec419917c2b311d4
+http://127.0.0.1:6878/ace/getstream?id=a7cd1708631b7a3f8ed689a27cd460a93aaa34da
 
 #EXTINF:-1 tvg-id="AV54" tvg-logo="" group-title="VACIO",AV54 
-http://127.0.0.1:6878/ace/getstream?id=597089f37f8f9ae3f752b30396706a9548d01b24
+http://127.0.0.1:6878/ace/getstream?id=a0a33baea562c181d5584ec52469da1c00182fd9
 
-#EXTINF:-1 tvg-id="AV55" tvg-logo="" group-title="TENNIS",AV 55 - TENNIS - NEXT GEN ATP FINALS - SEMIFINAL 1 [12/12/2026 - 19:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=0072ce80c2a535ca68a0ce26c1115727e6b6a759
-
-#EXTINF:-1 tvg-id="AV55" tvg-logo="" group-title="TENNIS",AV 55 - TENNIS - NEXT GEN ATP FINALS - SEMIFINAL 2 [12/12/2026 - 20:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=0072ce80c2a535ca68a0ce26c1115727e6b6a759
-
-#EXTINF:-1 tvg-id="AV55" tvg-logo="" group-title="TENNIS",AV 55 - TENNIS - NEXT GEN ATP FINALS - FINAL [13/12/2026 - 17:00 CET]
+#EXTINF:-1 tvg-id="AV55" tvg-logo="" group-title="VACIO",AV55 
 http://127.0.0.1:6878/ace/getstream?id=0072ce80c2a535ca68a0ce26c1115727e6b6a759
 
 #EXTINF:-1 tvg-id="AV56" tvg-logo="" group-title="VACIO",AV56 
@@ -425,10 +278,10 @@ http://127.0.0.1:6878/ace/getstream?id=646a1ed4ece843de1979f7888cbdd4d937506a28
 #EXTINF:-1 tvg-id="AV59" tvg-logo="" group-title="VACIO",AV59 
 http://127.0.0.1:6878/ace/getstream?id=d298c6e5c8be71f5995b45289c6388b225318b3c
 
-#EXTINF:-1 tvg-id="AV60" tvg-logo="" group-title="VACIO",AV60 
-http://127.0.0.1:6878/ace/getstream?id=fe9b12d7022f160b896872a86926224b0cdca2ec
+#EXTINF:-1 tvg-id="AV60" tvg-logo="" group-title="SOCCER",AV 60 - SOCCER - UEFA CONFERENCE LEAGUE - ATALANTA-NJALLBY [17/12/2026 - 21:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=c4393902069d6995e7f4e4afeb115a0998c28182
 
-#EXTINF:-1 tvg-id="AV61" tvg-logo="" group-title="VACIO",AV61 
+#EXTINF:-1 tvg-id="AV61" tvg-logo="" group-title="SOCCER",AV 61 - SOCCER - UEFA CONFERENCE LEAGUE - ATALANTA-NJALLBY [17/12/2026 - 21:00 CET]
 http://127.0.0.1:6878/ace/getstream?id=83ecdb4034be5ef94508a2251324b78533dace47
 
 #EXTINF:-1 tvg-id="AV62" tvg-logo="" group-title="VACIO",AV62 
@@ -443,190 +296,58 @@ http://127.0.0.1:6878/ace/getstream?id=29ffc3b86b86820af40fa03570ff7c15013f998e
 #EXTINF:-1 tvg-id="AV65" tvg-logo="" group-title="VACIO",AV65 
 http://127.0.0.1:6878/ace/getstream?id=0f4128dfadd0d4a1af293a0729991b5f49c10007
 
-#EXTINF:-1 tvg-id="AV66" tvg-logo="" group-title="VACIO",AV66 
+#EXTINF:-1 tvg-id="AV66" tvg-logo="" group-title="SOCCER",AV 66 - SOCCER - SPANISH CUP - CE EUROPA-MALAGA [15/12/2026 - 19:00 CET]
 http://127.0.0.1:6878/ace/getstream?id=8308bca81e6e712089b1b42b4a4cc29f7cb2c0d0
 
-#EXTINF:-1 tvg-id="AV67" tvg-logo="" group-title="SOCCER",AV 67 - SOCCER - 1ST REF - RAYO MAJADAHONDA-HUESCA [11/12/2026 - 19:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=9e0f6339b24abfade4e7f2cba67cc66540f47279
+#EXTINF:-1 tvg-id="AV66" tvg-logo="" group-title="SOCCER",AV 66 - SOCCER - SPANISH CUP - GIRONA-ALAVES [16/12/2026 - 19:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=8308bca81e6e712089b1b42b4a4cc29f7cb2c0d0
 
-#EXTINF:-1 tvg-id="AV67" tvg-logo="" group-title="SOCCER",AV 67 - SOCCER - 1ST REF - SANT ANDREU-ALCORCON [11/12/2026 - 21:15 CET]
-http://127.0.0.1:6878/ace/getstream?id=9e0f6339b24abfade4e7f2cba67cc66540f47279
+#EXTINF:-1 tvg-id="AV66" tvg-logo="" group-title="SOCCER",AV 66 - SOCCER - UEFA CONFERENCE LEAGUE - PANATHINAIKOS-BRIGHTON [17/12/2026 - 21:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=8308bca81e6e712089b1b42b4a4cc29f7cb2c0d0
 
-#EXTINF:-1 tvg-id="AV67" tvg-logo="" group-title="SOCCER",AV 67 - SOCCER - 1ST REF - CARTAGENA-ATLETICO MADRILEÑO [12/12/2026 - 13:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=9e0f6339b24abfade4e7f2cba67cc66540f47279
+#EXTINF:-1 tvg-id="AV67" tvg-logo="" group-title="SOCCER",AV 67 - SOCCER - SPANISH CUP - RAYO MAJADAHONDA-OSASUNA [16/12/2026 - 21:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=91f5dffa18fa26cbf40939c41ebc7148abaafd28
 
-#EXTINF:-1 tvg-id="AV67" tvg-logo="" group-title="SOCCER",AV 67 - SOCCER - 1ST REF - LUGO-CULTURAL LEONESA [12/12/2026 - 16:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=9e0f6339b24abfade4e7f2cba67cc66540f47279
+#EXTINF:-1 tvg-id="AV67" tvg-logo="" group-title="SOCCER",AV 67 - SOCCER - UEFA CONFERENCE LEAGUE - SIMULCAST [17/12/2026 - 21:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=91f5dffa18fa26cbf40939c41ebc7148abaafd28
 
-#EXTINF:-1 tvg-id="AV67" tvg-logo="" group-title="SOCCER",AV 67 - SOCCER - 1ST REF - UNIONISTA-PONFERRADINA [12/12/2026 - 18:45 CET]
-http://127.0.0.1:6878/ace/getstream?id=9e0f6339b24abfade4e7f2cba67cc66540f47279
+#EXTINF:-1 tvg-id="AV67" tvg-logo="" group-title="SOCCER",AV 67 - SOCCER - 1ST REF - ATLETICO MADRILEÑO-ALGECIRAS [18/12/2026 - 19:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=91f5dffa18fa26cbf40939c41ebc7148abaafd28
 
-#EXTINF:-1 tvg-id="AV67" tvg-logo="" group-title="SOCCER",AV 67 - SOCCER - 1ST REF - RM CASTILLA-REAL ZARAGOZA [12/12/2026 - 21:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=9e0f6339b24abfade4e7f2cba67cc66540f47279
+#EXTINF:-1 tvg-id="AV67" tvg-logo="" group-title="SOCCER",AV 67 - SOCCER - 1ST REF - IBIZA-REAL MURCIA [18/12/2026 - 21:15 CET]
+http://127.0.0.1:6878/ace/getstream?id=91f5dffa18fa26cbf40939c41ebc7148abaafd28
 
-#EXTINF:-1 tvg-id="AV67" tvg-logo="" group-title="SOCCER",AV 67 - SOCCER - 1ST REF - RACING FERROL-CACEREÑO [13/12/2026 - 12:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=9e0f6339b24abfade4e7f2cba67cc66540f47279
-
-#EXTINF:-1 tvg-id="AV67" tvg-logo="" group-title="SOCCER",AV 67 - SOCCER - 1ST REF - REAL MURCIA-REAL JAEN [13/12/2026 - 16:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=9e0f6339b24abfade4e7f2cba67cc66540f47279
-
-#EXTINF:-1 tvg-id="AV67" tvg-logo="" group-title="SOCCER",AV 67 - SOCCER - 1ST REF - REAL AVILES-AD MERIDA [13/12/2026 - 18:15 CET]
-http://127.0.0.1:6878/ace/getstream?id=9e0f6339b24abfade4e7f2cba67cc66540f47279
-
-#EXTINF:-1 tvg-id="AV67" tvg-logo="" group-title="SOCCER",AV 67 - SOCCER - 1ST REF - HERCULES-UD IBIZA [13/12/2026 - 20:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=9e0f6339b24abfade4e7f2cba67cc66540f47279
-
-#EXTINF:-1 tvg-id="AV68" tvg-logo="" group-title="SOCCER",AV 68 - SOCCER - 1ST REF - RAYO MAJADAHONDA-HUESCA [11/12/2026 - 19:00 CET]
+#EXTINF:-1 tvg-id="AV68" tvg-logo="" group-title="SOCCER",AV 68 - SOCCER - 1ST REF - ATLETICO MADRILEÑO-ALGECIRAS [18/12/2026 - 19:00 CET]
 http://127.0.0.1:6878/ace/getstream?id=01ada161cd6de464fd42c2e8d87444c78c2905ed
 
-#EXTINF:-1 tvg-id="AV68" tvg-logo="" group-title="SOCCER",AV 68 - SOCCER - 1ST REF - SANT ANDREU-ALCORCON [11/12/2026 - 21:15 CET]
-http://127.0.0.1:6878/ace/getstream?id=01ada161cd6de464fd42c2e8d87444c78c2905ed
-
-#EXTINF:-1 tvg-id="AV68" tvg-logo="" group-title="SOCCER",AV 68 - SOCCER - 1ST REF - CARTAGENA-ATLETICO MADRILEÑO [12/12/2026 - 13:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=01ada161cd6de464fd42c2e8d87444c78c2905ed
-
-#EXTINF:-1 tvg-id="AV68" tvg-logo="" group-title="SOCCER",AV 68 - SOCCER - 1ST REF - LUGO-CULTURAL LEONESA [12/12/2026 - 16:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=01ada161cd6de464fd42c2e8d87444c78c2905ed
-
-#EXTINF:-1 tvg-id="AV68" tvg-logo="" group-title="SOCCER",AV 68 - SOCCER - 1ST REF - UNIONISTA-PONFERRADINA [12/12/2026 - 18:45 CET]
-http://127.0.0.1:6878/ace/getstream?id=01ada161cd6de464fd42c2e8d87444c78c2905ed
-
-#EXTINF:-1 tvg-id="AV68" tvg-logo="" group-title="SOCCER",AV 68 - SOCCER - 1ST REF - RM CASTILLA-REAL ZARAGOZA [12/12/2026 - 21:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=01ada161cd6de464fd42c2e8d87444c78c2905ed
-
-#EXTINF:-1 tvg-id="AV68" tvg-logo="" group-title="SOCCER",AV 68 - SOCCER - 1ST REF - RACING FERROL-CACEREÑO [13/12/2026 - 12:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=01ada161cd6de464fd42c2e8d87444c78c2905ed
-
-#EXTINF:-1 tvg-id="AV68" tvg-logo="" group-title="SOCCER",AV 68 - SOCCER - 1ST REF - REAL MURCIA-REAL JAEN [13/12/2026 - 16:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=01ada161cd6de464fd42c2e8d87444c78c2905ed
-
-#EXTINF:-1 tvg-id="AV68" tvg-logo="" group-title="SOCCER",AV 68 - SOCCER - 1ST REF - REAL AVILES-AD MERIDA [13/12/2026 - 18:15 CET]
-http://127.0.0.1:6878/ace/getstream?id=01ada161cd6de464fd42c2e8d87444c78c2905ed
-
-#EXTINF:-1 tvg-id="AV68" tvg-logo="" group-title="SOCCER",AV 68 - SOCCER - 1ST REF - HERCULES-UD IBIZA [13/12/2026 - 20:30 CET]
+#EXTINF:-1 tvg-id="AV68" tvg-logo="" group-title="SOCCER",AV 68 - SOCCER - 1ST REF - IBIZA-REAL MURCIA [18/12/2026 - 21:15 CET]
 http://127.0.0.1:6878/ace/getstream?id=01ada161cd6de464fd42c2e8d87444c78c2905ed
 
 #EXTINF:-1 tvg-id="AV69" tvg-logo="" group-title="VACIO",AV69 
 http://127.0.0.1:6878/ace/getstream?id=95ced66c1268717c19c1e3e020e3b23b0f02e504
 
-#EXTINF:-1 tvg-id="AV70" tvg-logo="" group-title="PADDLE",AV 70 - PADDLE - PREMIER PADDLE - MASTER FINAL-WOMEN QUARTERS [11/12/2026 - 13:00 CET]
+#EXTINF:-1 tvg-id="AV70" tvg-logo="" group-title="VACIO",AV70 
 http://127.0.0.1:6878/ace/getstream?id=860db1c4049622f5f383680d759cc9629d85fca2
 
-#EXTINF:-1 tvg-id="AV70" tvg-logo="" group-title="PADDLE",AV 70 - PADDLE - PREMIER PADDLE - MASTER FINAL-MEN QUARTERS [11/12/2026 - 14:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=860db1c4049622f5f383680d759cc9629d85fca2
-
-#EXTINF:-1 tvg-id="AV70" tvg-logo="" group-title="PADDLE",AV 70 - PADDLE - PREMIER PADDLE - MASTER FINAL-WOMEN QUARTERS [11/12/2026 - 16:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=860db1c4049622f5f383680d759cc9629d85fca2
-
-#EXTINF:-1 tvg-id="AV70" tvg-logo="" group-title="PADDLE",AV 70 - PADDLE - PREMIER PADDLE - MASTER FINAL-MEN QUARTERS [11/12/2026 - 17:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=860db1c4049622f5f383680d759cc9629d85fca2
-
-#EXTINF:-1 tvg-id="AV70" tvg-logo="" group-title="PADDLE",AV 70 - PADDLE - PREMIER PADDLE - MASTER FINAL-WOMEN SEMIFINAL [12/12/2026 - 11:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=860db1c4049622f5f383680d759cc9629d85fca2
-
-#EXTINF:-1 tvg-id="AV70" tvg-logo="" group-title="PADDLE",AV 70 - PADDLE - PREMIER PADDLE - MASTER FINAL-MEN SEMIFINAL [12/12/2026 - 13:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=860db1c4049622f5f383680d759cc9629d85fca2
-
-#EXTINF:-1 tvg-id="AV70" tvg-logo="" group-title="PADDLE",AV 70 - PADDLE - PREMIER PADDLE - MASTER FINAL-WOMEN SEMIFINAL [12/12/2026 - 15:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=860db1c4049622f5f383680d759cc9629d85fca2
-
-#EXTINF:-1 tvg-id="AV70" tvg-logo="" group-title="PADDLE",AV 70 - PADDLE - PREMIER PADDLE - MASTER FINAL-MEN SEMIFINAL [12/12/2026 - 17:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=860db1c4049622f5f383680d759cc9629d85fca2
-
-#EXTINF:-1 tvg-id="AV70" tvg-logo="" group-title="PADDLE",AV 70 - PADDLE - PREMIER PADDLE - MASTER FINAL-WOMEN FINAL [13/12/2026 - 16:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=860db1c4049622f5f383680d759cc9629d85fca2
-
-#EXTINF:-1 tvg-id="AV70" tvg-logo="" group-title="PADDLE",AV 70 - PADDLE - PREMIER PADDLE - MASTER FINAL-MEN FINAL [13/12/2026 - 18:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=860db1c4049622f5f383680d759cc9629d85fca2
-
-#EXTINF:-1 tvg-id="AV71" tvg-logo="" group-title="PADDLE",AV 71 - PADDLE - PREMIER PADDLE - MASTER FINAL-WOMEN QUARTERS [11/12/2026 - 13:00 CET]
+#EXTINF:-1 tvg-id="AV71" tvg-logo="" group-title="VACIO",AV71 
 http://127.0.0.1:6878/ace/getstream?id=3d225a957a38de94dcc6801538bbe6d1d185d8cc
 
-#EXTINF:-1 tvg-id="AV71" tvg-logo="" group-title="PADDLE",AV 71 - PADDLE - PREMIER PADDLE - MASTER FINAL-MEN QUARTERS [11/12/2026 - 14:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=3d225a957a38de94dcc6801538bbe6d1d185d8cc
+#EXTINF:-1 tvg-id="AV72" tvg-logo="" group-title="BASKETBALL",AV 72 - BASKETBALL - EUROLEAGUE - VALENCIA-DUBAI [15/12/2026 - 20:30 CET]
+http://127.0.0.1:6878/ace/getstream?id=50670fd16f98f4ba1f261e39a3bd33874e9a77db
 
-#EXTINF:-1 tvg-id="AV71" tvg-logo="" group-title="PADDLE",AV 71 - PADDLE - PREMIER PADDLE - MASTER FINAL-WOMEN QUARTERS [11/12/2026 - 16:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=3d225a957a38de94dcc6801538bbe6d1d185d8cc
+#EXTINF:-1 tvg-id="AV72" tvg-logo="" group-title="BASKETBALL",AV 72 - BASKETBALL - EUROCUP - ROMA-TENERIFE [16/12/2026 - 20:30 CET]
+http://127.0.0.1:6878/ace/getstream?id=50670fd16f98f4ba1f261e39a3bd33874e9a77db
 
-#EXTINF:-1 tvg-id="AV71" tvg-logo="" group-title="PADDLE",AV 71 - PADDLE - PREMIER PADDLE - MASTER FINAL-MEN QUARTERS [11/12/2026 - 17:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=3d225a957a38de94dcc6801538bbe6d1d185d8cc
+#EXTINF:-1 tvg-id="AV72" tvg-logo="" group-title="BASKETBALL",AV 72 - BASKETBALL - EUROLEAGUE - REAL MADRID-VALENCIA [17/12/2026 - 20:45 CET]
+http://127.0.0.1:6878/ace/getstream?id=50670fd16f98f4ba1f261e39a3bd33874e9a77db
 
-#EXTINF:-1 tvg-id="AV71" tvg-logo="" group-title="PADDLE",AV 71 - PADDLE - PREMIER PADDLE - MASTER FINAL-WOMEN SEMIFINAL [12/12/2026 - 11:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=3d225a957a38de94dcc6801538bbe6d1d185d8cc
-
-#EXTINF:-1 tvg-id="AV71" tvg-logo="" group-title="PADDLE",AV 71 - PADDLE - PREMIER PADDLE - MASTER FINAL-MEN SEMIFINAL [12/12/2026 - 13:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=3d225a957a38de94dcc6801538bbe6d1d185d8cc
-
-#EXTINF:-1 tvg-id="AV71" tvg-logo="" group-title="PADDLE",AV 71 - PADDLE - PREMIER PADDLE - MASTER FINAL-WOMEN SEMIFINAL [12/12/2026 - 15:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=3d225a957a38de94dcc6801538bbe6d1d185d8cc
-
-#EXTINF:-1 tvg-id="AV71" tvg-logo="" group-title="PADDLE",AV 71 - PADDLE - PREMIER PADDLE - MASTER FINAL-MEN SEMIFINAL [12/12/2026 - 17:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=3d225a957a38de94dcc6801538bbe6d1d185d8cc
-
-#EXTINF:-1 tvg-id="AV71" tvg-logo="" group-title="PADDLE",AV 71 - PADDLE - PREMIER PADDLE - MASTER FINAL-WOMEN FINAL [13/12/2026 - 16:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=3d225a957a38de94dcc6801538bbe6d1d185d8cc
-
-#EXTINF:-1 tvg-id="AV71" tvg-logo="" group-title="PADDLE",AV 71 - PADDLE - PREMIER PADDLE - MASTER FINAL-MEN FINAL [13/12/2026 - 18:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=3d225a957a38de94dcc6801538bbe6d1d185d8cc
-
-#EXTINF:-1 tvg-id="AV72" tvg-logo="" group-title="PADDLE",AV 72 - PADDLE - PREMIER PADDLE - MASTER FINAL-WOMEN QUARTERS [11/12/2026 - 13:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=50e7d03bc671566a5e90a1adf04d36ab0fb36ede
-
-#EXTINF:-1 tvg-id="AV72" tvg-logo="" group-title="PADDLE",AV 72 - PADDLE - PREMIER PADDLE - MASTER FINAL-MEN QUARTERS [11/12/2026 - 14:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=50e7d03bc671566a5e90a1adf04d36ab0fb36ede
-
-#EXTINF:-1 tvg-id="AV72" tvg-logo="" group-title="PADDLE",AV 72 - PADDLE - PREMIER PADDLE - MASTER FINAL-WOMEN SEMIFINAL [12/12/2026 - 11:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=50e7d03bc671566a5e90a1adf04d36ab0fb36ede
-
-#EXTINF:-1 tvg-id="AV72" tvg-logo="" group-title="PADDLE",AV 72 - PADDLE - PREMIER PADDLE - MASTER FINAL-MEN SEMIFINAL [12/12/2026 - 13:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=50e7d03bc671566a5e90a1adf04d36ab0fb36ede
-
-#EXTINF:-1 tvg-id="AV72" tvg-logo="" group-title="PADDLE",AV 72 - PADDLE - PREMIER PADDLE - MASTER FINAL-MEN SEMIFINAL [12/12/2026 - 17:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=50e7d03bc671566a5e90a1adf04d36ab0fb36ede
-
-#EXTINF:-1 tvg-id="AV72" tvg-logo="" group-title="SOCCER",AV 72 - SOCCER - SAUDI PRO LEAGUE - AL NASSR-AL SHABAB [12/12/2026 - 18:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=50e7d03bc671566a5e90a1adf04d36ab0fb36ede
-
-#EXTINF:-1 tvg-id="AV72" tvg-logo="" group-title="SOCCER",AV 72 - SOCCER - ARGENTINA LEAGUE - ROSARIO CENTRAL-RIVER PLATE [12/12/2026 - 23:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=50e7d03bc671566a5e90a1adf04d36ab0fb36ede
-
-#EXTINF:-1 tvg-id="AV72" tvg-logo="" group-title="BASKETBALL",AV 72 - BASKETBALL - SPANISH LEAGUE - CORUÑA-BASKONIA [13/12/2026 - 12:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=50e7d03bc671566a5e90a1adf04d36ab0fb36ede
-
-#EXTINF:-1 tvg-id="AV72" tvg-logo="" group-title="PADDLE",AV 72 - PADDLE - PREMIER PADDLE - MASTER FINAL-WOMEN FINAL [13/12/2026 - 16:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=50e7d03bc671566a5e90a1adf04d36ab0fb36ede
-
-#EXTINF:-1 tvg-id="AV72" tvg-logo="" group-title="PADDLE",AV 72 - PADDLE - PREMIER PADDLE - MASTER FINAL-MEN FINAL [13/12/2026 - 18:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=50e7d03bc671566a5e90a1adf04d36ab0fb36ede
-
-#EXTINF:-1 tvg-id="AV73" tvg-logo="" group-title="PADDLE",AV 73 - PADDLE - PREMIER PADDLE - MASTER FINAL-WOMEN QUARTERS [11/12/2026 - 13:00 CET]
+#EXTINF:-1 tvg-id="AV73" tvg-logo="" group-title="BASKETBALL",AV 73 - BASKETBALL - EUROLEAGUE - VALENCIA-DUBAI [15/12/2026 - 20:30 CET]
 http://127.0.0.1:6878/ace/getstream?id=0ec14090fbebe30bf4908c96cf852ac1c2dc2f6d
 
-#EXTINF:-1 tvg-id="AV73" tvg-logo="" group-title="PADDLE",AV 73 - PADDLE - PREMIER PADDLE - MASTER FINAL-MEN QUARTERS [11/12/2026 - 14:30 CET]
+#EXTINF:-1 tvg-id="AV73" tvg-logo="" group-title="BASKETBALL",AV 73 - BASKETBALL - EUROCUP - ROMA-TENERIFE [16/12/2026 - 20:30 CET]
 http://127.0.0.1:6878/ace/getstream?id=0ec14090fbebe30bf4908c96cf852ac1c2dc2f6d
 
-#EXTINF:-1 tvg-id="AV73" tvg-logo="" group-title="PADDLE",AV 73 - PADDLE - PREMIER PADDLE - MASTER FINAL-WOMEN SEMIFINAL [12/12/2026 - 11:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=0ec14090fbebe30bf4908c96cf852ac1c2dc2f6d
-
-#EXTINF:-1 tvg-id="AV73" tvg-logo="" group-title="PADDLE",AV 73 - PADDLE - PREMIER PADDLE - MASTER FINAL-MEN SEMIFINAL [12/12/2026 - 13:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=0ec14090fbebe30bf4908c96cf852ac1c2dc2f6d
-
-#EXTINF:-1 tvg-id="AV73" tvg-logo="" group-title="PADDLE",AV 73 - PADDLE - PREMIER PADDLE - MASTER FINAL-MEN SEMIFINAL [12/12/2026 - 17:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=0ec14090fbebe30bf4908c96cf852ac1c2dc2f6d
-
-#EXTINF:-1 tvg-id="AV73" tvg-logo="" group-title="SOCCER",AV 73 - SOCCER - SAUDI PRO LEAGUE - AL NASSR-AL SHABAB [12/12/2026 - 18:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=0ec14090fbebe30bf4908c96cf852ac1c2dc2f6d
-
-#EXTINF:-1 tvg-id="AV73" tvg-logo="" group-title="SOCCER",AV 73 - SOCCER - ARGENTINA LEAGUE - ROSARIO CENTRAL-RIVER PLATE [12/12/2026 - 23:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=0ec14090fbebe30bf4908c96cf852ac1c2dc2f6d
-
-#EXTINF:-1 tvg-id="AV73" tvg-logo="" group-title="BASKETBALL",AV 73 - BASKETBALL - SPANISH LEAGUE - CORUÑA-BASKONIA [13/12/2026 - 12:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=0ec14090fbebe30bf4908c96cf852ac1c2dc2f6d
-
-#EXTINF:-1 tvg-id="AV73" tvg-logo="" group-title="PADDLE",AV 73 - PADDLE - PREMIER PADDLE - MASTER FINAL-WOMEN FINAL [13/12/2026 - 16:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=0ec14090fbebe30bf4908c96cf852ac1c2dc2f6d
-
-#EXTINF:-1 tvg-id="AV73" tvg-logo="" group-title="PADDLE",AV 73 - PADDLE - PREMIER PADDLE - MASTER FINAL-MEN FINAL [13/12/2026 - 18:00 CET]
+#EXTINF:-1 tvg-id="AV73" tvg-logo="" group-title="BASKETBALL",AV 73 - BASKETBALL - EUROLEAGUE - REAL MADRID-VALENCIA [17/12/2026 - 20:45 CET]
 http://127.0.0.1:6878/ace/getstream?id=0ec14090fbebe30bf4908c96cf852ac1c2dc2f6d
 
 #EXTINF:-1 tvg-id="AV74" tvg-logo="" group-title="VACIO",AV74 
@@ -647,34 +368,10 @@ http://127.0.0.1:6878/ace/getstream?id=6f02acfff801293b7b64b377533dc8676294c479
 #EXTINF:-1 tvg-id="AV79" tvg-logo="" group-title="VACIO",AV79 
 http://127.0.0.1:6878/ace/getstream?id=9769aadd250b0701c0bcda94a407f9a2bcc9e207
 
-#EXTINF:-1 tvg-id="AV80" tvg-logo="" group-title="SOCCER",AV 80 - SOCCER - SPANISH LEAGUE - REAL BETIS-RACING SANTANDER [12/12/2026 - 21:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=0080e1c0dace8dac0567f0e0bbc62ff54d851f65
+#EXTINF:-1 tvg-id="AV80" tvg-logo="" group-title="VACIO",AV80 
+http://127.0.0.1:6878/ace/getstream?id=7caded8e339118a602730f38becd4c9ec8dc07d5
 
-#EXTINF:-1 tvg-id="AV80" tvg-logo="" group-title="SOCCER",AV 80 - SOCCER - SPANISH LEAGUE - ATLETICO DE MADRID-VALENCIA [13/12/2026 - 14:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=0080e1c0dace8dac0567f0e0bbc62ff54d851f65
-
-#EXTINF:-1 tvg-id="AV80" tvg-logo="" group-title="SOCCER",AV 80 - SOCCER - SPANISH LEAGUE - REAL SOCIEDAD-GETAFE [13/12/2026 - 18:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=0080e1c0dace8dac0567f0e0bbc62ff54d851f65
-
-#EXTINF:-1 tvg-id="AV80" tvg-logo="" group-title="SOCCER",AV 80 - SOCCER - SPANISH LEAGUE - REAL MADRID-OSASUNA [13/12/2026 - 21:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=0080e1c0dace8dac0567f0e0bbc62ff54d851f65
-
-#EXTINF:-1 tvg-id="AV80" tvg-logo="" group-title="SOCCER",AV 80 - SOCCER - SPANISH LEAGUE - ESPANYOL-CELTA [14/12/2026 - 21:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=0080e1c0dace8dac0567f0e0bbc62ff54d851f65
-
-#EXTINF:-1 tvg-id="AV81" tvg-logo="" group-title="SOCCER",AV 81 - SOCCER - SPANISH LEAGUE - REAL BETIS-RACING SANTANDER [12/12/2026 - 21:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=6164f5fed6b14e5a6509f259d72dee7570090021
-
-#EXTINF:-1 tvg-id="AV81" tvg-logo="" group-title="SOCCER",AV 81 - SOCCER - SPANISH LEAGUE - ATLETICO DE MADRID-VALENCIA [13/12/2026 - 14:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=6164f5fed6b14e5a6509f259d72dee7570090021
-
-#EXTINF:-1 tvg-id="AV81" tvg-logo="" group-title="SOCCER",AV 81 - SOCCER - SPANISH LEAGUE - REAL SOCIEDAD-GETAFE [13/12/2026 - 18:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=6164f5fed6b14e5a6509f259d72dee7570090021
-
-#EXTINF:-1 tvg-id="AV81" tvg-logo="" group-title="SOCCER",AV 81 - SOCCER - SPANISH LEAGUE - REAL MADRID-OSASUNA [13/12/2026 - 21:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=6164f5fed6b14e5a6509f259d72dee7570090021
-
-#EXTINF:-1 tvg-id="AV81" tvg-logo="" group-title="SOCCER",AV 81 - SOCCER - SPANISH LEAGUE - ESPANYOL-CELTA [14/12/2026 - 21:00 CET]
+#EXTINF:-1 tvg-id="AV81" tvg-logo="" group-title="VACIO",AV81 
 http://127.0.0.1:6878/ace/getstream?id=6164f5fed6b14e5a6509f259d72dee7570090021
 
 #EXTINF:-1 tvg-id="AV82" tvg-logo="" group-title="VACIO",AV82 
@@ -686,214 +383,103 @@ http://127.0.0.1:6878/ace/getstream?id=173578a13c94732e3ab2860cb1d4d31fef357882
 #EXTINF:-1 tvg-id="AV84" tvg-logo="" group-title="VACIO",AV84 
 http://127.0.0.1:6878/ace/getstream?id=262d567a75fb805aa41903be38dc29457273325c
 
-#EXTINF:-1 tvg-id="AV85" tvg-logo="" group-title="SOCCER",AV 85 - SOCCER - SPANISH LEAGUE 2 - ALMERIA-ALBACETE [11/12/2026 - 20:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=f2b82a312729a2f645614ca1d9305b4caa3fe861
+#EXTINF:-1 tvg-id="AV85" tvg-logo="" group-title="VACIO",AV85 
+http://127.0.0.1:6878/ace/getstream?id=14f04652e6c7eb01c47ac1621b75e0fee90fe7be
 
-#EXTINF:-1 tvg-id="AV85" tvg-logo="" group-title="SOCCER",AV 85 - SOCCER - SPANISH LEAGUE 2 - LEGANES-CEUTA [12/12/2026 - 14:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=f2b82a312729a2f645614ca1d9305b4caa3fe861
-
-#EXTINF:-1 tvg-id="AV85" tvg-logo="" group-title="SOCCER",AV 85 - SOCCER - SPANISH LEAGUE 2 - CADIZ-SABADELL [12/12/2026 - 16:15 CET]
-http://127.0.0.1:6878/ace/getstream?id=f2b82a312729a2f645614ca1d9305b4caa3fe861
-
-#EXTINF:-1 tvg-id="AV85" tvg-logo="" group-title="SOCCER",AV 85 - SOCCER - SPANISH LEAGUE 2 - REAL OVIEDO-REAL SOCIEDAD B [12/12/2026 - 18:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=f2b82a312729a2f645614ca1d9305b4caa3fe861
-
-#EXTINF:-1 tvg-id="AV85" tvg-logo="" group-title="SOCCER",AV 85 - SOCCER - SPANISH LEAGUE 2 - LAS PALMAS-CELTA B [12/12/2026 - 21:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=f2b82a312729a2f645614ca1d9305b4caa3fe861
-
-#EXTINF:-1 tvg-id="AV85" tvg-logo="" group-title="SOCCER",AV 85 - SOCCER - SPANISH LEAGUE 2 - EIBAR-SPORTING GIJON [13/12/2026 - 14:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=f2b82a312729a2f645614ca1d9305b4caa3fe861
-
-#EXTINF:-1 tvg-id="AV85" tvg-logo="" group-title="SOCCER",AV 85 - SOCCER - SPANISH LEAGUE 2 - GRANADA-GIRONA [13/12/2026 - 16:15 CET]
-http://127.0.0.1:6878/ace/getstream?id=f2b82a312729a2f645614ca1d9305b4caa3fe861
-
-#EXTINF:-1 tvg-id="AV85" tvg-logo="" group-title="SOCCER",AV 85 - SOCCER - SPANISH LEAGUE 2 - MALLORCA-BURGOS [13/12/2026 - 18:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=f2b82a312729a2f645614ca1d9305b4caa3fe861
-
-#EXTINF:-1 tvg-id="AV85" tvg-logo="" group-title="SOCCER",AV 85 - SOCCER - SPANISH LEAGUE 2 - REAL VALLADOLID-TENERIFE [13/12/2026 - 21:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=f2b82a312729a2f645614ca1d9305b4caa3fe861
-
-#EXTINF:-1 tvg-id="AV85" tvg-logo="" group-title="SOCCER",AV 85 - SOCCER - SPANISH LEAGUE 2 - ELDENSE-ANDORRA [14/12/2026 - 20:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=f2b82a312729a2f645614ca1d9305b4caa3fe861
-
-#EXTINF:-1 tvg-id="AV86" tvg-logo="" group-title="SOCCER",AV 86 - SOCCER - SPANISH LEAGUE 2 - ALMERIA-ALBACETE [11/12/2026 - 20:30 CET]
+#EXTINF:-1 tvg-id="AV86" tvg-logo="" group-title="VACIO",AV86 
 http://127.0.0.1:6878/ace/getstream?id=05927d2aac2575e5cc831aca6cbc6c9470336989
 
-#EXTINF:-1 tvg-id="AV86" tvg-logo="" group-title="SOCCER",AV 86 - SOCCER - SPANISH LEAGUE 2 - LEGANES-CEUTA [12/12/2026 - 14:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=05927d2aac2575e5cc831aca6cbc6c9470336989
+#EXTINF:-1 tvg-id="AV87" tvg-logo="" group-title="VACIO",AV87 
+http://127.0.0.1:6878/ace/getstream?id=497712562a3f9458f10bd1a570435b687efc2c6a
 
-#EXTINF:-1 tvg-id="AV86" tvg-logo="" group-title="SOCCER",AV 86 - SOCCER - SPANISH LEAGUE 2 - CADIZ-SABADELL [12/12/2026 - 16:15 CET]
-http://127.0.0.1:6878/ace/getstream?id=05927d2aac2575e5cc831aca6cbc6c9470336989
-
-#EXTINF:-1 tvg-id="AV86" tvg-logo="" group-title="SOCCER",AV 86 - SOCCER - SPANISH LEAGUE 2 - REAL OVIEDO-REAL SOCIEDAD B [12/12/2026 - 18:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=05927d2aac2575e5cc831aca6cbc6c9470336989
-
-#EXTINF:-1 tvg-id="AV86" tvg-logo="" group-title="SOCCER",AV 86 - SOCCER - SPANISH LEAGUE 2 - LAS PALMAS-CELTA B [12/12/2026 - 21:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=05927d2aac2575e5cc831aca6cbc6c9470336989
-
-#EXTINF:-1 tvg-id="AV86" tvg-logo="" group-title="SOCCER",AV 86 - SOCCER - SPANISH LEAGUE 2 - EIBAR-SPORTING GIJON [13/12/2026 - 14:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=05927d2aac2575e5cc831aca6cbc6c9470336989
-
-#EXTINF:-1 tvg-id="AV86" tvg-logo="" group-title="SOCCER",AV 86 - SOCCER - SPANISH LEAGUE 2 - GRANADA-GIRONA [13/12/2026 - 16:15 CET]
-http://127.0.0.1:6878/ace/getstream?id=05927d2aac2575e5cc831aca6cbc6c9470336989
-
-#EXTINF:-1 tvg-id="AV86" tvg-logo="" group-title="SOCCER",AV 86 - SOCCER - SPANISH LEAGUE 2 - MALLORCA-BURGOS [13/12/2026 - 18:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=05927d2aac2575e5cc831aca6cbc6c9470336989
-
-#EXTINF:-1 tvg-id="AV86" tvg-logo="" group-title="SOCCER",AV 86 - SOCCER - SPANISH LEAGUE 2 - REAL VALLADOLID-TENERIFE [13/12/2026 - 21:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=05927d2aac2575e5cc831aca6cbc6c9470336989
-
-#EXTINF:-1 tvg-id="AV86" tvg-logo="" group-title="SOCCER",AV 86 - SOCCER - SPANISH LEAGUE 2 - ELDENSE-ANDORRA [14/12/2026 - 20:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=05927d2aac2575e5cc831aca6cbc6c9470336989
-
-#EXTINF:-1 tvg-id="AV87" tvg-logo="" group-title="SOCCER",AV 87 - SOCCER - SPANISH LEAGUE 2 - CORDOBA-CASTELLON [13/12/2026 - 18:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=286bb372922a5a62858014b5d639dd77575f75d0
-
-#EXTINF:-1 tvg-id="AV88" tvg-logo="" group-title="SOCCER",AV 88 - SOCCER - SPANISH LEAGUE 2 - CORDOBA-CASTELLON [13/12/2026 - 18:30 CET]
+#EXTINF:-1 tvg-id="AV88" tvg-logo="" group-title="VACIO",AV88 
 http://127.0.0.1:6878/ace/getstream?id=beea96fc5734b68347c4f1f52866f9be60a44a33
 
-#EXTINF:-1 tvg-id="AV89" tvg-logo="" group-title="SOCCER",AV 89 - SOCCER - SPANISH LEAGUE - REAL BETIS-RACING SANTANDER [12/12/2026 - 21:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=70d2f5c067bc6cd376a47783c66e915922c14b43
+#EXTINF:-1 tvg-id="AV89" tvg-logo="" group-title="VACIO",AV89 
+http://127.0.0.1:6878/ace/getstream?id=6718492345fd1a00a616d1ad5e34fd870ce71a92
 
-#EXTINF:-1 tvg-id="AV89" tvg-logo="" group-title="SOCCER",AV 89 - SOCCER - SPANISH LEAGUE - ATLETICO DE MADRID-VALENCIA [13/12/2026 - 14:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=70d2f5c067bc6cd376a47783c66e915922c14b43
+#EXTINF:-1 tvg-id="AV90" tvg-logo="" group-title="SOCCER",AV 90 - SOCCER - SPANISH CUP - CARTAGENA-SEVILLA [15/12/2026 - 21:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=8c33a4f3fa7bbb6edb1910aaa6916bb419676b9b
 
-#EXTINF:-1 tvg-id="AV89" tvg-logo="" group-title="SOCCER",AV 89 - SOCCER - SPANISH LEAGUE - REAL SOCIEDAD-GETAFE [13/12/2026 - 18:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=70d2f5c067bc6cd376a47783c66e915922c14b43
+#EXTINF:-1 tvg-id="AV90" tvg-logo="" group-title="SOCCER",AV 90 - SOCCER - SPANISH CUP - AROSA-ATLETICO DE MADRID [16/12/2026 - 21:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=8c33a4f3fa7bbb6edb1910aaa6916bb419676b9b
 
-#EXTINF:-1 tvg-id="AV89" tvg-logo="" group-title="SOCCER",AV 89 - SOCCER - SPANISH LEAGUE - REAL MADRID-OSASUNA [13/12/2026 - 21:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=70d2f5c067bc6cd376a47783c66e915922c14b43
+#EXTINF:-1 tvg-id="AV90" tvg-logo="" group-title="SOCCER",AV 90 - SOCCER - SPANISH CUP - REAL AVILA-REAL MADRID [17/12/2026 - 21:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=8c33a4f3fa7bbb6edb1910aaa6916bb419676b9b
 
-#EXTINF:-1 tvg-id="AV89" tvg-logo="" group-title="SOCCER",AV 89 - SOCCER - SPANISH LEAGUE - ESPANYOL-CELTA [14/12/2026 - 21:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=70d2f5c067bc6cd376a47783c66e915922c14b43
+#EXTINF:-1 tvg-id="AV91" tvg-logo="" group-title="SOCCER",AV 91 - SOCCER - SPANISH CUP - CARTAGENA-SEVILLA [15/12/2026 - 21:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=18b1359b07491a49bc5ade579d664e3449aa43f6
 
-#EXTINF:-1 tvg-id="AV90" tvg-logo="" group-title="SOCCER",AV 90 - SOCCER - SPANISH LEAGUE - ELCHE-SEVILLA [11/12/2026 - 21:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=6b6deddb4cefe778f9246610765f089b7b691591
+#EXTINF:-1 tvg-id="AV91" tvg-logo="" group-title="SOCCER",AV 91 - SOCCER - SPANISH CUP - AROSA-ATLETICO DE MADRID [16/12/2026 - 21:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=18b1359b07491a49bc5ade579d664e3449aa43f6
 
-#EXTINF:-1 tvg-id="AV90" tvg-logo="" group-title="SOCCER",AV 90 - SOCCER - SPANISH LEAGUE - LEVANTE-ALAVES [12/12/2026 - 14:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=6b6deddb4cefe778f9246610765f089b7b691591
+#EXTINF:-1 tvg-id="AV91" tvg-logo="" group-title="SOCCER",AV 91 - SOCCER - SPANISH CUP - REAL AVILA-REAL MADRID [17/12/2026 - 21:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=18b1359b07491a49bc5ade579d664e3449aa43f6
 
-#EXTINF:-1 tvg-id="AV90" tvg-logo="" group-title="SOCCER",AV 90 - SOCCER - SPANISH LEAGUE - VILLARREAL-RAYO VALLECANO [12/12/2026 - 16:15 CET]
-http://127.0.0.1:6878/ace/getstream?id=6b6deddb4cefe778f9246610765f089b7b691591
+#EXTINF:-1 tvg-id="AV92" tvg-logo="" group-title="SOCCER",AV 92 - SOCCER - SAUDI PRO LEAGUE - AL AHLI-AL ETTIFAQ [15/12/2026 - 18:30 CET]
+http://127.0.0.1:6878/ace/getstream?id=bf724ca04fefc226a51c1b6c4f6700fdf3b23a92
 
-#EXTINF:-1 tvg-id="AV90" tvg-logo="" group-title="SOCCER",AV 90 - SOCCER - SPANISH LEAGUE - MALAGA-BARCELONA [12/12/2026 - 18:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=6b6deddb4cefe778f9246610765f089b7b691591
+#EXTINF:-1 tvg-id="AV92" tvg-logo="" group-title="SOCCER",AV 92 - SOCCER - SAUDI PRO LEAGUE - AL FAYHA-AL NASSR [16/12/2026 - 18:30 CET]
+http://127.0.0.1:6878/ace/getstream?id=bf724ca04fefc226a51c1b6c4f6700fdf3b23a92
 
-#EXTINF:-1 tvg-id="AV90" tvg-logo="" group-title="SOCCER",AV 90 - SOCCER - SPANISH LEAGUE - DEPORTIVO-ATHLETIC CLUB [13/12/2026 - 16:15 CET]
-http://127.0.0.1:6878/ace/getstream?id=6b6deddb4cefe778f9246610765f089b7b691591
+#EXTINF:-1 tvg-id="AV92" tvg-logo="" group-title="SOCCER",AV 92 - SOCCER - SAUDI PRO LEAGUE - AL HILAL-ABHA CLUB [17/12/2026 - 18:30 CET]
+http://127.0.0.1:6878/ace/getstream?id=bf724ca04fefc226a51c1b6c4f6700fdf3b23a92
 
-#EXTINF:-1 tvg-id="AV91" tvg-logo="" group-title="SOCCER",AV 91 - SOCCER - SPANISH LEAGUE - ELCHE-SEVILLA [11/12/2026 - 21:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=534ee35c8ffe884019803794315312bc6dbb6984
+#EXTINF:-1 tvg-id="AV92" tvg-logo="" group-title="SOCCER",AV 92 - SOCCER - UEFA CONFERENCE LEAGUE - AJAX-GETAFE [17/12/2026 - 21:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=bf724ca04fefc226a51c1b6c4f6700fdf3b23a92
 
-#EXTINF:-1 tvg-id="AV91" tvg-logo="" group-title="SOCCER",AV 91 - SOCCER - SPANISH LEAGUE - LEVANTE-ALAVES [12/12/2026 - 14:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=534ee35c8ffe884019803794315312bc6dbb6984
+#EXTINF:-1 tvg-id="AV93" tvg-logo="" group-title="SOCCER",AV 93 - SOCCER - SAUDI PRO LEAGUE - AL AHLI-AL ETTIFAQ [15/12/2026 - 18:30 CET]
+http://127.0.0.1:6878/ace/getstream?id=013082ea66efb74a3adb774e62d3c9584d71ddda
 
-#EXTINF:-1 tvg-id="AV91" tvg-logo="" group-title="SOCCER",AV 91 - SOCCER - SPANISH LEAGUE - VILLARREAL-RAYO VALLECANO [12/12/2026 - 16:15 CET]
-http://127.0.0.1:6878/ace/getstream?id=534ee35c8ffe884019803794315312bc6dbb6984
+#EXTINF:-1 tvg-id="AV93" tvg-logo="" group-title="SOCCER",AV 93 - SOCCER - SAUDI PRO LEAGUE - AL FAYHA-AL NASSR [16/12/2026 - 18:30 CET]
+http://127.0.0.1:6878/ace/getstream?id=013082ea66efb74a3adb774e62d3c9584d71ddda
 
-#EXTINF:-1 tvg-id="AV91" tvg-logo="" group-title="SOCCER",AV 91 - SOCCER - SPANISH LEAGUE - MALAGA-BARCELONA [12/12/2026 - 18:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=534ee35c8ffe884019803794315312bc6dbb6984
+#EXTINF:-1 tvg-id="AV93" tvg-logo="" group-title="SOCCER",AV 93 - SOCCER - SAUDI PRO LEAGUE - AL HILAL-ABHA CLUB [17/12/2026 - 18:30 CET]
+http://127.0.0.1:6878/ace/getstream?id=013082ea66efb74a3adb774e62d3c9584d71ddda
 
-#EXTINF:-1 tvg-id="AV91" tvg-logo="" group-title="SOCCER",AV 91 - SOCCER - SPANISH LEAGUE - DEPORTIVO-ATHLETIC CLUB [13/12/2026 - 16:15 CET]
-http://127.0.0.1:6878/ace/getstream?id=534ee35c8ffe884019803794315312bc6dbb6984
-
-#EXTINF:-1 tvg-id="AV92" tvg-logo="" group-title="SOCCER",AV 92 - SOCCER - PREMIER LEAGUE - MANCHESTER CITY-CHELSEA [12/12/2026 - 18:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=e880ab7163b092526a6c85c578d04a5a66658b9e
-
-#EXTINF:-1 tvg-id="AV92" tvg-logo="" group-title="SOCCER",AV 92 - SOCCER - ARGENTINA LEAGUE - ROSARIO CENTRAL-RIVER PLATE [12/12/2026 - 23:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=e880ab7163b092526a6c85c578d04a5a66658b9e
-
-#EXTINF:-1 tvg-id="AV93" tvg-logo="" group-title="SOCCER",AV 93 - SOCCER - PREMIER LEAGUE - MANCHESTER CITY-CHELSEA [12/12/2026 - 18:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=ac21a32b6a6eaded381caa508d1a83c796b36cba
-
-#EXTINF:-1 tvg-id="AV93" tvg-logo="" group-title="SOCCER",AV 93 - SOCCER - ARGENTINA LEAGUE - ROSARIO CENTRAL-RIVER PLATE [12/12/2026 - 23:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=ac21a32b6a6eaded381caa508d1a83c796b36cba
+#EXTINF:-1 tvg-id="AV93" tvg-logo="" group-title="SOCCER",AV 93 - SOCCER - UEFA CONFERENCE LEAGUE - AJAX-GETAFE [17/12/2026 - 21:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=013082ea66efb74a3adb774e62d3c9584d71ddda
 
 #EXTINF:-1 tvg-id="AV94" tvg-logo="" group-title="VACIO",AV94 
 http://127.0.0.1:6878/ace/getstream?id=56ef80b811b65df74edae1f2a23805c45600caad
 
-#EXTINF:-1 tvg-id="AV95" tvg-logo="" group-title="SOCCER",AV 95 - SOCCER - FIBA WORLDCUP - BRAZIL 2027 DRAW [11/12/2026 - 17:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=c963fb897fb22007f20452bdf741430ebd46a83d
+#EXTINF:-1 tvg-id="AV95" tvg-logo="" group-title="SOCCER",AV 95 - SOCCER - SPANISH CUP - SANT ANDREU-VALENCIA [16/12/2026 - 21:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=d2242470d11e5ea9b9342ac16bbff3505796eca5
 
-#EXTINF:-1 tvg-id="AV95" tvg-logo="" group-title="HANDBALL",AV 95 - HANDBALL - SPANISH LEAGUE - ATLETICO VALLADOLID-LEON [11/12/2026 - 19:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=c963fb897fb22007f20452bdf741430ebd46a83d
+#EXTINF:-1 tvg-id="AV96" tvg-logo="" group-title="SOCCER",AV 96 - SOCCER - SPANISH CUP - SANT ANDREU-VALENCIA [16/12/2026 - 21:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=61d1eb8e127587dbf9b07c38a2f94685781d17df
 
-#EXTINF:-1 tvg-id="AV95" tvg-logo="" group-title="SOCCER (W)",AV 95 - SOCCER (W) - SPANISH LEAGUE - ALAVES-REAL MADRID [12/12/2026 - 20:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=c963fb897fb22007f20452bdf741430ebd46a83d
+#EXTINF:-1 tvg-id="AV97" tvg-logo="" group-title="SOCCER",AV 97 - SOCCER - SPANISH CUP - REAL ZARAGOZA-BARCELONA [15/12/2026 - 21:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=83f884f0c0c38389de6156fe3f40941551864cda
 
-#EXTINF:-1 tvg-id="AV95" tvg-logo="" group-title="SOCCER",AV 95 - SOCCER - FIFA WORLDCUP SUB17 - SPAIN-ITALY [13/12/2026 - 17:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=c963fb897fb22007f20452bdf741430ebd46a83d
+#EXTINF:-1 tvg-id="AV98" tvg-logo="" group-title="SOCCER",AV 98 - SOCCER - SPANISH CUP - REAL ZARAGOZA-BARCELONA [15/12/2026 - 21:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=a0e9da757a632ad2a85f8a3b61a7c2a8f4bb7c13
 
-#EXTINF:-1 tvg-id="AV96" tvg-logo="" group-title="SOCCER",AV 96 - SOCCER - FIBA WORLDCUP - BRAZIL 2027 DRAW [11/12/2026 - 17:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=285cef3fd38897effbb649df459bc56ef013cb48
+#EXTINF:-1 tvg-id="AV99" tvg-logo="" group-title="BASKETBALL",AV 99 - BASKETBALL - EUROLEAGUE - BASKONIA-BARCELONA [16/12/2026 - 20:30 CET]
+http://127.0.0.1:6878/ace/getstream?id=c1ed5554ab4df934bd1205fe11d239465355f001
 
-#EXTINF:-1 tvg-id="AV96" tvg-logo="" group-title="HANDBALL",AV 96 - HANDBALL - SPANISH LEAGUE - ATLETICO VALLADOLID-LEON [11/12/2026 - 19:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=285cef3fd38897effbb649df459bc56ef013cb48
+#EXTINF:-1 tvg-id="AV99" tvg-logo="" group-title="SOCCER",AV 99 - SOCCER - SPANISH CUP - REAL AVILA-REAL MADRID [17/12/2026 - 21:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=c1ed5554ab4df934bd1205fe11d239465355f001
 
-#EXTINF:-1 tvg-id="AV96" tvg-logo="" group-title="SOCCER (W)",AV 96 - SOCCER (W) - SPANISH LEAGUE - ALAVES-REAL MADRID [12/12/2026 - 20:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=285cef3fd38897effbb649df459bc56ef013cb48
+#EXTINF:-1 tvg-id="AV99" tvg-logo="" group-title="BASKETBALL",AV 99 - BASKETBALL - EUROLEAGUE - BARCELONA-VIRTUS BOLOGNA [18/12/2026 - 20:45 CET]
+http://127.0.0.1:6878/ace/getstream?id=c1ed5554ab4df934bd1205fe11d239465355f001
 
-#EXTINF:-1 tvg-id="AV96" tvg-logo="" group-title="SOCCER",AV 96 - SOCCER - FIFA WORLDCUP SUB17 - SPAIN-ITALY [13/12/2026 - 17:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=285cef3fd38897effbb649df459bc56ef013cb48
-
-#EXTINF:-1 tvg-id="AV97" tvg-logo="" group-title="VACIO",AV97 
-http://127.0.0.1:6878/ace/getstream?id=37e00ac50993ec2a5c6bc56f4220b6bbfa9b3728
-
-#EXTINF:-1 tvg-id="AV98" tvg-logo="" group-title="VACIO",AV98 
-http://127.0.0.1:6878/ace/getstream?id=ca91df96685977ccd96d2813eec3d2624a0d1bf7
-
-#EXTINF:-1 tvg-id="AV99" tvg-logo="" group-title="SOCCER",AV 99 - SOCCER - FIBA WORLDCUP - BRAZIL 2027 DRAW [11/12/2026 - 17:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=1efe5a9987f24e5202fe8a0c791265f04f6d7149
-
-#EXTINF:-1 tvg-id="AV99" tvg-logo="" group-title="BASKETBALL",AV 99 - BASKETBALL - EUROLEAGUE - PARTIZAN-BARCELONA [11/12/2026 - 20:45 CET]
-http://127.0.0.1:6878/ace/getstream?id=1efe5a9987f24e5202fe8a0c791265f04f6d7149
-
-#EXTINF:-1 tvg-id="AV99" tvg-logo="" group-title="SOCCER",AV 99 - SOCCER - PREMIER LEAGUE - MANCHESTER CITY-CHELSEA [12/12/2026 - 18:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=1efe5a9987f24e5202fe8a0c791265f04f6d7149
-
-#EXTINF:-1 tvg-id="AV99" tvg-logo="" group-title="SOCCER (W)",AV 99 - SOCCER (W) - SPANISH LEAGUE - REAL SOCIEDAD-ATLETICO DE MADRID [13/12/2026 - 12:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=1efe5a9987f24e5202fe8a0c791265f04f6d7149
-
-#EXTINF:-1 tvg-id="AV99" tvg-logo="" group-title="SOCCER",AV 99 - SOCCER - SPANISH LEAGUE - DEPORTIVO-ATHLETIC CLUB [13/12/2026 - 16:15 CET]
-http://127.0.0.1:6878/ace/getstream?id=1efe5a9987f24e5202fe8a0c791265f04f6d7149
-
-#EXTINF:-1 tvg-id="AV99" tvg-logo="" group-title="BASKETBALL",AV 99 - BASKETBALL - SPANISH LEAGUE - BURGOS-BARCELONA [13/12/2026 - 19:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=1efe5a9987f24e5202fe8a0c791265f04f6d7149
-
-#EXTINF:-1 tvg-id="AV100" tvg-logo="" group-title="SOCCER",AV 100 - SOCCER - FIBA WORLDCUP - BRAZIL 2027 DRAW [11/12/2026 - 17:30 CET]
+#EXTINF:-1 tvg-id="AV100" tvg-logo="" group-title="BASKETBALL",AV 100 - BASKETBALL - EUROLEAGUE - BASKONIA-BARCELONA [16/12/2026 - 20:30 CET]
 http://127.0.0.1:6878/ace/getstream?id=d52cb6f65672db0c53cfb8dee5fd56e3a0d25eef
 
-#EXTINF:-1 tvg-id="AV100" tvg-logo="" group-title="BASKETBALL",AV 100 - BASKETBALL - EUROLEAGUE - PARTIZAN-BARCELONA [11/12/2026 - 20:45 CET]
+#EXTINF:-1 tvg-id="AV100" tvg-logo="" group-title="SOCCER",AV 100 - SOCCER - SPANISH CUP - REAL AVILA-REAL MADRID [17/12/2026 - 21:00 CET]
 http://127.0.0.1:6878/ace/getstream?id=d52cb6f65672db0c53cfb8dee5fd56e3a0d25eef
 
-#EXTINF:-1 tvg-id="AV100" tvg-logo="" group-title="SOCCER",AV 100 - SOCCER - PREMIER LEAGUE - MANCHESTER CITY-CHELSEA [12/12/2026 - 18:30 CET]
+#EXTINF:-1 tvg-id="AV100" tvg-logo="" group-title="BASKETBALL",AV 100 - BASKETBALL - EUROLEAGUE - BARCELONA-VIRTUS BOLOGNA [18/12/2026 - 20:45 CET]
 http://127.0.0.1:6878/ace/getstream?id=d52cb6f65672db0c53cfb8dee5fd56e3a0d25eef
 
-#EXTINF:-1 tvg-id="AV100" tvg-logo="" group-title="SOCCER (W)",AV 100 - SOCCER (W) - SPANISH LEAGUE - REAL SOCIEDAD-ATLETICO DE MADRID [13/12/2026 - 12:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=d52cb6f65672db0c53cfb8dee5fd56e3a0d25eef
-
-#EXTINF:-1 tvg-id="AV100" tvg-logo="" group-title="SOCCER",AV 100 - SOCCER - SPANISH LEAGUE - DEPORTIVO-ATHLETIC CLUB [13/12/2026 - 16:15 CET]
-http://127.0.0.1:6878/ace/getstream?id=d52cb6f65672db0c53cfb8dee5fd56e3a0d25eef
-
-#EXTINF:-1 tvg-id="AV100" tvg-logo="" group-title="BASKETBALL",AV 100 - BASKETBALL - SPANISH LEAGUE - BURGOS-BARCELONA [13/12/2026 - 19:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=d52cb6f65672db0c53cfb8dee5fd56e3a0d25eef
-
-#EXTINF:-1 tvg-id="AV101" tvg-logo="" group-title="SOCCER",AV 101 - SOCCER - FIBA WORLDCUP - BRAZIL 2027 DRAW [11/12/2026 - 17:30 CET]
+#EXTINF:-1 tvg-id="AV101" tvg-logo="" group-title="BASKETBALL",AV 101 - BASKETBALL - EUROLEAGUE - BASKONIA-BARCELONA [16/12/2026 - 20:30 CET]
 http://127.0.0.1:6878/ace/getstream?id=c92f31eb6ccb31d4b2a1097c8ccfbebb21db2011
 
-#EXTINF:-1 tvg-id="AV101" tvg-logo="" group-title="BASKETBALL",AV 101 - BASKETBALL - EUROLEAGUE - PARTIZAN-BARCELONA [11/12/2026 - 20:45 CET]
+#EXTINF:-1 tvg-id="AV101" tvg-logo="" group-title="SOCCER",AV 101 - SOCCER - SPANISH CUP - REAL AVILA-REAL MADRID [17/12/2026 - 21:00 CET]
 http://127.0.0.1:6878/ace/getstream?id=c92f31eb6ccb31d4b2a1097c8ccfbebb21db2011
 
-#EXTINF:-1 tvg-id="AV101" tvg-logo="" group-title="SOCCER",AV 101 - SOCCER - PREMIER LEAGUE - MANCHESTER CITY-CHELSEA [12/12/2026 - 18:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=c92f31eb6ccb31d4b2a1097c8ccfbebb21db2011
-
-#EXTINF:-1 tvg-id="AV101" tvg-logo="" group-title="SOCCER (W)",AV 101 - SOCCER (W) - SPANISH LEAGUE - REAL SOCIEDAD-ATLETICO DE MADRID [13/12/2026 - 12:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=c92f31eb6ccb31d4b2a1097c8ccfbebb21db2011
-
-#EXTINF:-1 tvg-id="AV101" tvg-logo="" group-title="SOCCER",AV 101 - SOCCER - SPANISH LEAGUE - DEPORTIVO-ATHLETIC CLUB [13/12/2026 - 16:15 CET]
-http://127.0.0.1:6878/ace/getstream?id=c92f31eb6ccb31d4b2a1097c8ccfbebb21db2011
-
-#EXTINF:-1 tvg-id="AV101" tvg-logo="" group-title="BASKETBALL",AV 101 - BASKETBALL - SPANISH LEAGUE - BURGOS-BARCELONA [13/12/2026 - 19:00 CET]
+#EXTINF:-1 tvg-id="AV101" tvg-logo="" group-title="BASKETBALL",AV 101 - BASKETBALL - EUROLEAGUE - BARCELONA-VIRTUS BOLOGNA [18/12/2026 - 20:45 CET]
 http://127.0.0.1:6878/ace/getstream?id=c92f31eb6ccb31d4b2a1097c8ccfbebb21db2011
 
 #EXTINF:-1 tvg-id="AV102" tvg-logo="" group-title="VACIO",AV102 
@@ -905,166 +491,88 @@ http://127.0.0.1:6878/ace/getstream?id=b96a9b23b5343ca748e126c9257f42e204d3f52c
 #EXTINF:-1 tvg-id="AV105" tvg-logo="" group-title="VACIO",AV105 
 http://127.0.0.1:6878/ace/getstream?id=0e50439e68aa2435b38f0563bb2f2e98f32ff4b1
 
-#EXTINF:-1 tvg-id="AV106" tvg-logo="" group-title="VACIO",AV106 
-http://127.0.0.1:6878/ace/getstream?id=1aa635da41d4ee65e2bb5ef839d5764cf52eca37
+#EXTINF:-1 tvg-id="AV106" tvg-logo="" group-title="BASKETBALL",AV 106 - BASKETBALL - WOMEN EUROLEAGUE - VALENCIA-EMLAK KONUT [16/12/2026 - 19:30 CET]
+http://127.0.0.1:6878/ace/getstream?id=94efba123d14d9676184093dda3526a8dfaabc1c
 
-#EXTINF:-1 tvg-id="AV107" tvg-logo="" group-title="VACIO",AV107 
-http://127.0.0.1:6878/ace/getstream?id=ffccb105b4c971d8405f6a1c7eaf1ee4b2250306
+#EXTINF:-1 tvg-id="AV107" tvg-logo="" group-title="BASKETBALL",AV 107 - BASKETBALL - WOMEN EUROLEAGUE - VALENCIA-EMLAK KONUT [16/12/2026 - 19:30 CET]
+http://127.0.0.1:6878/ace/getstream?id=4c4f19964c7886db1e74f016582eb421dff3976f
 
-#EXTINF:-1 tvg-id="AV108" tvg-logo="" group-title="SOCCER",AV 108 - SOCCER - SAUDI PRO LEAGUE - AL KHOLOOD-AL HILAL [11/12/2026 - 15:50 CET]
-http://127.0.0.1:6878/ace/getstream?id=f184ca43b427732c0a2030c9b1aca8b4e13d714c
+#EXTINF:-1 tvg-id="AV108" tvg-logo="" group-title="SOCCER",AV 108 - SOCCER - SAUDI PRO LEAGUE - AL AHLI-AL ETTIFAQ [15/12/2026 - 18:30 CET]
+http://127.0.0.1:6878/ace/getstream?id=70fbac0b3e001b856a82904e7a4076428f1d098a
 
-#EXTINF:-1 tvg-id="AV108" tvg-logo="" group-title="SOCCER",AV 108 - SOCCER - SAUDI PRO LEAGUE - AL ITTIHAD-AL AHLI [11/12/2026 - 18:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=f184ca43b427732c0a2030c9b1aca8b4e13d714c
+#EXTINF:-1 tvg-id="AV108" tvg-logo="" group-title="SOCCER",AV 108 - SOCCER - SAUDI PRO LEAGUE - AL FAYHA-AL NASSR [16/12/2026 - 18:30 CET]
+http://127.0.0.1:6878/ace/getstream?id=70fbac0b3e001b856a82904e7a4076428f1d098a
 
-#EXTINF:-1 tvg-id="AV108" tvg-logo="" group-title="SOCCER",AV 108 - SOCCER - BUNDESLIGA - BORUSSIA DORTMUND-AUGSBURG [12/12/2026 - 15:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=f184ca43b427732c0a2030c9b1aca8b4e13d714c
+#EXTINF:-1 tvg-id="AV108" tvg-logo="" group-title="SOCCER",AV 108 - SOCCER - SAUDI PRO LEAGUE - AL HILAL-ABHA CLUB [17/12/2026 - 18:30 CET]
+http://127.0.0.1:6878/ace/getstream?id=70fbac0b3e001b856a82904e7a4076428f1d098a
 
-#EXTINF:-1 tvg-id="AV108" tvg-logo="" group-title="SOCCER (W)",AV 108 - SOCCER (W) - SPANISH LEAGUE - VALENCIA-BARCELONA [12/12/2026 - 16:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=f184ca43b427732c0a2030c9b1aca8b4e13d714c
+#EXTINF:-1 tvg-id="AV108" tvg-logo="" group-title="SOCCER",AV 108 - SOCCER - UEFA CONFERENCE LEAGUE - AJAX-GETAFE [17/12/2026 - 21:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=70fbac0b3e001b856a82904e7a4076428f1d098a
 
-#EXTINF:-1 tvg-id="AV108" tvg-logo="" group-title="RUGBY",AV 108 - RUGBY - SPANISH LEAGUE - CISNEROS-EL SALVADOR [13/12/2026 - 12:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=f184ca43b427732c0a2030c9b1aca8b4e13d714c
+#EXTINF:-1 tvg-id="AV109" tvg-logo="" group-title="SOCCER",AV 109 - SOCCER - SAUDI PRO LEAGUE - AL AHLI-AL ETTIFAQ [15/12/2026 - 18:30 CET]
+http://127.0.0.1:6878/ace/getstream?id=3025035e4f3d4efac0080c277ca96c8b5ef17358
 
-#EXTINF:-1 tvg-id="AV109" tvg-logo="" group-title="SOCCER",AV 109 - SOCCER - SAUDI PRO LEAGUE - AL KHOLOOD-AL HILAL [11/12/2026 - 15:50 CET]
-http://127.0.0.1:6878/ace/getstream?id=376b4740a87a0c1e6c03a7889b6a287223071e38
+#EXTINF:-1 tvg-id="AV109" tvg-logo="" group-title="SOCCER",AV 109 - SOCCER - SAUDI PRO LEAGUE - AL FAYHA-AL NASSR [16/12/2026 - 18:30 CET]
+http://127.0.0.1:6878/ace/getstream?id=3025035e4f3d4efac0080c277ca96c8b5ef17358
 
-#EXTINF:-1 tvg-id="AV109" tvg-logo="" group-title="SOCCER",AV 109 - SOCCER - SAUDI PRO LEAGUE - AL ITTIHAD-AL AHLI [11/12/2026 - 18:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=376b4740a87a0c1e6c03a7889b6a287223071e38
+#EXTINF:-1 tvg-id="AV109" tvg-logo="" group-title="SOCCER",AV 109 - SOCCER - SAUDI PRO LEAGUE - AL HILAL-ABHA CLUB [17/12/2026 - 18:30 CET]
+http://127.0.0.1:6878/ace/getstream?id=3025035e4f3d4efac0080c277ca96c8b5ef17358
 
-#EXTINF:-1 tvg-id="AV109" tvg-logo="" group-title="SOCCER",AV 109 - SOCCER - BUNDESLIGA - BORUSSIA DORTMUND-AUGSBURG [12/12/2026 - 15:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=376b4740a87a0c1e6c03a7889b6a287223071e38
+#EXTINF:-1 tvg-id="AV109" tvg-logo="" group-title="SOCCER",AV 109 - SOCCER - UEFA CONFERENCE LEAGUE - AJAX-GETAFE [17/12/2026 - 21:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=3025035e4f3d4efac0080c277ca96c8b5ef17358
 
-#EXTINF:-1 tvg-id="AV109" tvg-logo="" group-title="SOCCER (W)",AV 109 - SOCCER (W) - SPANISH LEAGUE - VALENCIA-BARCELONA [12/12/2026 - 16:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=376b4740a87a0c1e6c03a7889b6a287223071e38
+#EXTINF:-1 tvg-id="AV110" tvg-logo="" group-title="BASKETBALL",AV 110 - BASKETBALL - USA NBA - CELTICS-WIZARDS [17/12/2026 - 01:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=cde878817d3373ce77f3e688ce2524bb8f6e4070
 
-#EXTINF:-1 tvg-id="AV109" tvg-logo="" group-title="RUGBY",AV 109 - RUGBY - SPANISH LEAGUE - CISNEROS-EL SALVADOR [13/12/2026 - 12:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=376b4740a87a0c1e6c03a7889b6a287223071e38
+#EXTINF:-1 tvg-id="AV111" tvg-logo="" group-title="BASKETBALL",AV 111 - BASKETBALL - USA NBA - CELTICS-WIZARDS [17/12/2026 - 01:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=744720a95cbbb4a662d54f3491a2d1fd1efdd2cd
 
-#EXTINF:-1 tvg-id="AV110" tvg-logo="" group-title="BASKETBALL",AV 110 - BASKETBALL - SPANISH LEAGUE - GIRONA-BURGOS [11/12/2026 - 20:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=184baa1b17d648f72af397ac9752b26aa9f7d378
+#EXTINF:-1 tvg-id="AV112" tvg-logo="" group-title="BASKETBALL",AV 112 - BASKETBALL - USA NBA - TIMBERWOLVES-LAKERS [17/12/2026 - 03:30 CET]
+http://127.0.0.1:6878/ace/getstream?id=7519c266bff89c4b733db335a67899bf4f02453f
 
-#EXTINF:-1 tvg-id="AV110" tvg-logo="" group-title="BASKETBALL",AV 110 - BASKETBALL - U LEAGUE - CANARIAS-BURGOS [12/12/2026 - 15:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=184baa1b17d648f72af397ac9752b26aa9f7d378
-
-#EXTINF:-1 tvg-id="AV110" tvg-logo="" group-title="BASKETBALL",AV 110 - BASKETBALL - SPANISH LEAGUE - RIO BREOGAN-REAL MADRID [12/12/2026 - 21:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=184baa1b17d648f72af397ac9752b26aa9f7d378
-
-#EXTINF:-1 tvg-id="AV110" tvg-logo="" group-title="BASKETBALL",AV 110 - BASKETBALL - SPANISH LEAGUE - JOVENTUT-OBRADOIRO [13/12/2026 - 12:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=184baa1b17d648f72af397ac9752b26aa9f7d378
-
-#EXTINF:-1 tvg-id="AV110" tvg-logo="" group-title="BASKETBALL",AV 110 - BASKETBALL - SPANISH LEAGUE - ANDORRA-MURCIA [13/12/2026 - 16:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=184baa1b17d648f72af397ac9752b26aa9f7d378
-
-#EXTINF:-1 tvg-id="AV110" tvg-logo="" group-title="BASKETBALL",AV 110 - BASKETBALL - SPANISH LEAGUE - BURGOS-BARCELONA [13/12/2026 - 19:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=184baa1b17d648f72af397ac9752b26aa9f7d378
-
-#EXTINF:-1 tvg-id="AV111" tvg-logo="" group-title="BASKETBALL",AV 111 - BASKETBALL - SPANISH LEAGUE - GIRONA-BURGOS [11/12/2026 - 20:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=9c081f3fa177232d4eb6e53ed3b5b41c58146549
-
-#EXTINF:-1 tvg-id="AV111" tvg-logo="" group-title="BASKETBALL",AV 111 - BASKETBALL - U LEAGUE - CANARIAS-BURGOS [12/12/2026 - 15:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=9c081f3fa177232d4eb6e53ed3b5b41c58146549
-
-#EXTINF:-1 tvg-id="AV111" tvg-logo="" group-title="BASKETBALL",AV 111 - BASKETBALL - SPANISH LEAGUE - RIO BREOGAN-REAL MADRID [12/12/2026 - 21:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=9c081f3fa177232d4eb6e53ed3b5b41c58146549
-
-#EXTINF:-1 tvg-id="AV111" tvg-logo="" group-title="BASKETBALL",AV 111 - BASKETBALL - SPANISH LEAGUE - JOVENTUT-OBRADOIRO [13/12/2026 - 12:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=9c081f3fa177232d4eb6e53ed3b5b41c58146549
-
-#EXTINF:-1 tvg-id="AV111" tvg-logo="" group-title="BASKETBALL",AV 111 - BASKETBALL - SPANISH LEAGUE - ANDORRA-MURCIA [13/12/2026 - 16:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=9c081f3fa177232d4eb6e53ed3b5b41c58146549
-
-#EXTINF:-1 tvg-id="AV111" tvg-logo="" group-title="BASKETBALL",AV 111 - BASKETBALL - SPANISH LEAGUE - BURGOS-BARCELONA [13/12/2026 - 19:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=9c081f3fa177232d4eb6e53ed3b5b41c58146549
-
-#EXTINF:-1 tvg-id="AV112" tvg-logo="" group-title="BASKETBALL",AV 112 - BASKETBALL - SPANISH LEAGUE - TENERIFE-MANRESA [11/12/2026 - 21:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=8706a7531516285f1379173ba9eb8776712d9e19
-
-#EXTINF:-1 tvg-id="AV112" tvg-logo="" group-title="BASKETBALL",AV 112 - BASKETBALL - USA NBA - HEAT-KNICKS [13/12/2026 - 02:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=8706a7531516285f1379173ba9eb8776712d9e19
-
-#EXTINF:-1 tvg-id="AV112" tvg-logo="" group-title="BASKETBALL",AV 112 - BASKETBALL - SPANISH LEAGUE - CORUÑA-BASKONIA [13/12/2026 - 12:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=8706a7531516285f1379173ba9eb8776712d9e19
-
-#EXTINF:-1 tvg-id="AV112" tvg-logo="" group-title="BASKETBALL",AV 112 - BASKETBALL - SPANISH LEAGUE - TENERIFE-GIRONA [13/12/2026 - 18:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=8706a7531516285f1379173ba9eb8776712d9e19
-
-#EXTINF:-1 tvg-id="AV112" tvg-logo="" group-title="BASKETBALL",AV 112 - BASKETBALL - USA NBA - NETS-CELTICS [13/12/2026 - 21:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=8706a7531516285f1379173ba9eb8776712d9e19
-
-#EXTINF:-1 tvg-id="AV113" tvg-logo="" group-title="BASKETBALL",AV 113 - BASKETBALL - SPANISH LEAGUE - LLEIDA-UNICAJA [13/12/2026 - 12:30 CET]
+#EXTINF:-1 tvg-id="AV113" tvg-logo="" group-title="VACIO",AV113 
 http://127.0.0.1:6878/ace/getstream?id=4cbd47856dd905cd4bfeba7b860f88a01296672b
 
-#EXTINF:-1 tvg-id="AV113" tvg-logo="" group-title="BASKETBALL",AV 113 - BASKETBALL - SPANISH LEAGUE - MANRESA-VALENCIA [13/12/2026 - 18:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=4cbd47856dd905cd4bfeba7b860f88a01296672b
+#EXTINF:-1 tvg-id="AV114" tvg-logo="" group-title="BASKETBALL",AV 114 - BASKETBALL - EUROLEAGUE - REAL MADRID-BAYERN [15/12/2026 - 20:45 CET]
+http://127.0.0.1:6878/ace/getstream?id=f14ceba5ddbdd5bef7413e3879ec4f319d05858c
 
-#EXTINF:-1 tvg-id="AV114" tvg-logo="" group-title="BASKETBALL",AV 114 - BASKETBALL - EUROLEAGUE - PARTIZAN-BARCELONA [11/12/2026 - 20:45 CET]
-http://127.0.0.1:6878/ace/getstream?id=97c78b66136c3db93d9e7f330f4aeba0134015b1
+#EXTINF:-1 tvg-id="AV114" tvg-logo="" group-title="BASKETBALL",AV 114 - BASKETBALL - EUROLEAGUE - BASKONIA-BARCELONA [16/12/2026 - 20:30 CET]
+http://127.0.0.1:6878/ace/getstream?id=f14ceba5ddbdd5bef7413e3879ec4f319d05858c
 
-#EXTINF:-1 tvg-id="AV115" tvg-logo="" group-title="VACIO",AV115 
-http://127.0.0.1:6878/ace/getstream?id=1703783cabf9deb881d770f480bd401c8364afe9
+#EXTINF:-1 tvg-id="AV114" tvg-logo="" group-title="BASKETBALL",AV 114 - BASKETBALL - EUROLEAGUE - REAL MADRID-VALENCIA [17/12/2026 - 20:45 CET]
+http://127.0.0.1:6878/ace/getstream?id=f14ceba5ddbdd5bef7413e3879ec4f319d05858c
 
-#EXTINF:-1 tvg-id="AV116" tvg-logo="" group-title="VACIO",AV116 
-http://127.0.0.1:6878/ace/getstream?id=0814944e3d708706c6cdbfd7419432f5939d406f
+#EXTINF:-1 tvg-id="AV114" tvg-logo="" group-title="BASKETBALL",AV 114 - BASKETBALL - EUROLEAGUE - BARCELONA-VIRTUS BOLOGNA [18/12/2026 - 20:45 CET]
+http://127.0.0.1:6878/ace/getstream?id=f14ceba5ddbdd5bef7413e3879ec4f319d05858c
 
-#EXTINF:-1 tvg-id="AV117" tvg-logo="" group-title="SOCCER",AV 117 - SOCCER - 1ST REF - RAYO MAJADAHONDA-HUESCA [11/12/2026 - 19:00 CET]
+#EXTINF:-1 tvg-id="AV115" tvg-logo="" group-title="BASKETBALL",AV 115 - BASKETBALL - EUROCUP - MANRESA-KOLEJI [15/12/2026 - 20:30 CET]
+http://127.0.0.1:6878/ace/getstream?id=b7e45416a5ce54e166b872254c03c7c1d135db6e
+
+#EXTINF:-1 tvg-id="AV115" tvg-logo="" group-title="BASKETBALL",AV 115 - BASKETBALL - EUROCUP - HAPOEL-BURGOS [16/12/2026 - 20:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=b7e45416a5ce54e166b872254c03c7c1d135db6e
+
+#EXTINF:-1 tvg-id="AV115" tvg-logo="" group-title="BASKETBALL",AV 115 - BASKETBALL - EUROLEAGUE - FENERBAHCE-MACCABI [17/12/2026 - 20:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=b7e45416a5ce54e166b872254c03c7c1d135db6e
+
+#EXTINF:-1 tvg-id="AV115" tvg-logo="" group-title="BASKETBALL",AV 115 - BASKETBALL - EUROLEAGUE - BASKONIA-PARIS [18/12/2026 - 20:30 CET]
+http://127.0.0.1:6878/ace/getstream?id=b7e45416a5ce54e166b872254c03c7c1d135db6e
+
+#EXTINF:-1 tvg-id="AV116" tvg-logo="" group-title="BASKETBALL",AV 116 - BASKETBALL - EUROLEAGUE - PARIS-OLYMPIACOS [15/12/2026 - 20:45 CET]
+http://127.0.0.1:6878/ace/getstream?id=219cb40ab7f6088770545670f0d80c80173d12de
+
+#EXTINF:-1 tvg-id="AV116" tvg-logo="" group-title="BASKETBALL",AV 116 - BASKETBALL - WOMEN EUROLEAGUE - VALENCIA-EMLAK KONUT [16/12/2026 - 19:30 CET]
+http://127.0.0.1:6878/ace/getstream?id=219cb40ab7f6088770545670f0d80c80173d12de
+
+#EXTINF:-1 tvg-id="AV117" tvg-logo="" group-title="SOCCER",AV 117 - SOCCER - 1ST REF - ATLETICO MADRILEÑO-ALGECIRAS [18/12/2026 - 19:00 CET]
 http://127.0.0.1:6878/ace/getstream?id=18d1af15ff52b564c1bf89869d0a2a19188ccd11
 
-#EXTINF:-1 tvg-id="AV117" tvg-logo="" group-title="SOCCER",AV 117 - SOCCER - 1ST REF - SANT ANDREU-ALCORCON [11/12/2026 - 21:15 CET]
+#EXTINF:-1 tvg-id="AV117" tvg-logo="" group-title="SOCCER",AV 117 - SOCCER - 1ST REF - IBIZA-REAL MURCIA [18/12/2026 - 21:15 CET]
 http://127.0.0.1:6878/ace/getstream?id=18d1af15ff52b564c1bf89869d0a2a19188ccd11
 
-#EXTINF:-1 tvg-id="AV117" tvg-logo="" group-title="SOCCER",AV 117 - SOCCER - 1ST REF - CARTAGENA-ATLETICO MADRILEÑO [12/12/2026 - 13:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=18d1af15ff52b564c1bf89869d0a2a19188ccd11
-
-#EXTINF:-1 tvg-id="AV117" tvg-logo="" group-title="SOCCER",AV 117 - SOCCER - 1ST REF - LUGO-CULTURAL LEONESA [12/12/2026 - 16:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=18d1af15ff52b564c1bf89869d0a2a19188ccd11
-
-#EXTINF:-1 tvg-id="AV117" tvg-logo="" group-title="SOCCER",AV 117 - SOCCER - 1ST REF - UNIONISTA-PONFERRADINA [12/12/2026 - 18:45 CET]
-http://127.0.0.1:6878/ace/getstream?id=18d1af15ff52b564c1bf89869d0a2a19188ccd11
-
-#EXTINF:-1 tvg-id="AV117" tvg-logo="" group-title="SOCCER",AV 117 - SOCCER - 1ST REF - RM CASTILLA-REAL ZARAGOZA [12/12/2026 - 21:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=18d1af15ff52b564c1bf89869d0a2a19188ccd11
-
-#EXTINF:-1 tvg-id="AV117" tvg-logo="" group-title="SOCCER",AV 117 - SOCCER - 1ST REF - RACING FERROL-CACEREÑO [13/12/2026 - 12:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=18d1af15ff52b564c1bf89869d0a2a19188ccd11
-
-#EXTINF:-1 tvg-id="AV117" tvg-logo="" group-title="SOCCER",AV 117 - SOCCER - 1ST REF - REAL MURCIA-REAL JAEN [13/12/2026 - 16:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=18d1af15ff52b564c1bf89869d0a2a19188ccd11
-
-#EXTINF:-1 tvg-id="AV117" tvg-logo="" group-title="SOCCER",AV 117 - SOCCER - 1ST REF - REAL AVILES-AD MERIDA [13/12/2026 - 18:15 CET]
-http://127.0.0.1:6878/ace/getstream?id=18d1af15ff52b564c1bf89869d0a2a19188ccd11
-
-#EXTINF:-1 tvg-id="AV117" tvg-logo="" group-title="SOCCER",AV 117 - SOCCER - 1ST REF - HERCULES-UD IBIZA [13/12/2026 - 20:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=18d1af15ff52b564c1bf89869d0a2a19188ccd11
-
-#EXTINF:-1 tvg-id="AV118" tvg-logo="" group-title="SOCCER",AV 118 - SOCCER - 1ST REF - RAYO MAJADAHONDA-HUESCA [11/12/2026 - 19:00 CET]
+#EXTINF:-1 tvg-id="AV118" tvg-logo="" group-title="SOCCER",AV 118 - SOCCER - 1ST REF - ATLETICO MADRILEÑO-ALGECIRAS [18/12/2026 - 19:00 CET]
 http://127.0.0.1:6878/ace/getstream?id=64b6821813c0a169dfae4a26080d8bc552088dc3
 
-#EXTINF:-1 tvg-id="AV118" tvg-logo="" group-title="SOCCER",AV 118 - SOCCER - 1ST REF - SANT ANDREU-ALCORCON [11/12/2026 - 21:15 CET]
-http://127.0.0.1:6878/ace/getstream?id=64b6821813c0a169dfae4a26080d8bc552088dc3
-
-#EXTINF:-1 tvg-id="AV118" tvg-logo="" group-title="SOCCER",AV 118 - SOCCER - 1ST REF - CARTAGENA-ATLETICO MADRILEÑO [12/12/2026 - 13:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=64b6821813c0a169dfae4a26080d8bc552088dc3
-
-#EXTINF:-1 tvg-id="AV118" tvg-logo="" group-title="SOCCER",AV 118 - SOCCER - 1ST REF - LUGO-CULTURAL LEONESA [12/12/2026 - 16:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=64b6821813c0a169dfae4a26080d8bc552088dc3
-
-#EXTINF:-1 tvg-id="AV118" tvg-logo="" group-title="SOCCER",AV 118 - SOCCER - 1ST REF - UNIONISTA-PONFERRADINA [12/12/2026 - 18:45 CET]
-http://127.0.0.1:6878/ace/getstream?id=64b6821813c0a169dfae4a26080d8bc552088dc3
-
-#EXTINF:-1 tvg-id="AV118" tvg-logo="" group-title="SOCCER",AV 118 - SOCCER - 1ST REF - RM CASTILLA-REAL ZARAGOZA [12/12/2026 - 21:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=64b6821813c0a169dfae4a26080d8bc552088dc3
-
-#EXTINF:-1 tvg-id="AV118" tvg-logo="" group-title="SOCCER",AV 118 - SOCCER - 1ST REF - RACING FERROL-CACEREÑO [13/12/2026 - 12:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=64b6821813c0a169dfae4a26080d8bc552088dc3
-
-#EXTINF:-1 tvg-id="AV118" tvg-logo="" group-title="SOCCER",AV 118 - SOCCER - 1ST REF - REAL MURCIA-REAL JAEN [13/12/2026 - 16:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=64b6821813c0a169dfae4a26080d8bc552088dc3
-
-#EXTINF:-1 tvg-id="AV118" tvg-logo="" group-title="SOCCER",AV 118 - SOCCER - 1ST REF - REAL AVILES-AD MERIDA [13/12/2026 - 18:15 CET]
-http://127.0.0.1:6878/ace/getstream?id=64b6821813c0a169dfae4a26080d8bc552088dc3
-
-#EXTINF:-1 tvg-id="AV118" tvg-logo="" group-title="SOCCER",AV 118 - SOCCER - 1ST REF - HERCULES-UD IBIZA [13/12/2026 - 20:30 CET]
+#EXTINF:-1 tvg-id="AV118" tvg-logo="" group-title="SOCCER",AV 118 - SOCCER - 1ST REF - IBIZA-REAL MURCIA [18/12/2026 - 21:15 CET]
 http://127.0.0.1:6878/ace/getstream?id=64b6821813c0a169dfae4a26080d8bc552088dc3
 
 #EXTINF:-1 tvg-id="AV119" tvg-logo="" group-title="VACIO",AV119 
@@ -1076,25 +584,10 @@ http://127.0.0.1:6878/ace/getstream?id=e7ddca738693a902ce34fb80788b220676c15801
 #EXTINF:-1 tvg-id="AV121" tvg-logo="" group-title="VACIO",AV121 
 http://127.0.0.1:6878/ace/getstream?id=1e3451ef86d34c96aabece2ac7bcae70ba9ed767
 
-#EXTINF:-1 tvg-id="AV122" tvg-logo="" group-title="BASKETBALL",AV 122 - BASKETBALL - SPANISH LEAGUE - TENERIFE-MANRESA [11/12/2026 - 21:00 CET]
+#EXTINF:-1 tvg-id="AV122" tvg-logo="" group-title="BASKETBALL",AV 122 - BASKETBALL - USA NBA - TIMBERWOLVES-LAKERS [17/12/2026 - 03:30 CET]
 http://127.0.0.1:6878/ace/getstream?id=d20221c109bb12a97d8041f3a6d98e2e1b89a179
 
-#EXTINF:-1 tvg-id="AV122" tvg-logo="" group-title="BASKETBALL",AV 122 - BASKETBALL - USA NBA - HEAT-KNICKS [13/12/2026 - 02:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=d20221c109bb12a97d8041f3a6d98e2e1b89a179
-
-#EXTINF:-1 tvg-id="AV122" tvg-logo="" group-title="BASKETBALL",AV 122 - BASKETBALL - SPANISH LEAGUE - CORUÑA-BASKONIA [13/12/2026 - 12:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=d20221c109bb12a97d8041f3a6d98e2e1b89a179
-
-#EXTINF:-1 tvg-id="AV122" tvg-logo="" group-title="BASKETBALL",AV 122 - BASKETBALL - SPANISH LEAGUE - TENERIFE-GIRONA [13/12/2026 - 18:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=d20221c109bb12a97d8041f3a6d98e2e1b89a179
-
-#EXTINF:-1 tvg-id="AV122" tvg-logo="" group-title="BASKETBALL",AV 122 - BASKETBALL - USA NBA - NETS-CELTICS [13/12/2026 - 21:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=d20221c109bb12a97d8041f3a6d98e2e1b89a179
-
-#EXTINF:-1 tvg-id="AV123" tvg-logo="" group-title="BASKETBALL",AV 123 - BASKETBALL - SPANISH LEAGUE - LLEIDA-UNICAJA [13/12/2026 - 12:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=f691939006f70d36edca509f58daf47819f7f301
-
-#EXTINF:-1 tvg-id="AV123" tvg-logo="" group-title="BASKETBALL",AV 123 - BASKETBALL - SPANISH LEAGUE - MANRESA-VALENCIA [13/12/2026 - 18:00 CET]
+#EXTINF:-1 tvg-id="AV123" tvg-logo="" group-title="VACIO",AV123 
 http://127.0.0.1:6878/ace/getstream?id=f691939006f70d36edca509f58daf47819f7f301
 
 #EXTINF:-1 tvg-id="AV124" tvg-logo="" group-title="VACIO",AV124 
@@ -1128,16 +621,16 @@ http://127.0.0.1:6878/ace/getstream?id=61a38b6c3b6c3fdffcb2f61053f3437e569eb666
 http://127.0.0.1:6878/ace/getstream?id=4a714c436cb67d53cf197f9038239fddab2d8b20
 
 #EXTINF:-1 tvg-id="AV150" tvg-logo="" group-title="VACIO",AV150 
-http://127.0.0.1:6878/ace/getstream?id=5a9a366c7f597f4ca9da0202a76620e1b037e225
+http://127.0.0.1:6878/ace/getstream?id=dd2c5fb5dce25c267d5aee033a69860cb23f87bf
 
 #EXTINF:-1 tvg-id="AV151" tvg-logo="" group-title="VACIO",AV151 
-http://127.0.0.1:6878/ace/getstream?id=cfb79a738e5a98ac64ab29a2a8ac6798dac8242e
+http://127.0.0.1:6878/ace/getstream?id=07f8e78a1a3caf3b0af7f53bf421f974483c0db5
 
 #EXTINF:-1 tvg-id="AV152" tvg-logo="" group-title="VACIO",AV152 
-http://127.0.0.1:6878/ace/getstream?id=a03585df80be3c4618a55ba17a6144bf8e6d2496
+http://127.0.0.1:6878/ace/getstream?id=fdacfdae67638ff641f7a798612734a9aac63bb7
 
 #EXTINF:-1 tvg-id="AV153" tvg-logo="" group-title="VACIO",AV153 
-http://127.0.0.1:6878/ace/getstream?id=3f09d19bc336875c69cc1887afca91b9d64aec1b
+http://127.0.0.1:6878/ace/getstream?id=fb1af5d29b4beec0163b72238f7acc4d7b74565d
 
 #EXTINF:-1 tvg-id="AV154" tvg-logo="" group-title="VACIO",AV154 
 http://127.0.0.1:6878/ace/getstream?id=6e8a66edd12e7a36d3fd4800b73434f8017af907
@@ -1148,51 +641,24 @@ http://127.0.0.1:6878/ace/getstream?id=e9eff9989316fa8e661cbacc533b4b8cf49d049f
 #EXTINF:-1 tvg-id="AV156" tvg-logo="" group-title="VACIO",AV156 
 http://127.0.0.1:6878/ace/getstream?id=e02060b418cd678fe2167f9c445e005f94a9f54a
 
-#EXTINF:-1 tvg-id="AV160" tvg-logo="" group-title="BASKETBALL",AV 160 - BASKETBALL - USA NBA - CELTICS-SPURS [12/12/2026 - 02:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=b7de665a1961424dd92c1079252b1840cdd6999c
+#EXTINF:-1 tvg-id="AV160" tvg-logo="" group-title="BASKETBALL",AV 160 - BASKETBALL - USA NBA - CAVALIERS-SPURS [16/12/2026 - 02:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=5ec43665cc18a8536a2bab104cea4a1f5839b05c
 
-#EXTINF:-1 tvg-id="AV160" tvg-logo="" group-title="BASKETBALL",AV 160 - BASKETBALL - USA NBA - GRIZZLIES-BUCKS [12/12/2026 - 23:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=b7de665a1961424dd92c1079252b1840cdd6999c
+#EXTINF:-1 tvg-id="AV160" tvg-logo="" group-title="BASKETBALL",AV 160 - BASKETBALL - USA NBA - BLAZZERS-NUGGETS [16/12/2026 - 05:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=5ec43665cc18a8536a2bab104cea4a1f5839b05c
 
-#EXTINF:-1 tvg-id="AV160" tvg-logo="" group-title="BASKETBALL",AV 160 - BASKETBALL - USA NBA - HEAT-KNICKS [13/12/2026 - 02:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=b7de665a1961424dd92c1079252b1840cdd6999c
+#EXTINF:-1 tvg-id="AV161" tvg-logo="" group-title="BASKETBALL",AV 161 - BASKETBALL - USA NBA - CAVALIERS-SPURS [16/12/2026 - 02:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=4085f03ff041ed855b3f1097e4c33956e21f3841
 
-#EXTINF:-1 tvg-id="AV160" tvg-logo="" group-title="BASKETBALL",AV 160 - BASKETBALL - USA NBA - THUNDER-RAPTORS [13/12/2026 - 21:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=b7de665a1961424dd92c1079252b1840cdd6999c
+#EXTINF:-1 tvg-id="AV161" tvg-logo="" group-title="BASKETBALL",AV 161 - BASKETBALL - USA NBA - BLAZZERS-NUGGETS [16/12/2026 - 05:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=4085f03ff041ed855b3f1097e4c33956e21f3841
 
-#EXTINF:-1 tvg-id="AV160" tvg-logo="" group-title="BASKETBALL",AV 160 - BASKETBALL - USA NBA - PACERS-PISTONS [13/12/2026 - 23:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=b7de665a1961424dd92c1079252b1840cdd6999c
+#EXTINF:-1 tvg-id="AV162" tvg-logo="" group-title="BASKETBALL",AV 162 - BASKETBALL - USA NBA - CAVALIERS-SPURS [16/12/2026 - 02:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=1c9db13213b85ce31f1f52344f07d25e8ef27cf4
 
-#EXTINF:-1 tvg-id="AV161" tvg-logo="" group-title="BASKETBALL",AV 161 - BASKETBALL - USA NBA - CELTICS-SPURS [12/12/2026 - 02:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=39f79353c15a6291f0d136a0ddcbe6c731bff7e1
-
-#EXTINF:-1 tvg-id="AV161" tvg-logo="" group-title="BASKETBALL",AV 161 - BASKETBALL - USA NBA - GRIZZLIES-BUCKS [12/12/2026 - 23:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=39f79353c15a6291f0d136a0ddcbe6c731bff7e1
-
-#EXTINF:-1 tvg-id="AV161" tvg-logo="" group-title="BASKETBALL",AV 161 - BASKETBALL - USA NBA - HEAT-KNICKS [13/12/2026 - 02:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=39f79353c15a6291f0d136a0ddcbe6c731bff7e1
-
-#EXTINF:-1 tvg-id="AV161" tvg-logo="" group-title="BASKETBALL",AV 161 - BASKETBALL - USA NBA - THUNDER-RAPTORS [13/12/2026 - 21:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=39f79353c15a6291f0d136a0ddcbe6c731bff7e1
-
-#EXTINF:-1 tvg-id="AV161" tvg-logo="" group-title="BASKETBALL",AV 161 - BASKETBALL - USA NBA - PACERS-PISTONS [13/12/2026 - 23:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=39f79353c15a6291f0d136a0ddcbe6c731bff7e1
-
-#EXTINF:-1 tvg-id="AV162" tvg-logo="" group-title="BASKETBALL",AV 162 - BASKETBALL - USA NBA - CELTICS-SPURS [12/12/2026 - 02:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=76afa0fa7f8caaf423fafd8ff9805972e0d3755c
-
-#EXTINF:-1 tvg-id="AV162" tvg-logo="" group-title="BASKETBALL",AV 162 - BASKETBALL - USA NBA - GRIZZLIES-BUCKS [12/12/2026 - 23:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=76afa0fa7f8caaf423fafd8ff9805972e0d3755c
-
-#EXTINF:-1 tvg-id="AV162" tvg-logo="" group-title="BASKETBALL",AV 162 - BASKETBALL - USA NBA - HEAT-KNICKS [13/12/2026 - 02:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=76afa0fa7f8caaf423fafd8ff9805972e0d3755c
-
-#EXTINF:-1 tvg-id="AV162" tvg-logo="" group-title="BASKETBALL",AV 162 - BASKETBALL - USA NBA - THUNDER-RAPTORS [13/12/2026 - 21:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=76afa0fa7f8caaf423fafd8ff9805972e0d3755c
-
-#EXTINF:-1 tvg-id="AV162" tvg-logo="" group-title="BASKETBALL",AV 162 - BASKETBALL - USA NBA - PACERS-PISTONS [13/12/2026 - 23:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=76afa0fa7f8caaf423fafd8ff9805972e0d3755c
+#EXTINF:-1 tvg-id="AV162" tvg-logo="" group-title="BASKETBALL",AV 162 - BASKETBALL - USA NBA - BLAZZERS-NUGGETS [16/12/2026 - 05:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=1c9db13213b85ce31f1f52344f07d25e8ef27cf4
 
 #EXTINF:-1 tvg-id="AV163" tvg-logo="" group-title="VACIO",AV163 
-http://127.0.0.1:6878/ace/getstream?id=8a54321894a268fbc5a8622da77f8d2eed7b8c4d
+http://127.0.0.1:6878/ace/getstream?id=7ac4ac67c57882b0aef80a1b9d27c8ae1ca8ca00
 
