@@ -1,14 +1,14 @@
 <?xml version='1.0' encoding='utf-8'?>
 <events>
   <event>
-    <datetime>2026-12-16 09:50</datetime>
-    <league>Saudí Pro League</league>
-    <teams>Al Hazem vs Al Qadsiah</teams>
+    <datetime>2026-12-16 11:00</datetime>
+    <league>Copa Intercontinental</league>
+    <teams>Paris Saint-Germain vs Mamelodi Sundowns</teams>
     <channels>
       <channel>
-        <channel_name>Capo Deportes 2</channel_name>
+        <channel_name>Capo Deportes</channel_name>
         <channel_id>1-1</channel_id>
-        <url>https://pirlotv.la/capo-deportes-2.php</url>
+        <url>https://pirlotv.la/capo-deportes.php</url>
       </channel>
       <channel>
         <channel_name>Canal 1</channel_name>
@@ -33,9 +33,9 @@
     </channels>
   </event>
   <event>
-    <datetime>2026-12-16 13:00</datetime>
-    <league>Copa del Rey</league>
-    <teams>Zamora CF vs Real Betis</teams>
+    <datetime>2026-12-16 11:00</datetime>
+    <league>Saudí pro League</league>
+    <teams>Al Fayha vs Al Nassr</teams>
     <channels>
       <channel>
         <channel_name>Capo Deportes 2</channel_name>
@@ -65,9 +65,9 @@
     </channels>
   </event>
   <event>
-    <datetime>2026-12-16 13:00</datetime>
-    <league>Copa del Rey</league>
-    <teams>CE Europa vs Málaga</teams>
+    <datetime>2026-12-16 12:45</datetime>
+    <league>Copa de Holanda</league>
+    <teams>GVVV vs Feyenoord Rotterdam</teams>
     <channels>
       <channel>
         <channel_name>Canal 9 (HD)</channel_name>
@@ -87,9 +87,9 @@
     </channels>
   </event>
   <event>
-    <datetime>2026-12-16 15:00</datetime>
-    <league>Carabao Cup</league>
-    <teams>Manchester City vs Bradford City</teams>
+    <datetime>2026-12-16 13:00</datetime>
+    <league>Copa del Rey</league>
+    <teams>Reus FC Reddis vs Real Sociedad</teams>
     <channels>
       <channel>
         <channel_name>Capo Deportes 2</channel_name>
@@ -119,211 +119,279 @@
     </channels>
   </event>
   <event>
-    <datetime>2026-12-16 15:00</datetime>
+    <datetime>2026-12-16 13:00</datetime>
     <league>Copa del Rey</league>
-    <teams>Real Zaragoza vs Barcelona</teams>
+    <teams>Castellón vs Albacete</teams>
     <channels>
       <channel>
-        <channel_name>Capo Deportes</channel_name>
+        <channel_name>Canal 16 (HD)</channel_name>
         <channel_id>5-1</channel_id>
-        <url>https://pirlotv.la/capo-deportes.php</url>
-      </channel>
-      <channel>
-        <channel_name>Canal 16</channel_name>
-        <channel_id>5-2</channel_id>
-        <url>https://pirlotv.la/eventos.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMTYucGhw</url>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMTYucGhw</url>
       </channel>
       <channel>
         <channel_name>Canal 17 (HD)</channel_name>
-        <channel_id>5-3</channel_id>
+        <channel_id>5-2</channel_id>
         <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMTcucGhw</url>
       </channel>
       <channel>
         <channel_name>Canal 18 (HD)</channel_name>
-        <channel_id>5-4</channel_id>
+        <channel_id>5-3</channel_id>
         <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMTgucGhw</url>
       </channel>
+    </channels>
+  </event>
+  <event>
+    <datetime>2026-12-16 13:00</datetime>
+    <league>Copa del Rey</league>
+    <teams>Girona vs Deportivo Alavés</teams>
+    <channels>
       <channel>
         <channel_name>Canal 19 (HD)</channel_name>
-        <channel_id>5-5</channel_id>
+        <channel_id>6-1</channel_id>
         <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMTkucGhw</url>
       </channel>
       <channel>
         <channel_name>Canal 20 (HD)</channel_name>
-        <channel_id>5-6</channel_id>
+        <channel_id>6-2</channel_id>
         <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMjAucGhw</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 21 (HD)</channel_name>
+        <channel_id>6-3</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMjEucGhw</url>
       </channel>
     </channels>
   </event>
   <event>
-    <datetime>2026-12-16 15:00</datetime>
-    <league>Copa del Rey</league>
-    <teams>FC Cartagena vs Sevilla</teams>
+    <datetime>2026-12-16 14:30</datetime>
+    <league>Carabao Cup</league>
+    <teams>Crystal Palace vs Sunderland</teams>
     <channels>
       <channel>
-        <channel_name>Canal 21 (HD)</channel_name>
-        <channel_id>6-1</channel_id>
-        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMjEucGhw</url>
+        <channel_name>Capo Deportes 3</channel_name>
+        <channel_id>7-1</channel_id>
+        <url>https://pirlotv.la/capo-deportes-3.php</url>
       </channel>
       <channel>
-        <channel_name>Canal 22 (HD)</channel_name>
-        <channel_id>6-2</channel_id>
-        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMjIucGhw</url>
+        <channel_name>Canal 22</channel_name>
+        <channel_id>7-2</channel_id>
+        <url>https://pirlotv.la/eventos.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMjIucGhw</url>
       </channel>
       <channel>
         <channel_name>Canal 23 (HD)</channel_name>
-        <channel_id>6-3</channel_id>
+        <channel_id>7-3</channel_id>
         <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMjMucGhw</url>
       </channel>
-    </channels>
-  </event>
-  <event>
-    <datetime>2026-12-16 15:00</datetime>
-    <league>Copa del Rey</league>
-    <teams>Antequera CF vs Villarreal</teams>
-    <channels>
       <channel>
         <channel_name>Canal 24 (HD)</channel_name>
-        <channel_id>7-1</channel_id>
+        <channel_id>7-4</channel_id>
         <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMjQucGhw</url>
       </channel>
       <channel>
         <channel_name>Canal 25 (HD)</channel_name>
-        <channel_id>7-2</channel_id>
+        <channel_id>7-5</channel_id>
         <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMjUucGhw</url>
-      </channel>
-      <channel>
-        <channel_name>Canal 26 (HD)</channel_name>
-        <channel_id>7-3</channel_id>
-        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMjYucGhw</url>
       </channel>
     </channels>
   </event>
   <event>
     <datetime>2026-12-16 15:00</datetime>
-    <league>Copa Italia</league>
-    <teams>Bologna vs Palermo</teams>
+    <league>Carabao Cup</league>
+    <teams>Liverpool vs Bournemouth</teams>
     <channels>
       <channel>
-        <channel_name>Capo Deportes 3</channel_name>
+        <channel_name>Capo Deportes 2</channel_name>
         <channel_id>8-1</channel_id>
-        <url>https://pirlotv.la/capo-deportes-3.php</url>
+        <url>https://pirlotv.la/capo-deportes-2.php</url>
       </channel>
       <channel>
-        <channel_name>Canal 27</channel_name>
+        <channel_name>Canal 26</channel_name>
         <channel_id>8-2</channel_id>
-        <url>https://pirlotv.la/eventos.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMjcucGhw</url>
+        <url>https://pirlotv.la/eventos.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMjYucGhw</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 27 (HD)</channel_name>
+        <channel_id>8-3</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMjcucGhw</url>
       </channel>
       <channel>
         <channel_name>Canal 28 (HD)</channel_name>
-        <channel_id>8-3</channel_id>
+        <channel_id>8-4</channel_id>
         <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMjgucGhw</url>
       </channel>
       <channel>
         <channel_name>Canal 29 (HD)</channel_name>
-        <channel_id>8-4</channel_id>
-        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMjkucGhw</url>
-      </channel>
-      <channel>
-        <channel_name>Canal 30 (HD)</channel_name>
         <channel_id>8-5</channel_id>
-        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMzAucGhw</url>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMjkucGhw</url>
       </channel>
     </channels>
   </event>
   <event>
-    <datetime>2026-12-16 19:30</datetime>
-    <league>Copa Colombia</league>
-    <teams>América de Cali vs Once Caldas</teams>
+    <datetime>2026-12-16 15:00</datetime>
+    <league>Copa del Rey</league>
+    <teams>Arosa vs Atlético Madrid</teams>
     <channels>
       <channel>
-        <channel_name>Win Sports +</channel_name>
+        <channel_name>Capo Deportes</channel_name>
         <channel_id>9-1</channel_id>
-        <url>https://pirlotv.la/en-vivo/win-sports-plus.php</url>
+        <url>https://pirlotv.la/capo-deportes.php</url>
       </channel>
       <channel>
-        <channel_name>Canal 31</channel_name>
+        <channel_name>Canal 30</channel_name>
         <channel_id>9-2</channel_id>
         <url>https://pirlotv.la/eventos.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMzEucGhw</url>
       </channel>
       <channel>
-        <channel_name>Canal 32 (HD)</channel_name>
+        <channel_name>Canal 31 (HD)</channel_name>
         <channel_id>9-3</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMjcucGhw</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 32 (HD)</channel_name>
+        <channel_id>9-4</channel_id>
         <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMzIucGhw</url>
       </channel>
       <channel>
         <channel_name>Canal 33 (HD)</channel_name>
-        <channel_id>9-4</channel_id>
+        <channel_id>9-5</channel_id>
         <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMzMucGhw</url>
       </channel>
       <channel>
         <channel_name>Canal 34 (HD)</channel_name>
-        <channel_id>9-5</channel_id>
+        <channel_id>9-6</channel_id>
         <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMzQucGhw</url>
       </channel>
     </channels>
   </event>
   <event>
-    <datetime>2026-12-16 20:00</datetime>
-    <league>Carabao Cup</league>
-    <teams>San Antonio Spurs vs Cleveland Cavaliers</teams>
+    <datetime>2026-12-16 15:00</datetime>
+    <league>Copa del Rey</league>
+    <teams>Sant Andreu vs Valencia</teams>
     <channels>
       <channel>
-        <channel_name>Capo Deportes 2</channel_name>
+        <channel_name>Canal 35 (HD)</channel_name>
         <channel_id>10-1</channel_id>
-        <url>https://pirlotv.la/capo-deportes-2.php</url>
-      </channel>
-      <channel>
-        <channel_name>Canal 35</channel_name>
-        <channel_id>10-2</channel_id>
-        <url>https://pirlotv.la/eventos.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMzUucGhw</url>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMzUucGhw</url>
       </channel>
       <channel>
         <channel_name>Canal 36 (HD)</channel_name>
-        <channel_id>10-3</channel_id>
+        <channel_id>10-2</channel_id>
         <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMzYucGhw</url>
       </channel>
       <channel>
         <channel_name>Canal 37 (HD)</channel_name>
-        <channel_id>10-4</channel_id>
+        <channel_id>10-3</channel_id>
         <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMzcucGhw</url>
-      </channel>
-      <channel>
-        <channel_name>Canal 38 (HD)</channel_name>
-        <channel_id>10-5</channel_id>
-        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMzgucGhw</url>
       </channel>
     </channels>
   </event>
   <event>
-    <datetime>2026-12-16 23:00</datetime>
-    <league>Carabao Cup</league>
-    <teams>Denver Nuggets vs Portland Trail Blazers</teams>
+    <datetime>2026-12-16 15:00</datetime>
+    <league>Copa del Rey</league>
+    <teams>Rayo Majadahonda vs Osasuna</teams>
     <channels>
       <channel>
-        <channel_name>Capo Deportes 2</channel_name>
+        <channel_name>Canal 38 (HD)</channel_name>
         <channel_id>11-1</channel_id>
-        <url>https://pirlotv.la/capo-deportes-2.php</url>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMzgucGhw</url>
       </channel>
       <channel>
-        <channel_name>Canal 39</channel_name>
+        <channel_name>Canal 39 (HD)</channel_name>
         <channel_id>11-2</channel_id>
-        <url>https://pirlotv.la/eventos.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMzkucGhw</url>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMzkucGhw</url>
       </channel>
       <channel>
         <channel_name>Canal 40 (HD)</channel_name>
         <channel_id>11-3</channel_id>
         <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsNDAucGhw</url>
       </channel>
+    </channels>
+  </event>
+  <event>
+    <datetime>2026-12-16 15:00</datetime>
+    <league>Copa del Rey</league>
+    <teams>Mirandés vs Deportivo La Coruña</teams>
+    <channels>
       <channel>
         <channel_name>Canal 41 (HD)</channel_name>
-        <channel_id>11-4</channel_id>
+        <channel_id>12-1</channel_id>
         <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsNDEucGhw</url>
       </channel>
       <channel>
         <channel_name>Canal 42 (HD)</channel_name>
-        <channel_id>11-5</channel_id>
+        <channel_id>12-2</channel_id>
         <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsNDIucGhw</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 43 (HD)</channel_name>
+        <channel_id>12-3</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsNDMucGhw</url>
+      </channel>
+    </channels>
+  </event>
+  <event>
+    <datetime>2026-12-16 15:00</datetime>
+    <league>Copa Italia</league>
+    <teams>Napoli vs Fiorentina</teams>
+    <channels>
+      <channel>
+        <channel_name>Canal 44 (HD)</channel_name>
+        <channel_id>13-1</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsNDQucGhw</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 45 (HD)</channel_name>
+        <channel_id>13-2</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsNDUucGhw</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 46 (HD)</channel_name>
+        <channel_id>13-3</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsNDYucGhw</url>
+      </channel>
+    </channels>
+  </event>
+  <event>
+    <datetime>2026-12-16 15:00</datetime>
+    <league>Copa de Holanda</league>
+    <teams>PSV Eindhoven vs Vitesse</teams>
+    <channels>
+      <channel>
+        <channel_name>Canal 47 (HD)</channel_name>
+        <channel_id>14-1</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsNDcucGhw</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 48 (HD)</channel_name>
+        <channel_id>14-2</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsNDgucGhw</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 49 (HD)</channel_name>
+        <channel_id>14-3</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsNDkucGhw</url>
+      </channel>
+    </channels>
+  </event>
+  <event>
+    <datetime>2026-12-16 15:45</datetime>
+    <league>Copa de Portugal</league>
+    <teams>Sporting CP vs Atlético CP</teams>
+    <channels>
+      <channel>
+        <channel_name>Canal 1 (HD)</channel_name>
+        <channel_id>15-1</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMS5waHA=</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 2 (HD)</channel_name>
+        <channel_id>15-2</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMi5waHA=</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 3 (HD)</channel_name>
+        <channel_id>15-3</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMy5waHA=</url>
       </channel>
     </channels>
   </event>
