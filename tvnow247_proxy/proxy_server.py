@@ -17,6 +17,7 @@ from PIL import Image
 
 from deobfuscator import deobfuscate_segment, decode_token, encode_token
 from zicotv_proxy import zico_manager
+from daddylive_proxy import dlhd_manager
 
 # Configuración de logs
 logging.basicConfig(level=logging.INFO, format="%(asctime)s [%(levelname)s] %(message)s")
@@ -315,6 +316,7 @@ async def startup_event():
     get_http_client()
     asyncio.create_task(refresh_domain_and_channels_background())
     asyncio.create_task(zico_manager.get_channel_catalog())
+    asyncio.create_task(dlhd_manager.get_channel_catalog())
 
 
 @app.on_event("shutdown")
@@ -323,6 +325,7 @@ async def shutdown_event():
     if http_client:
         await http_client.aclose()
     await zico_manager.close()
+    await dlhd_manager.close()
 
 
 # ---------------------------------------------------------------------------
@@ -593,6 +596,18 @@ async def get_live_playlist(
             buffer_offset=time_offset
         )
 
+    # Soporte para canales de DaddyLiveHD (ej. dlhd-123, daddylive-123)
+    dlhd_match = re.match(r'^(?:daddylive[-_]|dlhd[-_])(\d+)$', channel_id)
+    if dlhd_match:
+        time_offset = offset if offset is not None else DEFAULT_BUFFER_OFFSET
+        return await dlhd_manager.proxy_channel_hls(
+            channel_id=dlhd_match.group(1),
+            request=request,
+            window_manager=window_manager,
+            prefetch_task=prefetch_segments_task,
+            buffer_offset=time_offset
+        )
+
     global http_client
     if not http_client:
         raise HTTPException(status_code=500, detail="HTTP client no inicializado")
@@ -836,7 +851,11 @@ async def health():
 
 @app.get("/channels.m3u", response_class=PlainTextResponse)
 @app.get("/playlist.m3u", response_class=PlainTextResponse)
-async def get_channels_m3u(request: Request, include_zico: bool = Query(False, description="Incluir canales ZicoTV")):
+async def get_channels_m3u(
+    request: Request,
+    include_zico: bool = Query(False, description="Incluir canales ZicoTV"),
+    include_dlhd: bool = Query(False, description="Incluir canales DaddyLiveHD")
+):
     """Genera la lista M3U completa con todos los canales apuntando a este proxy."""
     if not state.channels:
         state.channels = await load_channels()
@@ -863,6 +882,18 @@ async def get_channels_m3u(request: Request, include_zico: bool = Query(False, d
             stream_url = f"{base_url}/zico/live/{cid}.m3u8"
             logo_attr = f' tvg-logo="{clogo}"' if clogo else ""
             lines.append(f'#EXTINF:-1 tvg-id="zicotv-{cid}" tvg-name="{cname}"{logo_attr} group-title="{cgroup}",{cname}')
+            lines.append(stream_url)
+
+    if include_dlhd or request.query_params.get("dlhd") == "1":
+        dlhd_cat = await dlhd_manager.get_channel_catalog()
+        for ch in dlhd_cat:
+            cid = ch["id"]
+            cname = ch["name"]
+            cgroup = ch["group"]
+            clogo = ch.get("logo", "")
+            stream_url = f"{base_url}/dlhd/live/{cid}.m3u8"
+            logo_attr = f' tvg-logo="{clogo}"' if clogo else ""
+            lines.append(f'#EXTINF:-1 tvg-id="dlhd-{cid}" tvg-name="{cname}"{logo_attr} group-title="{cgroup}",{cname}')
             lines.append(stream_url)
 
     content = "\n".join(lines) + "\n"
@@ -941,6 +972,53 @@ async def get_zico_segment_alias(
     url: Optional[str] = Query(None)
 ):
     """Alias para fragmentos de video enrutados desde /zico/."""
+    return await get_segment(request, b64=b64, url=url)
+
+
+# ---------------------------------------------------------------------------
+# Microproxy de DaddyLiveHD (DLHD)
+# ---------------------------------------------------------------------------
+@app.get("/dlhd/live/{channel_id}.m3u8")
+@app.head("/dlhd/live/{channel_id}.m3u8")
+async def get_dlhd_live_m3u8(channel_id: str, request: Request, offset: Optional[float] = Query(None)):
+    """Reproducción HLS en vivo de canales DaddyLiveHD con ventana deslizante y CORS."""
+    buf_offset = offset if offset is not None else DEFAULT_BUFFER_OFFSET
+    return await dlhd_manager.proxy_channel_hls(
+        channel_id=channel_id,
+        request=request,
+        window_manager=window_manager,
+        prefetch_task=prefetch_segments_task,
+        buffer_offset=buf_offset
+    )
+
+
+@app.get("/dlhd/channels.m3u", response_class=PlainTextResponse)
+@app.get("/dlhd/playlist.m3u", response_class=PlainTextResponse)
+async def get_dlhd_channels_m3u(request: Request):
+    """Genera la lista M3U completa de DaddyLiveHD apuntando a este microproxy."""
+    base_url = str(request.base_url).rstrip("/")
+    content = await dlhd_manager.generate_m3u_playlist(base_url)
+    return Response(
+        content=content,
+        media_type="application/vnd.apple.mpegurl",
+        headers={"Content-Disposition": 'inline; filename="daddylive.m3u"'}
+    )
+
+
+@app.get("/dlhd/api/channels")
+async def get_dlhd_channels_api(force: bool = False):
+    """Devuelve el catálogo de canales de DaddyLiveHD en JSON."""
+    return await dlhd_manager.get_channel_catalog(force=force)
+
+
+@app.get("/dlhd/segment")
+@app.head("/dlhd/segment")
+async def get_dlhd_segment_alias(
+    request: Request,
+    b64: Optional[str] = Query(None),
+    url: Optional[str] = Query(None)
+):
+    """Alias para fragmentos de video enrutados desde /dlhd/."""
     return await get_segment(request, b64=b64, url=url)
 
 
@@ -1376,6 +1454,11 @@ def render_pro_web_player(base_url: str, initial_cid: str = "302") -> str:
             color: #34d399;
             border: 1px solid rgba(16, 185, 129, 0.35);
         }}
+        .source-dlhd {{
+            background: rgba(245, 158, 11, 0.18);
+            color: #fbbf24;
+            border: 1px solid rgba(245, 158, 11, 0.35);
+        }}
         /* Modal */
         .modal-backdrop {{
             position: fixed;
@@ -1512,12 +1595,13 @@ def render_pro_web_player(base_url: str, initial_cid: str = "302") -> str:
             <div class="sidebar-header">
                 <div class="search-box">
                     <span class="search-icon">🔍</span>
-                    <input type="text" id="channel-search" class="search-input" placeholder="Buscar canales (TVNow247 y ZicoTV)..." oninput="filterChannels()">
+                    <input type="text" id="channel-search" class="search-input" placeholder="Buscar canales (TVNow247, ZicoTV y DaddyLive)..." oninput="filterChannels()">
                 </div>
                 <div class="filter-tabs">
                     <button class="filter-tab active" onclick="setCategoryFilter('ALL', this)">Todos</button>
                     <button class="filter-tab" onclick="setCategoryFilter('TVNOW', this)">📺 TVNow247</button>
                     <button class="filter-tab" onclick="setCategoryFilter('ZICO', this)">⚽ ZicoTV</button>
+                    <button class="filter-tab" onclick="setCategoryFilter('DLHD', this)">📡 DaddyLive</button>
                     <button class="filter-tab" onclick="setCategoryFilter('US', this)">USA</button>
                     <button class="filter-tab" onclick="setCategoryFilter('ES', this)">España</button>
                     <button class="filter-tab" onclick="setCategoryFilter('UK', this)">UK</button>
@@ -1568,8 +1652,12 @@ def render_pro_web_player(base_url: str, initial_cid: str = "302") -> str:
                 <input type="text" class="form-input" readonly value="{base_url}/zico/playlist.m3u" onclick="this.select()">
             </div>
             <div class="form-group">
-                <label class="form-label">Lista M3U Combinada (TVNow247 + ZicoTV):</label>
-                <input type="text" class="form-input" readonly value="{base_url}/channels.m3u?include_zico=true" onclick="this.select()">
+                <label class="form-label">Lista M3U DaddyLiveHD (Canales 24/7):</label>
+                <input type="text" class="form-input" readonly value="{base_url}/dlhd/playlist.m3u" onclick="this.select()">
+            </div>
+            <div class="form-group">
+                <label class="form-label">Lista M3U Combinada (TVNow247 + ZicoTV + DaddyLive):</label>
+                <input type="text" class="form-input" readonly value="{base_url}/channels.m3u?include_zico=true&include_dlhd=true" onclick="this.select()">
             </div>
             <div class="form-group">
                 <label class="form-label">URL del canal actual:</label>
@@ -1625,9 +1713,10 @@ def render_pro_web_player(base_url: str, initial_cid: str = "302") -> str:
 
         async function loadChannelsCatalog(autoSelect = true) {{
             try {{
-                const [tvRes, zicoRes] = await Promise.allSettled([
+                const [tvRes, zicoRes, dlhdRes] = await Promise.allSettled([
                     fetch('/api/channels'),
-                    fetch('/zico/api/channels')
+                    fetch('/zico/api/channels'),
+                    fetch('/dlhd/api/channels')
                 ]);
 
                 let tvChannels = [];
@@ -1654,7 +1743,19 @@ def render_pro_web_player(base_url: str, initial_cid: str = "302") -> str:
                     }}));
                 }}
 
-                allChannels = [...tvChannels, ...zicoChannels];
+                let dlhdChannels = [];
+                if (dlhdRes.status === 'fulfilled' && dlhdRes.value.ok) {{
+                    const rawDlhd = await dlhdRes.value.json();
+                    dlhdChannels = rawDlhd.map(c => ({{
+                        ...c,
+                        uid: `dlhd-${{c.id}}`,
+                        rawId: String(c.id),
+                        source: 'dlhd',
+                        streamPath: `/dlhd/live/${{c.id}}.m3u8`
+                    }}));
+                }}
+
+                allChannels = [...tvChannels, ...zicoChannels, ...dlhdChannels];
                 renderChannelList(allChannels);
 
                 // Seleccionar canal inicial
@@ -1676,11 +1777,13 @@ def render_pro_web_player(base_url: str, initial_cid: str = "302") -> str:
                 return;
             }}
 
-            const html = channels.map(c => {{
+            const MAX_RENDER = 500;
+            const visible = channels.slice(0, MAX_RENDER);
+            const html = visible.map(c => {{
                 const isActive = currentChannel && currentChannel.uid === c.uid;
                 const sourceBadge = c.source === 'zico'
                     ? '<span class="source-badge source-zico">ZicoTV</span>'
-                    : '';
+                    : (c.source === 'dlhd' ? '<span class="source-badge source-dlhd">DaddyLive</span>' : '');
                 return `
                 <div class="channel-item ${{isActive ? 'active' : ''}}" data-uid="${{escapeHtml(c.uid)}}" onclick="onChannelClick('${{escapeHtml(c.uid)}}')">
                     <img class="channel-item-logo" src="${{escapeHtml(c.logo || '') || FALLBACK_SVG}}" alt="" onerror="this.onerror=null;this.src=FALLBACK_SVG;">
@@ -1690,7 +1793,10 @@ def render_pro_web_player(base_url: str, initial_cid: str = "302") -> str:
                 </div>
             `;
             }}).join('');
-            container.innerHTML = html;
+            const moreNotice = channels.length > MAX_RENDER
+                ? `<div style="padding:0.75rem;text-align:center;font-size:0.78rem;color:var(--text-muted);">Mostrando ${{MAX_RENDER}} de ${{channels.length}} canales. Usa el buscador para filtrar.</div>`
+                : '';
+            container.innerHTML = html + moreNotice;
         }}
 
         function onChannelClick(uid) {{
@@ -1701,12 +1807,16 @@ def render_pro_web_player(base_url: str, initial_cid: str = "302") -> str:
         function selectChannel(ch) {{
             currentChannel = ch;
             currentCustomUrl = null;
-            document.getElementById('current-name').textContent = ch.source === 'zico' ? `[ZicoTV] ${{ch.name}}` : ch.name;
+            document.getElementById('current-name').textContent = ch.source === 'zico'
+                ? `[ZicoTV] ${{ch.name}}`
+                : (ch.source === 'dlhd' ? `[DaddyLive] ${{ch.name}}` : ch.name);
             document.getElementById('current-logo').src = ch.logo || '/placeholder.png';
-            document.getElementById('current-group').textContent = ch.source === 'zico' ? `ZicoTV • ${{ch.group || 'Deportes'}}` : (ch.group || 'Live');
+            document.getElementById('current-group').textContent = ch.source === 'zico'
+                ? `ZicoTV • ${{ch.group || 'Deportes'}}`
+                : (ch.source === 'dlhd' ? `DaddyLiveHD • ${{ch.group || 'General'}}` : (ch.group || 'Live'));
             document.getElementById('current-stream-info').textContent = ch.source === 'zico'
                 ? 'ZicoTV HLS (Token 3h auto-renovable)'
-                : 'HLS Desofuscado MPEG-TS';
+                : (ch.source === 'dlhd' ? 'DaddyLiveHD HLS Proxy' : 'HLS Desofuscado MPEG-TS');
             document.getElementById('current-m3u8-url').value = `${{BASE_URL}}${{ch.streamPath}}`;
 
             // Actualizar clase activa en la lista
@@ -2083,7 +2193,7 @@ def render_pro_web_player(base_url: str, initial_cid: str = "302") -> str:
         function filterChannels() {{
             const query = document.getElementById('channel-search').value.toLowerCase().trim();
             const filtered = allChannels.filter(c => {{
-                const sourceLabel = c.source === 'zico' ? 'zicotv' : 'tvnow247';
+                const sourceLabel = c.source === 'zico' ? 'zicotv' : (c.source === 'dlhd' ? 'daddylive dlhd' : 'tvnow247');
                 const matchesQuery = !query
                     || c.name.toLowerCase().includes(query)
                     || (c.group && c.group.toLowerCase().includes(query))
@@ -2092,14 +2202,16 @@ def render_pro_web_player(base_url: str, initial_cid: str = "302") -> str:
                 if (activeCategory === 'ALL') return true;
                 if (activeCategory === 'TVNOW') return c.source === 'tvnow';
                 if (activeCategory === 'ZICO') return c.source === 'zico';
+                if (activeCategory === 'DLHD') return c.source === 'dlhd';
                 if (activeCategory === 'US') return c.group && (c.group.includes('US') || c.group.includes('USA'));
-                if (activeCategory === 'ES') return (c.group && (c.group.includes('ES') || c.group.includes('Spain')))
+                if (activeCategory === 'ES') return (c.group && (c.group.includes('ES') || c.group.includes('Spain') || c.group.includes('España')))
                     || (c.source === 'zico' && /spain|movistar|laliga|dazn|vamos/i.test(c.name));
                 if (activeCategory === 'UK') return c.group && (c.group.includes('UK') || c.group.includes('GB'));
                 if (activeCategory === 'Sports') return c.source === 'zico'
                     || c.name.toLowerCase().includes('sport')
-                    || (c.group && c.group.toLowerCase().includes('sport'));
-                if (activeCategory === 'News') return c.name.toLowerCase().includes('news') || (c.group && c.group.toLowerCase().includes('news'));
+                    || (c.group && (c.group.toLowerCase().includes('sport') || c.group.toLowerCase().includes('deportes')));
+                if (activeCategory === 'News') return c.name.toLowerCase().includes('news')
+                    || (c.group && (c.group.toLowerCase().includes('news') || c.group.toLowerCase().includes('noticias')));
                 return true;
             }});
             renderChannelList(filtered);
@@ -2200,6 +2312,14 @@ async def player_direct_zico_channel(channel_id: int, request: Request):
     """Abre el reproductor web apuntando directamente a un canal específico de ZicoTV."""
     base_url = str(request.base_url).rstrip("/")
     return render_pro_web_player(base_url, initial_cid=f"zico-{channel_id}")
+
+
+@app.get("/dlhd/player/{channel_id}", response_class=HTMLResponse)
+@app.get("/dlhd/play/{channel_id}", response_class=HTMLResponse)
+async def player_direct_dlhd_channel(channel_id: str, request: Request):
+    """Abre el reproductor web apuntando directamente a un canal específico de DaddyLiveHD."""
+    base_url = str(request.base_url).rstrip("/")
+    return render_pro_web_player(base_url, initial_cid=f"dlhd-{channel_id}")
 
 
 if __name__ == "__main__":
