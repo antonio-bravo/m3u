@@ -1,386 +1,504 @@
 #EXTM3U
-# ZicoTV Channels List (3h direct tokens) - 2026-12-18 23:04:14
-# Canales activos: 180
+# ZicoTV Channels List (3h direct tokens) - 2026-12-19 02:38:47
+# Canales activos: 240
 
 
 # -------- BALONCESTO --------
+#EXTINF:-1 tvg-id="zicotv-64344" tvg-name="CBS" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/ee/CBS_logo_%282020%29.svg" group-title="Baloncesto",CBS
+https://s7.zicotv.cc/iptv_cbs_usa/index.m3u8?token=f5b7257f4a1d0efbb66e1d6c5ecbdbedd8e56f16-a929d9d4449af46ec605cc0016555606-1797658682-
+#EXTINF:-1 tvg-id="zicotv-64373" tvg-name="ESPNU" tvg-logo="https://tse2.mm.bing.net/th?id=OIP.aGYAUHwBq_g1BudSXwVprAHaFj&pid=Api&P=0&w=300&h=300" group-title="Baloncesto",ESPNU
+https://s7.zicotv.cc/iptv_espnu_usa/index.m3u8?token=d962383fa2873ffd6a0c71d07bdcff9f56fef770-7d83aee79fe5a7ae2f2a881b052959af-1797658655-
 #EXTINF:-1 tvg-id="zicotv-42816" tvg-name="M+ Baloncesto" group-title="Baloncesto",M+ Baloncesto
-https://s8.zicotv.cc/m-baloncesto/index.m3u8?token=a7e78b616d89952803a5d39c5bd1691f422ff375-fb155b5021eca4324b0368ea2e683a99-1797645806-
+https://s7.zicotv.cc/m-baloncesto/index.m3u8?token=e3ff3456b367745564d5cfa2d839f8402bbf55e2-4681e4ba4053107eaee13374623c701d-1797658654-
 #EXTINF:-1 tvg-id="zicotv-47001" tvg-name="M+ Baloncesto 2" group-title="Baloncesto",M+ Baloncesto 2
-https://s8.zicotv.cc/m-baloncesto-2/index.m3u8?token=a4eebd05eb1b51274f504d2dc330a32c83520902-9d9944126d3c633b0b187927caa24cae-1797645806-
+https://s6.zicotv.cc/m-baloncesto-2/index.m3u8?token=c86e7976ae510144bf3ce629ce73fea73cb165f7-efe7df5945bc5b39c1601471fff86416-1797658654-
 #EXTINF:-1 tvg-id="zicotv-50506" tvg-name="M+ Baloncesto 3" group-title="Baloncesto",M+ Baloncesto 3
-https://s8.zicotv.cc/m-baloncesto-3/index.m3u8?token=9c34d20acc0cb1d91037417f7f2d308b5d35bf11-a8f99d550699f6086bd46d7eadcc14dc-1797645805-
+https://s6.zicotv.cc/m-baloncesto-3/index.m3u8?token=e9d0db16305ebccccf995d8747ae14f09a9ddf30-7e235f061d8c9d4621efd270812d7735-1797658654-
 #EXTINF:-1 tvg-id="zicotv-61018" tvg-name="M+ Baloncesto 4" group-title="Baloncesto",M+ Baloncesto 4
-https://s7.zicotv.cc/m-baloncesto-4/index.m3u8?token=4c3e1a865adee34a0918fe7f1fec587d6292c1b6-36bf335e4ba85dadc831796da2f47904-1797645805-
+https://s6.zicotv.cc/m-baloncesto-4/index.m3u8?token=52cf67e5b7e5ad029907f7782cea6f2453051ef7-a1451a6238b58cc7201a50e1412a7adc-1797658654-
 #EXTINF:-1 tvg-id="zicotv-61019" tvg-name="M+ Baloncesto 5" tvg-logo="https://upload.wikimedia.org/wikipedia/en/c/cb/Channel_5_%28UK%29_2016.svg" group-title="Baloncesto",M+ Baloncesto 5
-https://s6.zicotv.cc/m-baloncesto-5/index.m3u8?token=7b20a7dcf0e1b95663dba4ec63789bd110bf59cb-2a89818c174b173d08228df6d853d028-1797645805-
+https://s7.zicotv.cc/m-baloncesto-5/index.m3u8?token=0320d9ed14118436a20e09d256b53bb5f8a524f0-9dea0477295b9d984ba82a8cfad80e59-1797658654-
 #EXTINF:-1 tvg-id="zicotv-25" tvg-name="NBA 1" group-title="Baloncesto",NBA 1
-https://s6.zicotv.cc/nba-1/index.m3u8?token=50eaf0cc93468b375b9214f5010b227f2254b6cc-d2abe651a12454ff1d08ad747d44535f-1797645804-
+https://s7.zicotv.cc/nba-1/index.m3u8?token=a3460c425b92501374e9e151121ff751cfa00675-19707612379afac4f37405e4e0ca7c66-1797658653-
 #EXTINF:-1 tvg-id="zicotv-64873" tvg-name="NBA League Pass" group-title="Baloncesto",NBA League Pass
-https://s6.zicotv.cc/iptv_nba_401910135/index.m3u8?token=d8f0c619eb38e1482e6aa5877d66bbaff16b3099-0dc61bc499ff1f844703f38f5b114f21-1797645808-
+https://s6.zicotv.cc/iptv_nba_401910135/index.m3u8?token=39461e5c416bfd7697ba7e894126530c2a65a6b2-1f83c51e465c59a845f2839b66f5c673-1797658655-
 #EXTINF:-1 tvg-id="zicotv-64872" tvg-name="NBA League Pass" group-title="Baloncesto",NBA League Pass
-https://s7.zicotv.cc/iptv_nba_401910133/index.m3u8?token=b6bcc5580a5c003df800b0bb885dd5e772b08b79-293b5f885bf1b3a1671e4c934c9833bf-1797645808-
+https://s8.zicotv.cc/iptv_nba_401910133/index.m3u8?token=f487d71f01e9557b1f088eef589b861521625ba2-9c30f1b7ddf191d34e557ddb5c261623-1797658655-
 #EXTINF:-1 tvg-id="zicotv-64874" tvg-name="NBA League Pass" group-title="Baloncesto",NBA League Pass
-https://s2.zicotv.cc/iptv_nba_401910139/index.m3u8?token=8f2a0f7e5568dae3244520fd0b0f57667129c5f7-8ab72e168156faa93db73a692aa7f3bb-1797645808-
+https://s7.zicotv.cc/iptv_nba_401910139/index.m3u8?token=f05cf46da989c29193e23eaa1e8382db03f11e1e-e4564a77f948667946c42ecf27826a58-1797658655-
 #EXTINF:-1 tvg-id="zicotv-64878" tvg-name="NBA League Pass" group-title="Baloncesto",NBA League Pass
-https://s6.zicotv.cc/iptv_nba_401910136/index.m3u8?token=027fea4439d58344f0cec4b58d2b94d8a6caaf7e-5ee02fc5bbfc0404717cceb4bb114971-1797645808-
-#EXTINF:-1 tvg-id="zicotv-64880" tvg-name="NBA League Pass" group-title="Baloncesto",NBA League Pass
-https://s6.zicotv.cc/iptv_nba_401910138/index.m3u8?token=ce943ef8a979bf07fba243aa5fab4ab0492285e9-dad1a14fb583d7cd4f9045e5d3588392-1797645808-
+https://s7.zicotv.cc/iptv_nba_401910136/index.m3u8?token=cfb911b1c2b44f90186b4425d9bd441cb0f6f0a4-e65d2b93ed91be19ccf2eab26a9a90fb-1797658656-
 #EXTINF:-1 tvg-id="zicotv-64879" tvg-name="NBA League Pass" group-title="Baloncesto",NBA League Pass
-https://s2.zicotv.cc/iptv_nba_401910137/index.m3u8?token=f31833ec9af963051981ad37272ae4ddc602cfd2-63210920d6f24f96534af57a960d1de7-1797645808-
-#EXTINF:-1 tvg-id="zicotv-64884" tvg-name="NBA League Pass" group-title="Baloncesto",NBA League Pass
-https://s7.zicotv.cc/iptv_nba_401910141/index.m3u8?token=748aab64e90db61a698b37dcf8067748dcfb1c61-86aeead755412a325c8fc5a7909c221f-1797645808-
+https://s6.zicotv.cc/iptv_nba_401910137/index.m3u8?token=e55782a511e6b2e6bc4dd7e128393de548e721dc-827f7e659b85cd9340a1f4c75dd5eabd-1797658656-
+#EXTINF:-1 tvg-id="zicotv-64880" tvg-name="NBA League Pass" group-title="Baloncesto",NBA League Pass
+https://s6.zicotv.cc/iptv_nba_401910138/index.m3u8?token=0b18a2d4d94d3c0754e3f863b902257d255bf427-a1e807700c4cb9b5aa4e8b9603155550-1797658656-
 #EXTINF:-1 tvg-id="zicotv-64883" tvg-name="NBA League Pass" group-title="Baloncesto",NBA League Pass
-https://s6.zicotv.cc/iptv_nba_401910140/index.m3u8?token=cac10385b5699531d55e7eb0515007e0db820efc-c95e67b1e06063c2b59ec9c5e10754ae-1797645808-
+https://s8.zicotv.cc/iptv_nba_401910140/index.m3u8?token=066d39b0a11e70880979c92e22146a0c51bb0002-44a6e55edbf7268538629a4abdcf69b3-1797658656-
+#EXTINF:-1 tvg-id="zicotv-64884" tvg-name="NBA League Pass" group-title="Baloncesto",NBA League Pass
+https://s8.zicotv.cc/iptv_nba_401910141/index.m3u8?token=b7d1c894f3a0e247d753c3053aad4299f5b28dd8-156152add5341fa14cd6d06e3c5eea94-1797658656-
 #EXTINF:-1 tvg-id="zicotv-64885" tvg-name="NBA League Pass" group-title="Baloncesto",NBA League Pass
-https://s7.zicotv.cc/iptv_nba_401910142/index.m3u8?token=37bba2d8d23a3ca86b631ef1af9290efe0d15038-a007f9c6ad99872514973e4ed2e45d85-1797645808-
+https://s8.zicotv.cc/iptv_nba_401910142/index.m3u8?token=5d7a70a23057ae2765f1ff39eda0121b5c4c61e7-d916dee86b13cd2f0c87407479cf84a4-1797658657-
 #EXTINF:-1 tvg-id="zicotv-64886" tvg-name="NBA League Pass" group-title="Baloncesto",NBA League Pass
-https://s8.zicotv.cc/iptv_nba_401910143/index.m3u8?token=d0a5b5e51952b9b9604df14d688d69baebb0ea53-23cbe53fbb1a3e46ec4c058f6c14d0f0-1797645809-
+https://s2.zicotv.cc/iptv_nba_401910143/index.m3u8?token=618938b6519663066e7fff1ca6803ba098d73c6e-f6cea737537072130056b34f72f4fa0a-1797658657-
 #EXTINF:-1 tvg-id="zicotv-64887" tvg-name="NBA League Pass" group-title="Baloncesto",NBA League Pass
-https://s8.zicotv.cc/iptv_nba_401910144/index.m3u8?token=9c66f6e242c5d889e1c1188096ccab8051991c43-3914d21b5e3269f639734f9281c18230-1797645809-
+https://s6.zicotv.cc/iptv_nba_401910144/index.m3u8?token=715010d324be3424a674993f97b092d7b5086288-87dd5a0c89a692a3cb7cb27ccb79c416-1797658657-
+#EXTINF:-1 tvg-id="zicotv-64402" tvg-name="NBA TV" tvg-logo="https://seeklogo.com/images/N/nba-tv-logo-9865A907F8-seeklogo.com.png" group-title="Baloncesto",NBA TV
+https://s7.zicotv.cc/iptv_nbatv_usa/index.m3u8?token=e460976665aaa9f1f4f4629355faed2ef7fab761-c388282c0f208ac9fe0d6a91770ee85e-1797658657-
+#EXTINF:-1 tvg-id="zicotv-64421" tvg-name="SEC Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b9/SEC_Network_logo.svg" group-title="Baloncesto",SEC Network
+https://s2.zicotv.cc/iptv_secnetwork_usa/index.m3u8?token=9f570d4ed0cf3b19da888302fe6dc416d121349f-677142a52411c0dff39e9122dc8f0134-1797658654-
+#EXTINF:-1 tvg-id="zicotv-64515" tvg-name="USA Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d7/USA_Network_logo_%282016%29.svg/2560px-USA_Network_logo_%282016%29.svg.png" group-title="Baloncesto",USA Network
+https://s7.zicotv.cc/iptv_usanetwork_usa/index.m3u8?token=a4f7584311404476e323cd8dae77f3b3cfda8cc2-2d492eff6ad5714244663ee7a76dcd83-1797658682-
 #EXTINF:-1 tvg-id="zicotv-64932" tvg-name="[DAZN 🇨🇦] Army @ Rutgers" group-title="Baloncesto",[DAZN 🇨🇦] Army @ Rutgers
-https://s7.zicotv.cc/danca_army_at_rutgers/index.m3u8?token=d79c6244146a8dad4a9a9708abba120cec103322-e19dbfb716c1ca5fbf0b3b7f5dd0c2b1-1797645842-
+https://s6.zicotv.cc/danca_army_at_rutgers/index.m3u8?token=eb7e1f2f62a62c746c3af00e707f8a4c8a050de0-74ba0aaa5d606258890fea5bb93c3602-1797658715-
+#EXTINF:-1 tvg-id="zicotv-63697" tvg-name="[DAZN 🇨🇦] Casademont Zaragoza - Real Madrid + La Prórroga" group-title="Baloncesto",[DAZN 🇨🇦] Casademont Zaragoza - Real Madrid + La Prórroga
+https://s2.zicotv.cc/danca_casademont_zaragoza_real_madrid_la_prorroga/index.m3u8?token=773c6f0a8f8eb2de5840232006f8d3b693799ae0-873f86c341d7ef7a45653efbdce6bac9-1797658718-
 #EXTINF:-1 tvg-id="zicotv-64934" tvg-name="[DAZN 🇨🇦] Esenler - Beşiktaş" group-title="Baloncesto",[DAZN 🇨🇦] Esenler - Beşiktaş
-https://s6.zicotv.cc/danca_esenler_besiktas/index.m3u8?token=b6d615eb22a5d363d8e0ddbae3b4e8ba9823fa14-b30b17ad4a1906269ce843cb54d529de-1797645843-
-#EXTINF:-1 tvg-id="zicotv-63088" tvg-name="[DAZN 🇨🇦] Missouri @ Indiana" group-title="Baloncesto",[DAZN 🇨🇦] Missouri @ Indiana
-https://s7.zicotv.cc/danca_missouri_at_indiana/index.m3u8?token=9cf4abe661f09d274707ea84ebc2ab0c0f3b313f-623aff3853fc0cb9342b06e929f99739-1797645808-
-#EXTINF:-1 tvg-id="zicotv-63685" tvg-name="[DAZN 🇨🇦] Surne Bilbao - Barça" group-title="Baloncesto",[DAZN 🇨🇦] Surne Bilbao - Barça
-https://s6.zicotv.cc/danca_surne_bilbao_barca/index.m3u8?token=ec71934963713a947731d3a45fa9463beb447a9b-484960c69a9d03a96ac56979413dd350-1797645841-
-#EXTINF:-1 tvg-id="zicotv-64800" tvg-name="[DAZN 🇪🇸] Anadolu Efes vs. Bahçeşehir Koleji" group-title="Baloncesto",[DAZN 🇪🇸] Anadolu Efes vs. Bahçeşehir Koleji
-https://s6.zicotv.cc/anadolu_efes_vs_bahcesehir_koleji/index.m3u8?token=ae4e8f14999a745c2592f1312268f2bf8242df33-20be95fe36dd8f7579fa0df07d5b9bdd-1797645840-
+https://s6.zicotv.cc/danca_esenler_besiktas/index.m3u8?token=ae9bc07a2114f3b063a764013d51cf6320ed4148-64780d5e1659bd49487de7f89396dfa6-1797658716-
+#EXTINF:-1 tvg-id="zicotv-64913" tvg-name="[DAZN 🇨🇦] Georgia Tech vs. Butler" group-title="Baloncesto",[DAZN 🇨🇦] Georgia Tech vs. Butler
+https://s6.zicotv.cc/danca_georgia_tech_vs_butler/index.m3u8?token=3814980d500458c4d984375ae1692ea512e77a19-767bde1b2f4eb1868ced05e58d90f002-1797658683-
+#EXTINF:-1 tvg-id="zicotv-64912" tvg-name="[DAZN 🇨🇦] Lafayette @ Penn State" group-title="Baloncesto",[DAZN 🇨🇦] Lafayette @ Penn State
+https://s6.zicotv.cc/danca_lafayette_at_penn_state/index.m3u8?token=9f6a34fe0f7413d6918fb11c5fcd4d5faa15d651-332cc37919fda8cd9a94ec374c9bb4e0-1797658682-
+#EXTINF:-1 tvg-id="zicotv-64910" tvg-name="[DAZN 🇨🇦] Maryland vs. South Carolina" group-title="Baloncesto",[DAZN 🇨🇦] Maryland vs. South Carolina
+https://s8.zicotv.cc/danca_maryland_vs_south_carolina/index.m3u8?token=1c194789ea70e7064b5006551a569b173f8405a1-bb33ca6efa85cf72ffc0978d32fc42f9-1797658682-
+#EXTINF:-1 tvg-id="zicotv-64938" tvg-name="[DAZN 🇨🇦] Reggiana vs. Virtus Bologna" group-title="Baloncesto",[DAZN 🇨🇦] Reggiana vs. Virtus Bologna
+https://s6.zicotv.cc/danca_reggiana_vs_virtus_bologna/index.m3u8?token=496bbeb33ab3034484223d781d57de9c43157708-5b0583dbf3f3029a8c6d8a84f2aac27f-1797658719-
+#EXTINF:-1 tvg-id="zicotv-63641" tvg-name="[DAZN 🇨🇦] Unicaja Málaga - Asisa Joventut" group-title="Baloncesto",[DAZN 🇨🇦] Unicaja Málaga - Asisa Joventut
+https://s7.zicotv.cc/danca_unicaja_malaga_asisa_joventut/index.m3u8?token=1b43d68ae354e4639ca47063d19018633674d044-c76c7d0b8f7fd932de873926c1374220-1797658682-
 #EXTINF:-1 tvg-id="zicotv-64633" tvg-name="[DAZN 🇪🇸] Army @ Rutgers" group-title="Baloncesto",[DAZN 🇪🇸] Army @ Rutgers
-https://s2.zicotv.cc/army_at_rutgers/index.m3u8?token=65bc913169d5eba3590eac3fad92f19940ebbef9-28d5527dad03665382ced73108f89a9d-1797645842-
-#EXTINF:-1 tvg-id="zicotv-64803" tvg-name="[DAZN 🇪🇸] Bilbao vs. Barcelona" group-title="Baloncesto",[DAZN 🇪🇸] Bilbao vs. Barcelona
-https://s7.zicotv.cc/bilbao_vs_barcelona/index.m3u8?token=bb70fced0abb54346886b2054dbd7bea351d79dc-27cbceb2b80499adeb865e2994715e54-1797645841-
+https://s6.zicotv.cc/army_at_rutgers/index.m3u8?token=c83594cc575e6f9d5da17a865154a98695b8c5f4-19d9b24074655c009ba00668d168e644-1797658715-
+#EXTINF:-1 tvg-id="zicotv-63992" tvg-name="[DAZN 🇪🇸] Casademont Zaragoza - Real Madrid + La Prórroga" group-title="Baloncesto",[DAZN 🇪🇸] Casademont Zaragoza - Real Madrid + La Prórroga
+https://s7.zicotv.cc/casademont_zaragoza_real_madrid_la_prorroga/index.m3u8?token=ac26e1a0c6523969cdc9420c728497bb0ab023eb-ee9991bb3287b8e978c574e1a358dccf-1797658718-
 #EXTINF:-1 tvg-id="zicotv-64725" tvg-name="[DAZN 🇪🇸] Esenler - Beşiktaş" group-title="Baloncesto",[DAZN 🇪🇸] Esenler - Beşiktaş
-https://s8.zicotv.cc/esenler_besiktas/index.m3u8?token=1fed4d63b042bb51df6934128f768ace0edf794b-d2910267a408e118469007ff98904d96-1797645842-
+https://s7.zicotv.cc/esenler_besiktas/index.m3u8?token=d9563d84a2ceb567e1c127c012e4a4e2c6da709f-45f84fb7e92375bdc51f40aea2787577-1797658716-
 #EXTINF:-1 tvg-id="zicotv-64807" tvg-name="[DAZN 🇪🇸] Esenler vs. Beşiktaş" group-title="Baloncesto",[DAZN 🇪🇸] Esenler vs. Beşiktaş
-https://s7.zicotv.cc/esenler_vs_besiktas/index.m3u8?token=70cd550fe9bb3b3e9a3dbdf88fc2e4efb45bec12-0f55b6e136dcf20e1b5604383266ca59-1797645842-
-#EXTINF:-1 tvg-id="zicotv-63335" tvg-name="[DAZN 🇪🇸] Missouri @ Indiana" group-title="Baloncesto",[DAZN 🇪🇸] Missouri @ Indiana
-https://s6.zicotv.cc/missouri_at_indiana/index.m3u8?token=c1d3384ea348a83b7d56d348eb68af0ec98c3821-5d114befc0017334c94f722ab71b3b63-1797645808-
-#EXTINF:-1 tvg-id="zicotv-63770" tvg-name="[DAZN 🇺🇸] Bilbao vs. Barcelona" group-title="Baloncesto",[DAZN 🇺🇸] Bilbao vs. Barcelona
-https://s8.zicotv.cc/daznde_bilbao_vs_barcelona/index.m3u8?token=515882a0b49eb37a28a11f22869ba740ddef9117-3b6d465e9835422f333326276e4f03ed-1797645841-
+https://s8.zicotv.cc/esenler_vs_besiktas/index.m3u8?token=0d8a1372ce494a7b7e243f6e28a0bd548994a2f3-b30e30fba2f22f820256e125318c343b-1797658716-
+#EXTINF:-1 tvg-id="zicotv-64787" tvg-name="[DAZN 🇪🇸] Georgia Tech vs. Butler" group-title="Baloncesto",[DAZN 🇪🇸] Georgia Tech vs. Butler
+https://s8.zicotv.cc/georgia_tech_vs_butler/index.m3u8?token=a04d1ef957f7d6371b8a8affed4b7ec50326cb00-d896a74e184b4475ca11af9fe7afb245-1797658683-
+#EXTINF:-1 tvg-id="zicotv-64624" tvg-name="[DAZN 🇪🇸] Lafayette @ Penn State" group-title="Baloncesto",[DAZN 🇪🇸] Lafayette @ Penn State
+https://s7.zicotv.cc/lafayette_at_penn_state/index.m3u8?token=cecd41b22c4d8f7c35e7b90bc0e27a2135f25438-552d79a5d96b0a3f65ad69b02e793f5d-1797658682-
+#EXTINF:-1 tvg-id="zicotv-64785" tvg-name="[DAZN 🇪🇸] Malaga vs. Joventut" group-title="Baloncesto",[DAZN 🇪🇸] Malaga vs. Joventut
+https://s7.zicotv.cc/malaga_vs_joventut/index.m3u8?token=93aabfb7039c64be27327d96d13b26d580b0fe7e-df01d2289cc86770f78ca57ebafe9267-1797658682-
+#EXTINF:-1 tvg-id="zicotv-64622" tvg-name="[DAZN 🇪🇸] Maryland vs. South Carolina" group-title="Baloncesto",[DAZN 🇪🇸] Maryland vs. South Carolina
+https://s8.zicotv.cc/maryland_vs_south_carolina/index.m3u8?token=da9991f1184f5d644267d16bfc2a1fb4cdf9eff2-ac86d18863870e0edc3e9f359e046f62-1797658681-
+#EXTINF:-1 tvg-id="zicotv-64726" tvg-name="[DAZN 🇪🇸] Reggiana vs. Virtus Bologna" group-title="Baloncesto",[DAZN 🇪🇸] Reggiana vs. Virtus Bologna
+https://s7.zicotv.cc/reggiana_vs_virtus_bologna/index.m3u8?token=e85c7f79bf0be948d76d74a714039f30406afca6-5ae4f7ed57b5f6c8a7a39286a3a21149-1797658719-
+#EXTINF:-1 tvg-id="zicotv-63391" tvg-name="[DAZN 🇪🇸] Unicaja Málaga - Asisa Joventut" group-title="Baloncesto",[DAZN 🇪🇸] Unicaja Málaga - Asisa Joventut
+https://s7.zicotv.cc/unicaja_malaga_asisa_joventut/index.m3u8?token=4f0082a7f8c78eb26bb33fb9b08863c8a701bd0b-354a0faf77dc8f8cdd580446211bbc04-1797658682-
+#EXTINF:-1 tvg-id="zicotv-63342" tvg-name="[DAZN 🇪🇸] Valencia Basket - Fundación CB Canarias" group-title="Baloncesto",[DAZN 🇪🇸] Valencia Basket - Fundación CB Canarias
+https://s6.zicotv.cc/valencia_basket_fundacion_cb_canarias/index.m3u8?token=92895e7dc7645a59e4a3a0aa5ee81e4d713668f5-96a166c0e18b9d78f06d4508f0f61a9d-1797658658-
+#EXTINF:-1 tvg-id="zicotv-64809" tvg-name="[DAZN 🇪🇸] Zaragoza vs. Real Madrid" group-title="Baloncesto",[DAZN 🇪🇸] Zaragoza vs. Real Madrid
+https://s6.zicotv.cc/zaragoza_vs_real_madrid/index.m3u8?token=7e69e7d4affe0ade076dd4f4871fc3600e096324-0e7a1e930e384f1bdfafbedb69296a35-1797658718-
+#EXTINF:-1 tvg-id="zicotv-63398" tvg-name="[DAZN 🇪🇸] iLERNA Lleida - Río Breogán" group-title="Baloncesto",[DAZN 🇪🇸] iLERNA Lleida - Río Breogán
+https://s8.zicotv.cc/ilerna_lleida_rio_breogan/index.m3u8?token=b0d734a5232f8e117a4a88dab66a91ddf145e1e6-4bb694bc7c06bcc982e67a7d3289d2d9-1797658683-
 #EXTINF:-1 tvg-id="zicotv-65013" tvg-name="[DAZN 🇺🇸] Esenler vs. Beşiktaş" group-title="Baloncesto",[DAZN 🇺🇸] Esenler vs. Beşiktaş
-https://s7.zicotv.cc/daznde_esenler_vs_besiktas/index.m3u8?token=2718c499d8748df939b49b2fcce8a4eb9250a96c-daa108c71ecc42504be924efd37cf1b0-1797645842-
-#EXTINF:-1 tvg-id="zicotv-65054" tvg-name="[RAVEN] DAZN EVENTOS 46" group-title="Baloncesto",[RAVEN] DAZN EVENTOS 46
-https://s6.zicotv.cc/raven_dazn_eventos_46/index.m3u8?token=d451bf2b6fcf22c4f8d7dee864296672b8b01228-146e33a463fdda0a75ade80cdd094c3c-1797645808-
+https://s6.zicotv.cc/daznde_esenler_vs_besiktas/index.m3u8?token=6bee13753846a83fa53cc99a2f3b3ed1ab4b7da6-3f5f3ba2b2cbad9c5a41c4a626f53351-1797658716-
+#EXTINF:-1 tvg-id="zicotv-63748" tvg-name="[DAZN 🇺🇸] Malaga vs. Joventut" group-title="Baloncesto",[DAZN 🇺🇸] Malaga vs. Joventut
+https://s7.zicotv.cc/daznde_malaga_vs_joventut/index.m3u8?token=a3251096470a66adeae84e87e828bcaf7b792fbd-3681b98f33823dfa9b3280d91ac79da7-1797658682-
+#EXTINF:-1 tvg-id="zicotv-65014" tvg-name="[DAZN 🇺🇸] Reggiana vs. Virtus Bologna" group-title="Baloncesto",[DAZN 🇺🇸] Reggiana vs. Virtus Bologna
+https://s8.zicotv.cc/daznde_reggiana_vs_virtus_bologna/index.m3u8?token=7dca3076e6561379730a4dc7e0387bf99f83886c-389fff57b2720713c98f3bc1a055c478-1797658719-
+#EXTINF:-1 tvg-id="zicotv-63773" tvg-name="[DAZN 🇺🇸] Zaragoza vs. Real Madrid" group-title="Baloncesto",[DAZN 🇺🇸] Zaragoza vs. Real Madrid
+https://s6.zicotv.cc/daznde_zaragoza_vs_real_madrid/index.m3u8?token=c0ecc1d4a742d7da61d1304c2c37d7244f480d40-02624603c77ed2481e6ec56c0da6e555-1797658718-
+#EXTINF:-1 tvg-id="zicotv-65055" tvg-name="[RAVEN] NBA PASS EVENTOS 1" group-title="Baloncesto",[RAVEN] NBA PASS EVENTOS 1
+https://s8.zicotv.cc/raven_nba_pass_eventos_1/index.m3u8?token=849e4eb3157f943c42a6bb058dd43cbfbd86a022-be015fe917aa9accf95ad377817f0e57-1797658655-
+#EXTINF:-1 tvg-id="zicotv-65069" tvg-name="[RAVEN] NBA PASS EVENTOS 10" group-title="Baloncesto",[RAVEN] NBA PASS EVENTOS 10
+https://s7.zicotv.cc/raven_nba_pass_eventos_10/index.m3u8?token=2b9adcdf6cecc3ed89a19c59d7f9aae1c824b150-f502ce10c557baa479bf24006b089b4f-1797658657-
+#EXTINF:-1 tvg-id="zicotv-65070" tvg-name="[RAVEN] NBA PASS EVENTOS 11" group-title="Baloncesto",[RAVEN] NBA PASS EVENTOS 11
+https://s7.zicotv.cc/raven_nba_pass_eventos_11/index.m3u8?token=b9c8c4a9fb2efbbcd079ceb7ff11d35ad2084c42-6640da44580c1a104297da3700ec214e-1797658657-
+#EXTINF:-1 tvg-id="zicotv-65071" tvg-name="[RAVEN] NBA PASS EVENTOS 12" group-title="Baloncesto",[RAVEN] NBA PASS EVENTOS 12
+https://s7.zicotv.cc/raven_nba_pass_eventos_12/index.m3u8?token=d1a74594dc7bb5bba48cd8f75a8fe1ebf666c438-98956efe1aef79b3c2627bbdf8f77b83-1797658657-
+#EXTINF:-1 tvg-id="zicotv-65056" tvg-name="[RAVEN] NBA PASS EVENTOS 2" group-title="Baloncesto",[RAVEN] NBA PASS EVENTOS 2
+https://s6.zicotv.cc/raven_nba_pass_eventos_2/index.m3u8?token=cf9584a4638c00948f4f52d6ae0ea2b029ca97b5-92a84c6b6412ab5b3f88314e19fe1b31-1797658655-
+#EXTINF:-1 tvg-id="zicotv-65057" tvg-name="[RAVEN] NBA PASS EVENTOS 3" group-title="Baloncesto",[RAVEN] NBA PASS EVENTOS 3
+https://s2.zicotv.cc/raven_nba_pass_eventos_3/index.m3u8?token=c9b5fd59874fdec6cd206354091574df714b9b91-b28ed95a2683af8368715117e532993d-1797658655-
+#EXTINF:-1 tvg-id="zicotv-65061" tvg-name="[RAVEN] NBA PASS EVENTOS 4" group-title="Baloncesto",[RAVEN] NBA PASS EVENTOS 4
+https://s6.zicotv.cc/raven_nba_pass_eventos_4/index.m3u8?token=2bc75d2b153c7e1e8e68cfd5ef49beeaeddba58c-1b98131c40c7588d8f39c632706e58d0-1797658656-
+#EXTINF:-1 tvg-id="zicotv-65062" tvg-name="[RAVEN] NBA PASS EVENTOS 5" tvg-logo="https://upload.wikimedia.org/wikipedia/en/c/cb/Channel_5_%28UK%29_2016.svg" group-title="Baloncesto",[RAVEN] NBA PASS EVENTOS 5
+https://s7.zicotv.cc/raven_nba_pass_eventos_5/index.m3u8?token=3cbd107e98a099a756b466316340d3f24d80e5e4-2c4de6817d2a36d84f7b1e9a3a0f9d18-1797658656-
+#EXTINF:-1 tvg-id="zicotv-65063" tvg-name="[RAVEN] NBA PASS EVENTOS 6" group-title="Baloncesto",[RAVEN] NBA PASS EVENTOS 6
+https://s8.zicotv.cc/raven_nba_pass_eventos_6/index.m3u8?token=d1c24444d646dbe6243e12584379cf35dd1ac54a-bea2acddd5b727f9e408e809d30ee486-1797658656-
+#EXTINF:-1 tvg-id="zicotv-65066" tvg-name="[RAVEN] NBA PASS EVENTOS 7" group-title="Baloncesto",[RAVEN] NBA PASS EVENTOS 7
+https://s6.zicotv.cc/raven_nba_pass_eventos_7/index.m3u8?token=f4b906d1334bd73035be8bf866108e6349e5cbf5-79ed03836b3754df892b296656e472ce-1797658656-
+#EXTINF:-1 tvg-id="zicotv-65067" tvg-name="[RAVEN] NBA PASS EVENTOS 8" group-title="Baloncesto",[RAVEN] NBA PASS EVENTOS 8
+https://s7.zicotv.cc/raven_nba_pass_eventos_8/index.m3u8?token=cf7799cb26b81a490ade107c074b596b8397c7ff-4465b5cebc2facfdca5976d683eaade1-1797658656-
+#EXTINF:-1 tvg-id="zicotv-65068" tvg-name="[RAVEN] NBA PASS EVENTOS 9" group-title="Baloncesto",[RAVEN] NBA PASS EVENTOS 9
+https://s7.zicotv.cc/raven_nba_pass_eventos_9/index.m3u8?token=b95896c376b52d8413392189dc49542433e54fb8-71880ced8af741f4fefc988b998f629a-1797658656-
 
 # -------- COMBATE --------
 #EXTINF:-1 tvg-id="zicotv-21" tvg-name="UFC" group-title="Combate",UFC
-https://s7.zicotv.cc/ufc/index.m3u8?token=1d27c09ab50ab86091040375923f61f5f9d7d869-04762d1915b0ceb309b2a1159be464cb-1797645804-
+https://s2.zicotv.cc/ufc/index.m3u8?token=c433d68bdef0115a44ca2b21fa2462249f48fb3c-cddac31634ef59e9f0c41cc291a7b23f-1797658653-
 
 # -------- DEPORTES --------
 #EXTINF:-1 tvg-id="zicotv-17" tvg-name="Amazon Prime Video Spain" group-title="Deportes",Amazon Prime Video Spain
-https://s7.zicotv.cc/hypermotion/embed.html/index.m3u8?token=f55ec64e0d490576ed64def200121a0edcdc9f0f-db3c71e28d2b7ef7334ab64c66438412-1797645804-
+https://s6.zicotv.cc/hypermotion/embed.html/index.m3u8?token=4c4e3a9c9770fa9f44d25a6308a81e24b99c271b-81ebdb1b7401ba98e24f4ea0e53e42d1-1797658653-
 #EXTINF:-1 tvg-id="zicotv-2" tvg-name="DAZN 1 Spain" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a2/DAZN_1_Logo.svg" group-title="Deportes",DAZN 1 Spain
-https://s7.zicotv.cc/dazn-1/index.m3u8?token=799064719d1e797524c1ae5c4cb0c5b841bd1af3-7e00fea834587a716089869ec51462ae-1797645803-
+https://s8.zicotv.cc/dazn-1/index.m3u8?token=32f0a8cb8e1795cf84645074b2a2d1311727fc30-91dfc5d95edcdd40ef6d3d43d9a05da4-1797658652-
 #EXTINF:-1 tvg-id="zicotv-3" tvg-name="DAZN 2 Spain" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/a/a2/DAZN_1_Logo.svg" group-title="Deportes",DAZN 2 Spain
-https://s7.zicotv.cc/dazn-2/index.m3u8?token=365b9eb9f3b265744f63bc5df5d5eeabe731c683-61ddde34e08d511911a184b3f91289f4-1797645803-
+https://s6.zicotv.cc/dazn-2/index.m3u8?token=7e4f3bf10a94802b96c8e2df048980f350eb11b2-c2e0a0a0790ffa1326aed00ee23609e1-1797658652-
 #EXTINF:-1 tvg-id="zicotv-34" tvg-name="DAZN 3 Spain" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/ba/DAZN_3.svg" group-title="Deportes",DAZN 3 Spain
-https://s6.zicotv.cc/dazn-3/index.m3u8?token=1a5be0cd203c93737c0045074776d1738aceb32c-db1acd497b50452caa4d2791c711fc98-1797645805-
+https://s7.zicotv.cc/dazn-3/index.m3u8?token=f9a579db186a006fa70d09918310e81ee607b5ea-81cde73e5b86a441a7f6fc54bd5797e6-1797658653-
 #EXTINF:-1 tvg-id="zicotv-37" tvg-name="DAZN 4 Spain" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/06/DAZN_Logo_Master.svg/2048px-DAZN_Logo_Master.svg.png" group-title="Deportes",DAZN 4 Spain
-https://s7.zicotv.cc/dazn-4/index.m3u8?token=e944620da3d79aa5505d7dd1bea97e334f23ed76-67c1ecfeedf4361df4e6ba4466eda161-1797645805-
+https://s6.zicotv.cc/dazn-4/index.m3u8?token=85a60e6c77d1d74c1082271cf37ad491dcebba0e-203c95c59781610004ad8e96c97a63e8-1797658653-
 #EXTINF:-1 tvg-id="zicotv-10" tvg-name="ESPN Deportes" tvg-logo="https://tse2.mm.bing.net/th?id=OIP.ic05rdlSH7nTIjKQRRo6VAHaFj&pid=Api&P=0&w=300&h=300" group-title="Deportes",ESPN Deportes
-https://s6.zicotv.cc/espn-arg/index.m3u8?token=85507ede43561381527e2502fa3861b9922e49c1-d1a686786951fac9756b54ecb72488de-1797645804-
+https://s7.zicotv.cc/espn-arg/index.m3u8?token=794fe9e1b9bd3bf1e1c87acecb637bf77df3852e-0c0baac5b9459e8a130ef18cf14075c9-1797658652-
 #EXTINF:-1 tvg-id="zicotv-23" tvg-name="Eurosport 1" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/d/d0/Eurosport_1_Logo_2015.svg/512px-Eurosport_1_Logo_2015.svg.png" group-title="Deportes",Eurosport 1
-https://s6.zicotv.cc/eurosport-1/index.m3u8?token=7f6074c9983a20af3cf539e87c2251174488fb01-d40eb80f4e474d3ec8c327e0c9a8c5ef-1797645804-
+https://s6.zicotv.cc/eurosport-1/index.m3u8?token=69cef5f7a0616d2681146f3a78689e032957bf08-efb7f56ce3ebcad510aafd0eb33aadfa-1797658653-
 #EXTINF:-1 tvg-id="zicotv-36" tvg-name="Eurosport 2 Spain" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/4/4c/Eurosport_2_Logo_2015.svg/512px-Eurosport_2_Logo_2015.svg.png" group-title="Deportes",Eurosport 2 Spain
-https://s2.zicotv.cc/eurosport-2/index.m3u8?token=a7e1395a3f89203c29fc5363f43b6f18336879a3-76eff90b534df63c1ee4a90db59d7759-1797645805-
+https://s2.zicotv.cc/eurosport-2/index.m3u8?token=ddde415787e1dc64c0fdebec2dd1e594f989b63b-b9b0e1ee5e2a7e5a78a3f6dbd460e4f9-1797658653-
 #EXTINF:-1 tvg-id="zicotv-19" tvg-name="M+ Deportes" group-title="Deportes",M+ Deportes
-https://s8.zicotv.cc/m-deportes-1/index.m3u8?token=9a6520db265c2fd4bbf7a006cad227eee17ebf81-d7c199019f5de2fb08f93244f9365e0a-1797645804-
+https://s7.zicotv.cc/m-deportes-1/index.m3u8?token=d3ef918da806c5fdd4fed66ccbbb0940a3936f08-7487fdf5975c2f507cfac43f4110d13c-1797658653-
 #EXTINF:-1 tvg-id="zicotv-35" tvg-name="M+ Deportes 2" group-title="Deportes",M+ Deportes 2
-https://s7.zicotv.cc/m-deportes-2/index.m3u8?token=f08aa1d45b980b40c96be5a6f80681b05036ef20-924ae3dfcbb83e75fe07feb413b42c63-1797645805-
+https://s6.zicotv.cc/m-deportes-2/index.m3u8?token=92dfc1ed42f0f14f48dfdfdae427f19034586d95-15a33e9791b8989a339dc40680ab9286-1797658653-
 #EXTINF:-1 tvg-id="zicotv-9" tvg-name="Movistar #Vamos" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/66/Vamos_logo_2021.svg/512px-Vamos_logo_2021.svg.png" group-title="Deportes",Movistar #Vamos
-https://s8.zicotv.cc/vamos/index.m3u8?token=7a4d3d93f68d4901cc69b20d5e42f81ace80f71b-8022a8f24a3a4d1a0a6fdc424847e3ea-1797645804-
+https://s6.zicotv.cc/vamos/index.m3u8?token=65ae46340b2f96055b3422ce057ab4acb9b8e392-288d5cd80c3bb7d1a58e170abfc8d901-1797658652-
 #EXTINF:-1 tvg-id="zicotv-18" tvg-name="Movistar Deportes 3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Movistar_Deportes.svg/1280px-Movistar_Deportes.svg.png" group-title="Deportes",Movistar Deportes 3
-https://s6.zicotv.cc/m-deportes-3/index.m3u8?token=0aa9dadaddec03670f225e690ccdbec1793ddf45-062e569e5dd29026c6002b698d43082e-1797645804-
+https://s7.zicotv.cc/m-deportes-3/index.m3u8?token=4ad68809cc7b5c9b99508f9043c4bb0a67663149-97455ad76976882f148176378ccfab59-1797658653-
 #EXTINF:-1 tvg-id="zicotv-20" tvg-name="Movistar Deportes 6" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/32/Movistar_Deportes.svg/1280px-Movistar_Deportes.svg.png" group-title="Deportes",Movistar Deportes 6
-https://s8.zicotv.cc/deportes-6/index.m3u8?token=8d29083efbc2bce858f0194fea48807ea3ccb24a-cb9c062c39860bd5ec607c2c6281eaf4-1797645804-
+https://s8.zicotv.cc/deportes-6/index.m3u8?token=5f8f10f1db4a95d22cb66f1732224b3fb49e0c1d-f2bb1fd2bcd65b5c1d1d9345e6b33557-1797658653-
 #EXTINF:-1 tvg-id="zicotv-13" tvg-name="Sky Sports Main Event" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/e/e8/Sky-sports-main-event.jpg" group-title="Deportes",Sky Sports Main Event
-https://s7.zicotv.cc/sky-sports-1/index.m3u8?token=3f76829881608a1c53d9178f777c6176d9f1a334-9231f9b6ffa9b9d0a0aaacaca4c74412-1797645804-
+https://s7.zicotv.cc/sky-sports-1/index.m3u8?token=6c73dab89c90a41de467c36d3290ae48a0671bf2-9ba8f45de0e9caddb4f460514819821c-1797658652-
 #EXTINF:-1 tvg-id="zicotv-16" tvg-name="Sport TV 2" group-title="Deportes",Sport TV 2
-https://s8.zicotv.cc/sport-tv-2/index.m3u8?token=6a2f7d079e69b60fafaeec56c2ccb487eb37cd1b-70c9909f3b958d5121e6d5acfdce2b0c-1797645804-
+https://s6.zicotv.cc/sport-tv-2/index.m3u8?token=a031ea4bdab7a7db67e076dc93b08ff6349f13f4-1c88b06a3d0d3040ffb4f57c4f7d12fd-1797658652-
 
 # -------- EVENTOS EN DIRECTO --------
 #EXTINF:-1 tvg-id="zicotv-64369" tvg-name="ESPN" tvg-logo="https://tse2.mm.bing.net/th?id=OIP.MiekxPfGMLvOFb4LBwtERwHaD6&pid=Api&P=0&w=300&h=300" group-title="Eventos en Directo",ESPN
-https://s6.zicotv.cc/iptv_espn_usa/index.m3u8?token=03fc81f2e4ecc7d096d6bb9ce91af778ca0ff194-a7a2b78ad9b7bf5e1dfdc2c09e7f54f8-1797645806-
+https://s6.zicotv.cc/iptv_espn_usa/index.m3u8?token=4f8fc30eec55c0951c0d9af63207f24361cd0b11-c6816b31f092f335b05f4bd2e6ae7dbb-1797658657-
 #EXTINF:-1 tvg-id="zicotv-37934" tvg-name="Esport 3" tvg-logo="https://tse1.mm.bing.net/th?id=OIP.LbFcXIxFu90ixD5UaJZq-gHaCC&pid=Api&P=0&w=300&h=300" group-title="Eventos en Directo",Esport 3
-https://s6.zicotv.cc/esport-3/index.m3u8?token=72f0ab0d256b5eaef33e8ad8701ca7c0506620d3-81aa6ebac0a786753dba3e13c8a48df9-1797645806-
+https://s6.zicotv.cc/esport-3/index.m3u8?token=6247a0a0f0fdbb4a15dc4df63ffc56c0b48c9190-768332d243735ccef2420fb69c639ccf-1797658654-
 #EXTINF:-1 tvg-id="zicotv-64870" tvg-name="Flo 392600" group-title="Eventos en Directo",Flo 392600
-https://s6.zicotv.cc/iptv_flo_392600/index.m3u8?token=ebda452240bae2d5a6a9c4d6488a56a51af3a42a-0df7f41230f00cce244c3156d14cc8fe-1797645806-
+https://s2.zicotv.cc/iptv_flo_392600/index.m3u8?token=42a57cf1ef648fb8c6e94b356f6e3429681786b1-40b0153b39f55fc690538cfb93ea823c-1797658654-
 #EXTINF:-1 tvg-id="zicotv-64379" tvg-name="Fox Sports 2" tvg-logo="https://tse4.mm.bing.net/th?id=OIP.mhklptxsjLESo6wVzcG7LwHaCf&pid=Api&P=0&w=300&h=300" group-title="Eventos en Directo",Fox Sports 2
-https://s8.zicotv.cc/iptv_fox_sports_2/index.m3u8?token=ba4ffad71d3b298b0257c2b70c4cdcdd38bdaa83-43a416605a4e4532a13197540b0d81ef-1797645807-
+https://s8.zicotv.cc/iptv_fox_sports_2/index.m3u8?token=45a6fe054ba630524c7b5a8fab270d1400dd8c7d-2e68731380a9ce484b3310bc0a84dcea-1797658654-
 #EXTINF:-1 tvg-id="zicotv-64385" tvg-name="Fox Sports 506" tvg-logo="https://tse2.mm.bing.net/th?id=OIP.N73cPt3YkOaK-pIoNyX7vAAAAA&pid=Api&P=0&w=300&h=300" group-title="Eventos en Directo",Fox Sports 506
-https://s8.zicotv.cc/iptv_fox_sports_506/index.m3u8?token=299c0836f1fd596b233c1a15efbb962a44fbc8b8-33be2f0a4daaa2b2380fd3ee9f915921-1797645808-
+https://s6.zicotv.cc/iptv_fox_sports_506/index.m3u8?token=250d92c2979b20165500a19d9930813ecfb4baa7-e3ad59b8d72ed0ba1f6f0c1af3e4ec04-1797658655-
 #EXTINF:-1 tvg-id="zicotv-64386" tvg-name="Fox Sports 507" tvg-logo="https://tse2.mm.bing.net/th?id=OIP.N73cPt3YkOaK-pIoNyX7vAAAAA&pid=Api&P=0&w=300&h=300" group-title="Eventos en Directo",Fox Sports 507
-https://s6.zicotv.cc/iptv_fox_sports_507/index.m3u8?token=f4969d8f8cf4a2c97f3a22ac5f71c2c2a28b11b5-587c0021a1be5aded2a273d96b73d51d-1797645806-
+https://s7.zicotv.cc/iptv_fox_sports_507/index.m3u8?token=74eb66dd3106514472bc44dadaf7474b78f7afcb-c1b13f07074a90ed43902bb4b29afffd-1797658654-
 #EXTINF:-1 tvg-id="zicotv-64882" tvg-name="NBA League Pass" group-title="Eventos en Directo",NBA League Pass
-https://s2.zicotv.cc/iptv_nba_401910134/index.m3u8?token=d76c22bf775511cfb227dac664025b0f6ebdde46-5fc5f3950cea8373ef3d8565ad9e4b4d-1797645806-
-#EXTINF:-1 tvg-id="zicotv-63684" tvg-name="[DAZN 🇨🇦] Ajax - Utrecht" group-title="Eventos en Directo",[DAZN 🇨🇦] Ajax - Utrecht
-https://s7.zicotv.cc/danca_ajax_utrecht/index.m3u8?token=82cfb0c8e65dbd03ee50f2d35c1105a76f13d5a2-fd619aeb1c315c3cf2de6ee0f03c0cad-1797645840-
-#EXTINF:-1 tvg-id="zicotv-63080" tvg-name="[DAZN 🇨🇦] Caledonia Gladiators - Surrey 89ers" group-title="Eventos en Directo",[DAZN 🇨🇦] Caledonia Gladiators - Surrey 89ers
-https://s7.zicotv.cc/danca_caledonia_gladiators_surrey_89ers/index.m3u8?token=57e941d0c046c715ba78c8cfb414147b6c627109-1a16bdc0066d931ff0ea688cf590bb64-1797645806-
-#EXTINF:-1 tvg-id="zicotv-63687" tvg-name="[DAZN 🇨🇦] Carlisle vs. Aldershot" group-title="Eventos en Directo",[DAZN 🇨🇦] Carlisle vs. Aldershot
-https://s7.zicotv.cc/danca_carlisle_vs_aldershot/index.m3u8?token=24ce531c9a02aa751b69e5440395099b1e7fa390-1641042991ff5b613166eb5181a5062a-1797645840-
+https://s6.zicotv.cc/iptv_nba_401910134/index.m3u8?token=e07ebe4735bf04e7e4acc61dbbccfb33ab84928a-ffec8f1322bbb899aafd218276514a4d-1797658654-
+#EXTINF:-1 tvg-id="zicotv-63635" tvg-name="[DAZN 🇨🇦] Altrincham vs. Boreham Wood" group-title="Eventos en Directo",[DAZN 🇨🇦] Altrincham vs. Boreham Wood
+https://s8.zicotv.cc/danca_altrincham_vs_boreham_wood/index.m3u8?token=29bb826215d5de3026c9a56db35935c9c896283d-0a2f1c400f511e77956b50fdc27b4726-1797658680-
+#EXTINF:-1 tvg-id="zicotv-63642" tvg-name="[DAZN 🇨🇦] Cacace vs. Ball" group-title="Eventos en Directo",[DAZN 🇨🇦] Cacace vs. Ball
+https://s6.zicotv.cc/danca_cacace_vs_ball/index.m3u8?token=46c97b0641c944cc1d5a2d0a2431b9befdcea111-54b05b87f5d4d4336ebfac53becf7bc3-1797658682-
 #EXTINF:-1 tvg-id="zicotv-63585" tvg-name="[DAZN 🇨🇦] DeMoor vs. Arlovski" group-title="Eventos en Directo",[DAZN 🇨🇦] DeMoor vs. Arlovski
-https://s8.zicotv.cc/danca_demoor_vs_arlovski/index.m3u8?token=3b3e1a6cf4dc11e52f89feeb5016dbdf3d88b3d0-66e721327b1172c09cdae51cc9d82216-1797645808-
-#EXTINF:-1 tvg-id="zicotv-64898" tvg-name="[DAZN 🇨🇦] DeMoor vs. Arlovski: Preliminares" group-title="Eventos en Directo",[DAZN 🇨🇦] DeMoor vs. Arlovski: Preliminares
-https://s7.zicotv.cc/danca_demoor_vs_arlovski_preliminares/index.m3u8?token=98de2ed2e18ca62f6f60951f363887eef2617b76-8813a97846e7dce1d513ef283f84ddc1-1797645807-
-#EXTINF:-1 tvg-id="zicotv-63686" tvg-name="[DAZN 🇨🇦] ElPozo Murcia Costa Cálida - Magna Xota" group-title="Eventos en Directo",[DAZN 🇨🇦] ElPozo Murcia Costa Cálida - Magna Xota
-https://s7.zicotv.cc/danca_elpozo_murcia_costa_calida_magna_xota/index.m3u8?token=f5562d3c566b6521cb7b21af35679979d328a507-e257287dc12bb754f4996ed5af6488d5-1797645840-
-#EXTINF:-1 tvg-id="zicotv-63087" tvg-name="[DAZN 🇨🇦] Kingston, Ontario : Day 4 - Draw 14" group-title="Eventos en Directo",[DAZN 🇨🇦] Kingston, Ontario : Day 4 - Draw 14
-https://s7.zicotv.cc/danca_kingston_ontario_day_4_draw_14/index.m3u8?token=079bdca874b87d18112cab03b59e8effe4eff9a2-2ccdabb190a7e0d71f84ab87520c4183-1797645807-
-#EXTINF:-1 tvg-id="zicotv-64897" tvg-name="[DAZN 🇨🇦] Kingston, Ontario : Día 4 - Cuadro 14" group-title="Eventos en Directo",[DAZN 🇨🇦] Kingston, Ontario : Día 4 - Cuadro 14
-https://s7.zicotv.cc/danca_kingston_ontario_dia_4_cuadro_14/index.m3u8?token=d209330230020614d483017d822c72e14ca4a91e-c86f011d13b3e1e54dff9b1f67c0faf6-1797645807-
+https://s6.zicotv.cc/danca_demoor_vs_arlovski/index.m3u8?token=409ec520a04346396f6c4ad188530861394313f5-a742803025c878b858b670db86872521-1797658656-
+#EXTINF:-1 tvg-id="zicotv-63643" tvg-name="[DAZN 🇨🇦] FSC 39 - London" group-title="Eventos en Directo",[DAZN 🇨🇦] FSC 39 - London
+https://s6.zicotv.cc/danca_fsc_39_london/index.m3u8?token=cd61261d55aa675b20d6c962d90047fe0125b3c2-c3cc631bd1db7685c34891e6aab1e083-1797658682-
+#EXTINF:-1 tvg-id="zicotv-63637" tvg-name="[DAZN 🇨🇦] Forest Green vs. Scunthorpe" group-title="Eventos en Directo",[DAZN 🇨🇦] Forest Green vs. Scunthorpe
+https://s7.zicotv.cc/danca_forest_green_vs_scunthorpe/index.m3u8?token=aa4b732cafdc5d3c50e711bd073efc0863943d31-6519662187ac2d080c870e43760925ba-1797658681-
+#EXTINF:-1 tvg-id="zicotv-63589" tvg-name="[DAZN 🇨🇦] Jimbee Cartagena - Illes Balears Palma Futsal" group-title="Eventos en Directo",[DAZN 🇨🇦] Jimbee Cartagena - Illes Balears Palma Futsal
+https://s8.zicotv.cc/danca_jimbee_cartagena_illes_balears_palma_futsal/index.m3u8?token=3feb1aafa0c0285a3338dd15a07ebed81a9dc652-0b7ed82e48467ec397dc7e19f3775542-1797658658-
 #EXTINF:-1 tvg-id="zicotv-64899" tvg-name="[DAZN 🇨🇦] Kingston, Ontario : Día 4 - Cuadro 15" tvg-logo="https://upload.wikimedia.org/wikipedia/en/c/cb/Channel_5_%28UK%29_2016.svg" group-title="Eventos en Directo",[DAZN 🇨🇦] Kingston, Ontario : Día 4 - Cuadro 15
-https://s7.zicotv.cc/danca_kingston_ontario_dia_4_cuadro_15/index.m3u8?token=63502785656259179b2890c11f90f4d7b140e1d9-0a81632a0dc811c220370162cb7c81d6-1797645808-
-#EXTINF:-1 tvg-id="zicotv-64933" tvg-name="[DAZN 🇨🇦] Kingston, Ontario : Día 6 - Final femenina" group-title="Eventos en Directo",[DAZN 🇨🇦] Kingston, Ontario : Día 6 - Final femenina
-https://s7.zicotv.cc/danca_kingston_ontario_dia_6_final_femenina/index.m3u8?token=94ef19adde12150e2e6e4fc5db1ef591c0021909-aa9f29a54ed86956401464bf3ed9955f-1797645842-
-#EXTINF:-1 tvg-id="zicotv-63688" tvg-name="[DAZN 🇨🇦] Leicester Riders - Cheshire Phoenix" group-title="Eventos en Directo",[DAZN 🇨🇦] Leicester Riders - Cheshire Phoenix
-https://s7.zicotv.cc/danca_leicester_riders_cheshire_phoenix/index.m3u8?token=a51829538108974012fb0ed0e0f0037a6a018876-3a4b7615671e0bdafeec6913157b6e4c-1797645841-
-#EXTINF:-1 tvg-id="zicotv-63690" tvg-name="[DAZN 🇨🇦] Liverpool - Bristol Flyers" group-title="Eventos en Directo",[DAZN 🇨🇦] Liverpool - Bristol Flyers
-https://s6.zicotv.cc/danca_liverpool_bristol_flyers/index.m3u8?token=130add742d4a62c6a82676616a675a29e72a4ebd-3fb04274f86fb2f77703590d72546e2d-1797645841-
-#EXTINF:-1 tvg-id="zicotv-63081" tvg-name="[DAZN 🇨🇦] London Lions - Manchester Basketball" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/28/Ion_logo.svg" group-title="Eventos en Directo",[DAZN 🇨🇦] London Lions - Manchester Basketball
-https://s7.zicotv.cc/danca_london_lions_manchester_basketball/index.m3u8?token=e562e362904e4346e38cc3edb3cebf523355b394-5ca665a99ee4b600dd7a48ea24aaa74a-1797645805-
+https://s8.zicotv.cc/danca_kingston_ontario_dia_4_cuadro_15/index.m3u8?token=2d5884b7baf5c98a18aa67909e356fbe9478d978-d7a0af7456898ba9cf2e4d37e2ff25b7-1797658655-
+#EXTINF:-1 tvg-id="zicotv-64914" tvg-name="[DAZN 🇨🇦] Kingston, Ontario : Día 5 - Cuartos de final hombres y mujeres" tvg-logo="https://upload.wikimedia.org/wikipedia/en/c/cb/Channel_5_%28UK%29_2016.svg" group-title="Eventos en Directo",[DAZN 🇨🇦] Kingston, Ontario : Día 5 - Cuartos de final hombres y mujeres
+https://s7.zicotv.cc/danca_kingston_ontario_dia_5_cuartos_de_final_hombres_y_mujeres/index.m3u8?token=f269fefbdf8b023d173aef817be33e126edc6db2-504298f735dc3d145cccceba08660340-1797658683-
+#EXTINF:-1 tvg-id="zicotv-63587" tvg-name="[DAZN 🇨🇦] Manisa BB - Bursaspor" group-title="Eventos en Directo",[DAZN 🇨🇦] Manisa BB - Bursaspor
+https://s6.zicotv.cc/danca_manisa_bb_bursaspor/index.m3u8?token=ca8a878a9af046adf1567076cb84f34c0606fdc3-e544aa12c7d1d0ab95292acddf402751-1797658658-
 #EXTINF:-1 tvg-id="zicotv-63713" tvg-name="[DAZN 🇨🇦] Miller vs. Yoka" group-title="Eventos en Directo",[DAZN 🇨🇦] Miller vs. Yoka
-https://s2.zicotv.cc/danca_miller_vs_yoka/index.m3u8?token=9f8fa6b25ab24f9a09e94f776892b0d5b3baf079-3997db8f1e009364ea54432ba8cf591f-1797645843-
-#EXTINF:-1 tvg-id="zicotv-63079" tvg-name="[DAZN 🇨🇦] Newcastle Eagles - Sheffield Sharks" group-title="Eventos en Directo",[DAZN 🇨🇦] Newcastle Eagles - Sheffield Sharks
-https://s7.zicotv.cc/danca_newcastle_eagles_sheffield_sharks/index.m3u8?token=68b24026e7075be270800b5bc4c9c27336c227eb-f8f7287e634ef1a18c81edbe1603d9ad-1797645805-
-#EXTINF:-1 tvg-id="zicotv-63689" tvg-name="[DAZN 🇨🇦] Sheffield Sharks - Caledonia Gladiators" group-title="Eventos en Directo",[DAZN 🇨🇦] Sheffield Sharks - Caledonia Gladiators
-https://s6.zicotv.cc/danca_sheffield_sharks_caledonia_gladiators/index.m3u8?token=6ae116ff51175b3a4f5d923c9e8dd469414a022b-d318196de99a1be8574e11547eedca31-1797645841-
-#EXTINF:-1 tvg-id="zicotv-63979" tvg-name="[DAZN 🇪🇸] Ajax - Utrecht" group-title="Eventos en Directo",[DAZN 🇪🇸] Ajax - Utrecht
-https://s6.zicotv.cc/ajax_utrecht/index.m3u8?token=dbb7b2f47c2789061797f2ef90cc0d2424771527-57a6bfc67b0d37d18f806fe1081eaf45-1797645840-
-#EXTINF:-1 tvg-id="zicotv-63327" tvg-name="[DAZN 🇪🇸] Caledonia Gladiators - Surrey 89ers" group-title="Eventos en Directo",[DAZN 🇪🇸] Caledonia Gladiators - Surrey 89ers
-https://s7.zicotv.cc/caledonia_gladiators_surrey_89ers/index.m3u8?token=054da88a3f4f0488aea2ef63ac7fb48dc450f8ab-75c75a5cc17eed994d2a2ad1ef6de8eb-1797645805-
-#EXTINF:-1 tvg-id="zicotv-64767" tvg-name="[DAZN 🇪🇸] Caledonia Gladiators vs. Surrey 89ers" group-title="Eventos en Directo",[DAZN 🇪🇸] Caledonia Gladiators vs. Surrey 89ers
-https://s8.zicotv.cc/caledonia_gladiators_vs_surrey_89ers/index.m3u8?token=3673bbce10a600b6e7f2ef43359eb9e3b57ca91b-669b202b30a8d8f753410ae3ba8290fe-1797645806-
-#EXTINF:-1 tvg-id="zicotv-63982" tvg-name="[DAZN 🇪🇸] Carlisle vs. Aldershot" group-title="Eventos en Directo",[DAZN 🇪🇸] Carlisle vs. Aldershot
-https://s7.zicotv.cc/carlisle_vs_aldershot/index.m3u8?token=c4777cea16e4078a6d4aaf6d60f5cd1b089f62f6-187acdbf634741547d4da9cfbdfdcd76-1797645840-
+https://s7.zicotv.cc/danca_miller_vs_yoka/index.m3u8?token=1f807d7d8681e4e1f2131b78bf55dde3e8f9fc6c-9bcf802140c29c8853477f539caf4216-1797658717-
+#EXTINF:-1 tvg-id="zicotv-64911" tvg-name="[DAZN 🇨🇦] Porto - Oliveirense" group-title="Eventos en Directo",[DAZN 🇨🇦] Porto - Oliveirense
+https://s6.zicotv.cc/danca_porto_oliveirense/index.m3u8?token=ff3877cf993110a7bbac76b9456a6b2571119018-cd6f87b560ead6d478d246c788f679a4-1797658681-
+#EXTINF:-1 tvg-id="zicotv-63709" tvg-name="[DAZN 🇨🇦] RedZone - Week 15" tvg-logo="https://upload.wikimedia.org/wikipedia/en/c/cb/Channel_5_%28UK%29_2016.svg" group-title="Eventos en Directo",[DAZN 🇨🇦] RedZone - Week 15
+https://s2.zicotv.cc/danca_redzone_week_15/index.m3u8?token=c505826be3fc94e1b3e7efbb80237c09511f1836-bfbbda107ef7ac3eed7133462a0bbd11-1797658717-
+#EXTINF:-1 tvg-id="zicotv-64901" tvg-name="[DAZN 🇨🇦] Road to Sharjah GP of Sharjah: Carreras al Sprint" group-title="Eventos en Directo",[DAZN 🇨🇦] Road to Sharjah GP of Sharjah: Carreras al Sprint
+https://s8.zicotv.cc/danca_road_to_sharjah_gp_of_sharjah_carreras_al_sprint/index.m3u8?token=d586a171437e2cdcaf90999ce7ebb7b1851755ce-08976f8a082e5f9b2f7faa228275df7e-1797658658-
+#EXTINF:-1 tvg-id="zicotv-64900" tvg-name="[DAZN 🇨🇦] Road to Sharjah GP of Sharjah: Clasificación" group-title="Eventos en Directo",[DAZN 🇨🇦] Road to Sharjah GP of Sharjah: Clasificación
+https://s6.zicotv.cc/danca_road_to_sharjah_gp_of_sharjah_clasificacion/index.m3u8?token=6b46855b92d725756b295491610b7cb4252ed73d-bbd773773f38460fa829f1f1c58ad5eb-1797658657-
+#EXTINF:-1 tvg-id="zicotv-64937" tvg-name="[DAZN 🇨🇦] Semana 15 | RedZone" tvg-logo="https://upload.wikimedia.org/wikipedia/en/c/cb/Channel_5_%28UK%29_2016.svg" group-title="Eventos en Directo",[DAZN 🇨🇦] Semana 15 | RedZone
+https://s7.zicotv.cc/danca_semana_15_redzone/index.m3u8?token=b00e9d5d15103895de5a78f984d2db25c4d6fc0e-57fcb530b77ef2b198632f33ceccfc5f-1797658717-
+#EXTINF:-1 tvg-id="zicotv-63644" tvg-name="[DAZN 🇨🇦] Sur Seeds El Ejido FS - Quesos El Hidalgo Manzanares" group-title="Eventos en Directo",[DAZN 🇨🇦] Sur Seeds El Ejido FS - Quesos El Hidalgo Manzanares
+https://s6.zicotv.cc/danca_sur_seeds_el_ejido_fs_quesos_el_hidalgo_manzanares/index.m3u8?token=08e50762c90d5ae01e27d8e66548ff7437b56252-7c318de5147293c5c37dc343dc1f6f24-1797658682-
+#EXTINF:-1 tvg-id="zicotv-63646" tvg-name="[DAZN 🇨🇦] Tamworth vs. Hartlepool" group-title="Eventos en Directo",[DAZN 🇨🇦] Tamworth vs. Hartlepool
+https://s7.zicotv.cc/danca_tamworth_vs_hartlepool/index.m3u8?token=cdfffa1b60e5e872cfb5acfc457378b46089663a-63d72d4958b2adcbff9dc23a34e60e3c-1797658682-
+#EXTINF:-1 tvg-id="zicotv-63639" tvg-name="[DAZN 🇨🇦] Viña Albali Valdepeñas - Jaén Paraíso Interior" group-title="Eventos en Directo",[DAZN 🇨🇦] Viña Albali Valdepeñas - Jaén Paraíso Interior
+https://s6.zicotv.cc/danca_vina_albali_valdepenas_jaen_paraiso_interior/index.m3u8?token=7aab3af23b51a30d29615c6839ad9cc809399b99-6aa5cf0cf3a50caa99fdc0c22a456aac-1797658681-
+#EXTINF:-1 tvg-id="zicotv-63634" tvg-name="[DAZN 🇨🇦] Worthing vs. Gateshead" group-title="Eventos en Directo",[DAZN 🇨🇦] Worthing vs. Gateshead
+https://s6.zicotv.cc/danca_worthing_vs_gateshead/index.m3u8?token=2e40db4f5658d04f3c0e75198e19487cc01b48dc-a5b92665b5c3458c4354de9f7ef8308d-1797658680-
+#EXTINF:-1 tvg-id="zicotv-63385" tvg-name="[DAZN 🇪🇸] Altrincham vs. Boreham Wood" group-title="Eventos en Directo",[DAZN 🇪🇸] Altrincham vs. Boreham Wood
+https://s7.zicotv.cc/altrincham_vs_boreham_wood/index.m3u8?token=724083dcc05b05fdc427fb41ac8df813d3a7a436-e7d9586cbfb414ad88d80e66d675baab-1797658680-
+#EXTINF:-1 tvg-id="zicotv-63392" tvg-name="[DAZN 🇪🇸] Cacace vs. Ball" group-title="Eventos en Directo",[DAZN 🇪🇸] Cacace vs. Ball
+https://s6.zicotv.cc/cacace_vs_ball/index.m3u8?token=5d98e5df494ea0e0420df3bdf3fec341d5725090-fbf2788e63e1d843775830a3a1c1892d-1797658682-
 #EXTINF:-1 tvg-id="zicotv-63337" tvg-name="[DAZN 🇪🇸] DeMoor vs. Arlovski" group-title="Eventos en Directo",[DAZN 🇪🇸] DeMoor vs. Arlovski
-https://s7.zicotv.cc/demoor_vs_arlovski/index.m3u8?token=c5e7c51808fe93a98fdee70023bad34c60983ddb-2c53d4ad9376c1e46785243275a92387-1797645808-
-#EXTINF:-1 tvg-id="zicotv-64619" tvg-name="[DAZN 🇪🇸] DeMoor vs. Arlovski: Preliminares" group-title="Eventos en Directo",[DAZN 🇪🇸] DeMoor vs. Arlovski: Preliminares
-https://s6.zicotv.cc/demoor_vs_arlovski_preliminares/index.m3u8?token=8a5af6ec087ece77ecfe6c1fff3b3df67003a4bb-2ac5e297e1673c368b94155f96f5c428-1797645807-
-#EXTINF:-1 tvg-id="zicotv-64770" tvg-name="[DAZN 🇪🇸] DeMoor vs. Arlovski: Prelims" group-title="Eventos en Directo",[DAZN 🇪🇸] DeMoor vs. Arlovski: Prelims
-https://s6.zicotv.cc/demoor_vs_arlovski_prelims/index.m3u8?token=868077bf577a45793c17dbb45949f0114a5534b5-1bc9f0dc25807ea731d162ae16b6ec81-1797645807-
-#EXTINF:-1 tvg-id="zicotv-63981" tvg-name="[DAZN 🇪🇸] ElPozo Murcia Costa Cálida - Magna Xota" group-title="Eventos en Directo",[DAZN 🇪🇸] ElPozo Murcia Costa Cálida - Magna Xota
-https://s6.zicotv.cc/elpozo_murcia_costa_calida_magna_xota/index.m3u8?token=9399ba3d20e5a340d9d859809047ffdc1b4aab06-a914e78c8cbf39ef480888514f54c242-1797645840-
-#EXTINF:-1 tvg-id="zicotv-64769" tvg-name="[DAZN 🇪🇸] Haney vs. Paro: Weigh-In" group-title="Eventos en Directo",[DAZN 🇪🇸] Haney vs. Paro: Weigh-In
-https://s6.zicotv.cc/haney_vs_paro_weigh_in/index.m3u8?token=d7f4f4eebb53cf4338ced0bcba7370125dcfd8cc-b7f7b2890aaa6b43062e611a12845a19-1797645807-
-#EXTINF:-1 tvg-id="zicotv-63934" tvg-name="[DAZN 🇪🇸] Kingston, Ontario : Día 4 - Cuadro 14" group-title="Eventos en Directo",[DAZN 🇪🇸] Kingston, Ontario : Día 4 - Cuadro 14
-https://s8.zicotv.cc/kingston_ontario_dia_4_cuadro_14/index.m3u8?token=4948932b7d10ae731419d203922b21b1aa4a6af3-6d0a0fc09e0b97316059b136c24f1129-1797645807-
+https://s6.zicotv.cc/demoor_vs_arlovski/index.m3u8?token=c04eef19349f1d4a53d046cb7c235bcf042bd0be-ab618cc63e22074a611c3fc6fa7c7caf-1797658656-
+#EXTINF:-1 tvg-id="zicotv-63343" tvg-name="[DAZN 🇪🇸] FC Köln - Stuttgart" group-title="Eventos en Directo",[DAZN 🇪🇸] FC Köln - Stuttgart
+https://s7.zicotv.cc/fc_koln_stuttgart/index.m3u8?token=8c62495efe4d9ef124935c2370fcddc33cc8103b-2db75d9af5e59d4ea19ed573920129b5-1797658658-
+#EXTINF:-1 tvg-id="zicotv-63393" tvg-name="[DAZN 🇪🇸] FSC 39 - London" group-title="Eventos en Directo",[DAZN 🇪🇸] FSC 39 - London
+https://s7.zicotv.cc/fsc_39_london/index.m3u8?token=062e0cf9cf9a4b626f5808ba200283104b37eadc-53918763ef0c64f2f049a3658c7fd7f6-1797658682-
+#EXTINF:-1 tvg-id="zicotv-63387" tvg-name="[DAZN 🇪🇸] Forest Green vs. Scunthorpe" group-title="Eventos en Directo",[DAZN 🇪🇸] Forest Green vs. Scunthorpe
+https://s6.zicotv.cc/forest_green_vs_scunthorpe/index.m3u8?token=cf4ebe4e2e7ee4d7a1ee0085026a757057e398b7-71252d72b17f2d07b242dd5415e23b6c-1797658680-
+#EXTINF:-1 tvg-id="zicotv-64008" tvg-name="[DAZN 🇪🇸] Game Time #15 | Red Zone en Español" tvg-logo="https://upload.wikimedia.org/wikipedia/en/c/cb/Channel_5_%28UK%29_2016.svg" group-title="Eventos en Directo",[DAZN 🇪🇸] Game Time #15 | Red Zone en Español
+https://s6.zicotv.cc/game_time_15_red_zone_en_espanol/index.m3u8?token=76230dcc7010a77aad217eddd3fc96eb44ffc5a4-3d332a40c3d4de59b6037d766c7db9c9-1797658717-
+#EXTINF:-1 tvg-id="zicotv-63341" tvg-name="[DAZN 🇪🇸] Jimbee Cartagena - Illes Balears Palma Futsal" group-title="Eventos en Directo",[DAZN 🇪🇸] Jimbee Cartagena - Illes Balears Palma Futsal
+https://s6.zicotv.cc/jimbee_cartagena_illes_balears_palma_futsal/index.m3u8?token=4c925dd4008b4f6c17fd5ad5ad2306e04dc335a6-735becbb3c80fba8dda34ee48bd7d828-1797658658-
 #EXTINF:-1 tvg-id="zicotv-63935" tvg-name="[DAZN 🇪🇸] Kingston, Ontario : Día 4 - Cuadro 15" tvg-logo="https://upload.wikimedia.org/wikipedia/en/c/cb/Channel_5_%28UK%29_2016.svg" group-title="Eventos en Directo",[DAZN 🇪🇸] Kingston, Ontario : Día 4 - Cuadro 15
-https://s6.zicotv.cc/kingston_ontario_dia_4_cuadro_15/index.m3u8?token=6421544e068743c3f8c0254ac7604239da4f9cee-980aa4673a1b341d3ce2c6f1f6752b46-1797645808-
+https://s6.zicotv.cc/kingston_ontario_dia_4_cuadro_15/index.m3u8?token=e0dfde90e224e67a9e26cfc3a55995d9c1778c61-5019ef9a51ae8c5d70d842fe65289a64-1797658655-
+#EXTINF:-1 tvg-id="zicotv-63942" tvg-name="[DAZN 🇪🇸] Kingston, Ontario : Día 5 - Cuartos de final hombres y mujeres" tvg-logo="https://upload.wikimedia.org/wikipedia/en/c/cb/Channel_5_%28UK%29_2016.svg" group-title="Eventos en Directo",[DAZN 🇪🇸] Kingston, Ontario : Día 5 - Cuartos de final hombres y mujeres
+https://s7.zicotv.cc/kingston_ontario_dia_5_cuartos_de_final_hombres_y_mujeres/index.m3u8?token=63c367a2a3f9a8f9493f5ba848d54ebe70abe550-e2a9e545a542cd12b1d85e5d6fd46074-1797658683-
 #EXTINF:-1 tvg-id="zicotv-63989" tvg-name="[DAZN 🇪🇸] Kingston, Ontario : Día 6 - Final femenina" group-title="Eventos en Directo",[DAZN 🇪🇸] Kingston, Ontario : Día 6 - Final femenina
-https://s7.zicotv.cc/kingston_ontario_dia_6_final_femenina/index.m3u8?token=244ab8be7a330555fa4936013dd0427e9b839f12-40994cd2a97300aaa315d6b38cef1014-1797645842-
-#EXTINF:-1 tvg-id="zicotv-63983" tvg-name="[DAZN 🇪🇸] Leicester Riders - Cheshire Phoenix" group-title="Eventos en Directo",[DAZN 🇪🇸] Leicester Riders - Cheshire Phoenix
-https://s8.zicotv.cc/leicester_riders_cheshire_phoenix/index.m3u8?token=f0322692ecb82d03b9b598cea1aecd3dfd355c33-81dfdd9f2b25179b89ea9e14f39b0c2f-1797645841-
-#EXTINF:-1 tvg-id="zicotv-64806" tvg-name="[DAZN 🇪🇸] Leicester Riders vs. Cheshire Phoenix" group-title="Eventos en Directo",[DAZN 🇪🇸] Leicester Riders vs. Cheshire Phoenix
-https://s8.zicotv.cc/leicester_riders_vs_cheshire_phoenix/index.m3u8?token=5447997be5ff2b9dcb97e9b618b47801847dff32-7429c31ac2c751eea437190e097f3ec9-1797645840-
-#EXTINF:-1 tvg-id="zicotv-63985" tvg-name="[DAZN 🇪🇸] Liverpool - Bristol Flyers" group-title="Eventos en Directo",[DAZN 🇪🇸] Liverpool - Bristol Flyers
-https://s7.zicotv.cc/liverpool_bristol_flyers/index.m3u8?token=4a1c18905fa9e1efc8dbd7d9e05d55b78d0a490c-1d901323ff8d798f8fbe1d0858e8d01f-1797645841-
-#EXTINF:-1 tvg-id="zicotv-64804" tvg-name="[DAZN 🇪🇸] Liverpool vs. Bristol Flyers" group-title="Eventos en Directo",[DAZN 🇪🇸] Liverpool vs. Bristol Flyers
-https://s6.zicotv.cc/liverpool_vs_bristol_flyers/index.m3u8?token=b240805cbd3b56b2d9309820e6cf36acbfbee19b-37a7154acc3ed0dfc3f2e6cb010c6895-1797645841-
-#EXTINF:-1 tvg-id="zicotv-63328" tvg-name="[DAZN 🇪🇸] London Lions - Manchester Basketball" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/28/Ion_logo.svg" group-title="Eventos en Directo",[DAZN 🇪🇸] London Lions - Manchester Basketball
-https://s7.zicotv.cc/london_lions_manchester_basketball/index.m3u8?token=4a19af1cb4b930b29bc8765eb8d109f8add900d5-7619bc6552fd4ba0f05a61b633b79b39-1797645806-
-#EXTINF:-1 tvg-id="zicotv-64768" tvg-name="[DAZN 🇪🇸] London Lions vs. Manchester Basketball" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/28/Ion_logo.svg" group-title="Eventos en Directo",[DAZN 🇪🇸] London Lions vs. Manchester Basketball
-https://s6.zicotv.cc/london_lions_vs_manchester_basketball/index.m3u8?token=da7baeeb2793c75b547762efe8e4791da330e20b-66ed2999453c8e7a14a8d658678830f0-1797645805-
+https://s6.zicotv.cc/kingston_ontario_dia_6_final_femenina/index.m3u8?token=92c5b94dcfbc307be55573cafcfb172f072e60c4-57aa1ff911f19e685e94feb28c942686-1797658715-
+#EXTINF:-1 tvg-id="zicotv-64773" tvg-name="[DAZN 🇪🇸] Köln vs. Stuttgart" group-title="Eventos en Directo",[DAZN 🇪🇸] Köln vs. Stuttgart
+https://s7.zicotv.cc/koln_vs_stuttgart/index.m3u8?token=c1155b82b1a46a33c7e34830c7454268ba68bf85-acf89870e41bb52ca00e2ccea02d65e7-1797658658-
+#EXTINF:-1 tvg-id="zicotv-63339" tvg-name="[DAZN 🇪🇸] Manisa BB - Bursaspor" group-title="Eventos en Directo",[DAZN 🇪🇸] Manisa BB - Bursaspor
+https://s7.zicotv.cc/manisa_bb_bursaspor/index.m3u8?token=9e4ecf3c28908cbeb046f256d46e536bd81580d5-e15659b601c19e81cd0df449bc86aace-1797658657-
 #EXTINF:-1 tvg-id="zicotv-64011" tvg-name="[DAZN 🇪🇸] Miller vs. Yoka" group-title="Eventos en Directo",[DAZN 🇪🇸] Miller vs. Yoka
-https://s7.zicotv.cc/miller_vs_yoka/index.m3u8?token=081a03ba7b1fdac25e59a579781b8b276ce8722e-bc30546439f075e0bb728e63f45edcd0-1797645843-
-#EXTINF:-1 tvg-id="zicotv-63326" tvg-name="[DAZN 🇪🇸] Newcastle Eagles - Sheffield Sharks" group-title="Eventos en Directo",[DAZN 🇪🇸] Newcastle Eagles - Sheffield Sharks
-https://s6.zicotv.cc/newcastle_eagles_sheffield_sharks/index.m3u8?token=3aeea11e3dd74ef434ba87fb022fff2614622cbf-0b171c0fe1f6c7b4a6b8bb765a73c236-1797645805-
-#EXTINF:-1 tvg-id="zicotv-64766" tvg-name="[DAZN 🇪🇸] Newcastle Eagles vs. Sheffield Sharks" group-title="Eventos en Directo",[DAZN 🇪🇸] Newcastle Eagles vs. Sheffield Sharks
-https://s2.zicotv.cc/newcastle_eagles_vs_sheffield_sharks/index.m3u8?token=b943e7936fcc5330e8f57e064213593654628a95-1456505cce844f48de0a675e522f6b8d-1797645806-
+https://s8.zicotv.cc/miller_vs_yoka/index.m3u8?token=d322e46dd9f7f58b4f533b89f4ff8cc435908044-9e7b31a3b30d56d1c6fa0e92351b4add-1797658717-
+#EXTINF:-1 tvg-id="zicotv-64623" tvg-name="[DAZN 🇪🇸] Porto - Oliveirense" group-title="Eventos en Directo",[DAZN 🇪🇸] Porto - Oliveirense
+https://s7.zicotv.cc/porto_oliveirense/index.m3u8?token=bb978f4969119879b890688c6380256d0ea2a558-aa951ee339b4bf019e41c8da537313a8-1797658681-
+#EXTINF:-1 tvg-id="zicotv-64784" tvg-name="[DAZN 🇪🇸] Porto vs. Oliveirense" group-title="Eventos en Directo",[DAZN 🇪🇸] Porto vs. Oliveirense
+https://s6.zicotv.cc/porto_vs_oliveirense/index.m3u8?token=9c75b1df43574aa4ba3d5f650ccfdfaa34aa9ad1-862f058ad3eaedac85bb74e5ce71296d-1797658681-
 #EXTINF:-1 tvg-id="zicotv-64006" tvg-name="[DAZN 🇪🇸] RedZone - Week 15" tvg-logo="https://upload.wikimedia.org/wikipedia/en/c/cb/Channel_5_%28UK%29_2016.svg" group-title="Eventos en Directo",[DAZN 🇪🇸] RedZone - Week 15
-https://s6.zicotv.cc/redzone_week_15/index.m3u8?token=09b06c5836a848c497bd105aae7f7d97d422dc95-a59c67aa66fd9a8c9d6eb02a81591111-1797645843-
+https://s6.zicotv.cc/redzone_week_15/index.m3u8?token=bbb72ae421b6c49168aff91feff5a005fc95ede5-51d131eb70ebb58f52012d8458756233-1797658717-
+#EXTINF:-1 tvg-id="zicotv-63937" tvg-name="[DAZN 🇪🇸] Road to Sharjah GP of Sharjah: Carreras al Sprint" group-title="Eventos en Directo",[DAZN 🇪🇸] Road to Sharjah GP of Sharjah: Carreras al Sprint
+https://s6.zicotv.cc/road_to_sharjah_gp_of_sharjah_carreras_al_sprint/index.m3u8?token=0c3c98673be2d67c654a23e202640f7e92e7aab5-891f893b09ce1cba9b38d681ab08d8fd-1797658658-
+#EXTINF:-1 tvg-id="zicotv-63936" tvg-name="[DAZN 🇪🇸] Road to Sharjah GP of Sharjah: Clasificación" group-title="Eventos en Directo",[DAZN 🇪🇸] Road to Sharjah GP of Sharjah: Clasificación
+https://s6.zicotv.cc/road_to_sharjah_gp_of_sharjah_clasificacion/index.m3u8?token=647c224ecf27be46bd164cb90b7694524fe716fc-715300984205f1c3909cb25ae8a49652-1797658657-
+#EXTINF:-1 tvg-id="zicotv-64771" tvg-name="[DAZN 🇪🇸] Road to Sharjah GP of Sharjah: Qualifying" tvg-logo="https://tse1.mm.bing.net/th?id=OIP.hh8K8K8W0wMIdKLG5EhGlgHaFO&pid=Api&P=0&w=300&h=300" group-title="Eventos en Directo",[DAZN 🇪🇸] Road to Sharjah GP of Sharjah: Qualifying
+https://s2.zicotv.cc/road_to_sharjah_gp_of_sharjah_qualifying/index.m3u8?token=d4b9239771c64fcbb60ec3a9de68f01adb8a3cca-92430ba4859ba0cae14c130bf65fecbd-1797658657-
+#EXTINF:-1 tvg-id="zicotv-64772" tvg-name="[DAZN 🇪🇸] Road to Sharjah GP of Sharjah: Sprint Races" group-title="Eventos en Directo",[DAZN 🇪🇸] Road to Sharjah GP of Sharjah: Sprint Races
+https://s7.zicotv.cc/road_to_sharjah_gp_of_sharjah_sprint_races/index.m3u8?token=d3f00f44f997e591ee54c2c6c2e86fda94b7f35d-19df9080f0bd985355606964b62884a5-1797658658-
 #EXTINF:-1 tvg-id="zicotv-64007" tvg-name="[DAZN 🇪🇸] Semana 15 | RedZone" tvg-logo="https://upload.wikimedia.org/wikipedia/en/c/cb/Channel_5_%28UK%29_2016.svg" group-title="Eventos en Directo",[DAZN 🇪🇸] Semana 15 | RedZone
-https://s8.zicotv.cc/semana_15_redzone/index.m3u8?token=ce7eee359fb0366f8ecbc234d19135512b8b2f57-a5232e42c478396ef6fef694967c8274-1797645843-
-#EXTINF:-1 tvg-id="zicotv-63984" tvg-name="[DAZN 🇪🇸] Sheffield Sharks - Caledonia Gladiators" group-title="Eventos en Directo",[DAZN 🇪🇸] Sheffield Sharks - Caledonia Gladiators
-https://s8.zicotv.cc/sheffield_sharks_caledonia_gladiators/index.m3u8?token=d6d510b5bd7221928c403467341139c8588f3443-a26da1d97686affc09368dfe7c8cc2ce-1797645840-
-#EXTINF:-1 tvg-id="zicotv-64805" tvg-name="[DAZN 🇪🇸] Sheffield Sharks vs. Caledonia Gladiators" group-title="Eventos en Directo",[DAZN 🇪🇸] Sheffield Sharks vs. Caledonia Gladiators
-https://s6.zicotv.cc/sheffield_sharks_vs_caledonia_gladiators/index.m3u8?token=815506d3bc376033b8a5a5b3a12b429c9756e2f1-a7abb0feb3428ca6a31bc52f3d2b7d41-1797645841-
-#EXTINF:-1 tvg-id="zicotv-63980" tvg-name="[DAZN 🇪🇸] Surne Bilbao - Barça" group-title="Eventos en Directo",[DAZN 🇪🇸] Surne Bilbao - Barça
-https://s2.zicotv.cc/surne_bilbao_barca/index.m3u8?token=3abfb02f54a1df2212f650f6c0d90e9d54cb35be-8aa9df07c9f8d0d1f69dbbe9f56a4b64-1797645841-
-#EXTINF:-1 tvg-id="zicotv-63114" tvg-name="[DAZN 🇺🇸] Caledonia Gladiators vs. Surrey 89ers" group-title="Eventos en Directo",[DAZN 🇺🇸] Caledonia Gladiators vs. Surrey 89ers
-https://s6.zicotv.cc/daznde_caledonia_gladiators_vs_surrey_89ers/index.m3u8?token=31710d5a03b8e9e976dcf775d48a062dd6cb26ca-6ea2a247f341eaf235cdcbdb6de3a7be-1797645806-
-#EXTINF:-1 tvg-id="zicotv-63767" tvg-name="[DAZN 🇺🇸] Carlisle vs. Aldershot" group-title="Eventos en Directo",[DAZN 🇺🇸] Carlisle vs. Aldershot
-https://s8.zicotv.cc/daznde_carlisle_vs_aldershot/index.m3u8?token=d993116a35b5ca5bd1f438d5a535687e0f6231ca-9a3acc60b6647cb95e2c6ea6d483d949-1797645840-
+https://s7.zicotv.cc/semana_15_redzone/index.m3u8?token=2ecf1739faa2c49303781c3bf2ad422aea3c7fa0-a90870dd3e63260c488d764171e5b2a1-1797658717-
+#EXTINF:-1 tvg-id="zicotv-63394" tvg-name="[DAZN 🇪🇸] Sur Seeds El Ejido FS - Quesos El Hidalgo Manzanares" group-title="Eventos en Directo",[DAZN 🇪🇸] Sur Seeds El Ejido FS - Quesos El Hidalgo Manzanares
+https://s6.zicotv.cc/sur_seeds_el_ejido_fs_quesos_el_hidalgo_manzanares/index.m3u8?token=58f29178c92b1b7b490a3ad7896f2bfa497ad4de-dc41464acb9bb4b934b561a8321261ba-1797658682-
+#EXTINF:-1 tvg-id="zicotv-63396" tvg-name="[DAZN 🇪🇸] Tamworth vs. Hartlepool" group-title="Eventos en Directo",[DAZN 🇪🇸] Tamworth vs. Hartlepool
+https://s6.zicotv.cc/tamworth_vs_hartlepool/index.m3u8?token=d1ebf7fb7ae77846dcc4e06fcfb2aaf6ad702f22-b35e80ef9820bbc7b43d76dfe7e7e296-1797658682-
+#EXTINF:-1 tvg-id="zicotv-63389" tvg-name="[DAZN 🇪🇸] Viña Albali Valdepeñas - Jaén Paraíso Interior" group-title="Eventos en Directo",[DAZN 🇪🇸] Viña Albali Valdepeñas - Jaén Paraíso Interior
+https://s6.zicotv.cc/vina_albali_valdepenas_jaen_paraiso_interior/index.m3u8?token=b30e93df922d21eebc57c332ca2f20146d777c8d-74a5f0e282086422499dce2a1e8912c7-1797658681-
+#EXTINF:-1 tvg-id="zicotv-63384" tvg-name="[DAZN 🇪🇸] Worthing vs. Gateshead" group-title="Eventos en Directo",[DAZN 🇪🇸] Worthing vs. Gateshead
+https://s8.zicotv.cc/worthing_vs_gateshead/index.m3u8?token=854df0388c7ba854a5b1a6b41720aa262113ec67-74116ebac4d14953f16795c117bb3851-1797658680-
+#EXTINF:-1 tvg-id="zicotv-63746" tvg-name="[DAZN 🇺🇸] Altrincham vs. Boreham Wood" group-title="Eventos en Directo",[DAZN 🇺🇸] Altrincham vs. Boreham Wood
+https://s6.zicotv.cc/daznde_altrincham_vs_boreham_wood/index.m3u8?token=3fc4af05251c306962c7cac5152d9b6de632cbc5-406e86668bf66ea8280de91b35597099-1797658680-
+#EXTINF:-1 tvg-id="zicotv-63749" tvg-name="[DAZN 🇺🇸] Cacace vs. Ball" group-title="Eventos en Directo",[DAZN 🇺🇸] Cacace vs. Ball
+https://s6.zicotv.cc/daznde_cacace_vs_ball/index.m3u8?token=1a7e0821aadddbacc27e15e3b689f196d89da6fa-d91c85be2973df3fde22291d3d5387d6-1797658682-
 #EXTINF:-1 tvg-id="zicotv-63723" tvg-name="[DAZN 🇺🇸] DeMoor vs. Arlovski" group-title="Eventos en Directo",[DAZN 🇺🇸] DeMoor vs. Arlovski
-https://s6.zicotv.cc/daznde_demoor_vs_arlovski/index.m3u8?token=f954de524676812ba8a64cc7810c9b1fcd6922b0-476e3e1a42867d7298286c16dbd688d0-1797645808-
-#EXTINF:-1 tvg-id="zicotv-65000" tvg-name="[DAZN 🇺🇸] DeMoor vs. Arlovski: Prelims" group-title="Eventos en Directo",[DAZN 🇺🇸] DeMoor vs. Arlovski: Prelims
-https://s7.zicotv.cc/daznde_demoor_vs_arlovski_prelims/index.m3u8?token=a7b568cc3cc0c0ec54b5bb672eb5b3da8384c3c7-4286d6c66c34278a336e7d9ab71ec2f1-1797645807-
-#EXTINF:-1 tvg-id="zicotv-63768" tvg-name="[DAZN 🇺🇸] Leicester Riders vs. Cheshire Phoenix" group-title="Eventos en Directo",[DAZN 🇺🇸] Leicester Riders vs. Cheshire Phoenix
-https://s7.zicotv.cc/daznde_leicester_riders_vs_cheshire_phoenix/index.m3u8?token=da83481cce1aa179c7a05d6c0bb43a5d101d5b1d-5f90b85ff83a8b3136f0a4970ab38ff4-1797645841-
-#EXTINF:-1 tvg-id="zicotv-63771" tvg-name="[DAZN 🇺🇸] Liverpool vs. Bristol Flyers" group-title="Eventos en Directo",[DAZN 🇺🇸] Liverpool vs. Bristol Flyers
-https://s7.zicotv.cc/daznde_liverpool_vs_bristol_flyers/index.m3u8?token=0950f137505dcd15116ffc8354ccc5eabc32b0d7-91ad94a3ef39852d824f8bb12d619ac8-1797645841-
-#EXTINF:-1 tvg-id="zicotv-63115" tvg-name="[DAZN 🇺🇸] London Lions vs. Manchester Basketball" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/28/Ion_logo.svg" group-title="Eventos en Directo",[DAZN 🇺🇸] London Lions vs. Manchester Basketball
-https://s7.zicotv.cc/daznde_london_lions_vs_manchester_basketball/index.m3u8?token=3a9dd232c2ce38b7ec59a948fccb6e7e813db9bf-4c5de894d7d4452ccdba225f87eda202-1797645806-
+https://s8.zicotv.cc/daznde_demoor_vs_arlovski/index.m3u8?token=4c4e3131414894d95656d8b6d3b1d4ad48e9cff1-90e29077f1d0ded55cc44d6d95ef1251-1797658656-
+#EXTINF:-1 tvg-id="zicotv-63750" tvg-name="[DAZN 🇺🇸] FSC 39 - London" group-title="Eventos en Directo",[DAZN 🇺🇸] FSC 39 - London
+https://s7.zicotv.cc/daznde_fsc_39_london/index.m3u8?token=905ca74a909d1523f69990142a548f6876e6acb4-f8b7c40f538b3ab091394257c6e313fc-1797658682-
+#EXTINF:-1 tvg-id="zicotv-63747" tvg-name="[DAZN 🇺🇸] Forest Green vs. Scunthorpe" group-title="Eventos en Directo",[DAZN 🇺🇸] Forest Green vs. Scunthorpe
+https://s8.zicotv.cc/daznde_forest_green_vs_scunthorpe/index.m3u8?token=f2045c26dd5bb936c90b996231af4bd72f26513c-ecb9c342b2d2f8f6ec583ca3a1e381a0-1797658680-
+#EXTINF:-1 tvg-id="zicotv-63725" tvg-name="[DAZN 🇺🇸] Manisa BB vs. Bursaspor" group-title="Eventos en Directo",[DAZN 🇺🇸] Manisa BB vs. Bursaspor
+https://s6.zicotv.cc/daznde_manisa_bb_vs_bursaspor/index.m3u8?token=8b5afc13ad281d68b9b23104932fd1eddfd11d01-4a4f9fefcaec315583bc6c101a581d13-1797658658-
 #EXTINF:-1 tvg-id="zicotv-63774" tvg-name="[DAZN 🇺🇸] Miller vs. Yoka" group-title="Eventos en Directo",[DAZN 🇺🇸] Miller vs. Yoka
-https://s7.zicotv.cc/daznde_miller_vs_yoka/index.m3u8?token=0680865bcbead0f68ac8233fd6d64e4efe8ea824-e84bb9bf6fd252d3055e7913d6208ae9-1797645843-
-#EXTINF:-1 tvg-id="zicotv-63113" tvg-name="[DAZN 🇺🇸] Newcastle Eagles vs. Sheffield Sharks" group-title="Eventos en Directo",[DAZN 🇺🇸] Newcastle Eagles vs. Sheffield Sharks
-https://s6.zicotv.cc/daznde_newcastle_eagles_vs_sheffield_sharks/index.m3u8?token=d02b5b8b7f2b67e9a016e82165c4e5ada8d31341-8963ab6398526413991a2e863ba09592-1797645805-
-#EXTINF:-1 tvg-id="zicotv-63769" tvg-name="[DAZN 🇺🇸] Sheffield Sharks vs. Caledonia Gladiators" group-title="Eventos en Directo",[DAZN 🇺🇸] Sheffield Sharks vs. Caledonia Gladiators
-https://s7.zicotv.cc/daznde_sheffield_sharks_vs_caledonia_gladiators/index.m3u8?token=7ea179b79b490be0ee524da1dcddb48cf8262ba7-9cc12e8c1615ab9e3710f2e414c44659-1797645841-
-#EXTINF:-1 tvg-id="zicotv-64895" tvg-name="[RAVEN] DAZN EVENTOS 40" group-title="Eventos en Directo",[RAVEN] DAZN EVENTOS 40
-https://s2.zicotv.cc/raven_dazn_eventos_40/index.m3u8?token=5c0a137efdcee5daf90904363f15862e01b8df26-dacc631908bf454e5fbbacf1315037aa-1797645807-
-#EXTINF:-1 tvg-id="zicotv-64894" tvg-name="[RAVEN] DAZN EVENTOS 41" group-title="Eventos en Directo",[RAVEN] DAZN EVENTOS 41
-https://s7.zicotv.cc/raven_dazn_eventos_41/index.m3u8?token=2ae84299738fb890c6f3baf46c12b6ec4264de7f-008a604128e3e0188759144f6495b3e2-1797645807-
-#EXTINF:-1 tvg-id="zicotv-65053" tvg-name="[RAVEN] DAZN EVENTOS 45" tvg-logo="https://upload.wikimedia.org/wikipedia/en/c/cb/Channel_5_%28UK%29_2016.svg" group-title="Eventos en Directo",[RAVEN] DAZN EVENTOS 45
-https://s7.zicotv.cc/raven_dazn_eventos_45/index.m3u8?token=c353b47e8ac202aed20893e8601b0fd4e53bf8bb-b9ca979e2eafe53750c5ea9576adcfb8-1797645807-
+https://s6.zicotv.cc/daznde_miller_vs_yoka/index.m3u8?token=24a0a040354fb1b6e42de5dadd7083d38972c3b7-fbfbc1c56f55ede1f5fb1775244f984a-1797658717-
+#EXTINF:-1 tvg-id="zicotv-65004" tvg-name="[DAZN 🇺🇸] Porto vs. Oliveirense" group-title="Eventos en Directo",[DAZN 🇺🇸] Porto vs. Oliveirense
+https://s7.zicotv.cc/daznde_porto_vs_oliveirense/index.m3u8?token=ac1cdd8d76b984a5936e025df39450670e08f516-694a0bf8c3b675204b0e3025a27b9c94-1797658681-
+#EXTINF:-1 tvg-id="zicotv-63724" tvg-name="[DAZN 🇺🇸] Road to Sharjah GP of Sharjah: Qualifying" tvg-logo="https://tse1.mm.bing.net/th?id=OIP.hh8K8K8W0wMIdKLG5EhGlgHaFO&pid=Api&P=0&w=300&h=300" group-title="Eventos en Directo",[DAZN 🇺🇸] Road to Sharjah GP of Sharjah: Qualifying
+https://s8.zicotv.cc/daznde_road_to_sharjah_gp_of_sharjah_qualifying/index.m3u8?token=1551effeff9dccb978cbbd3b4f323233f8260688-b2f7d3464136a477b7771f94893c5eac-1797658657-
+#EXTINF:-1 tvg-id="zicotv-63726" tvg-name="[DAZN 🇺🇸] Road to Sharjah GP of Sharjah: Sprint Races" group-title="Eventos en Directo",[DAZN 🇺🇸] Road to Sharjah GP of Sharjah: Sprint Races
+https://s8.zicotv.cc/daznde_road_to_sharjah_gp_of_sharjah_sprint_races/index.m3u8?token=4be5f9624aa4fc5ad43c9564ec556ef91e6bce2e-8bf03974d3ccc2509767fe6d03413ad0-1797658658-
+#EXTINF:-1 tvg-id="zicotv-63751" tvg-name="[DAZN 🇺🇸] Tamworth vs. Hartlepool" group-title="Eventos en Directo",[DAZN 🇺🇸] Tamworth vs. Hartlepool
+https://s6.zicotv.cc/daznde_tamworth_vs_hartlepool/index.m3u8?token=e4f9dd07ba0b7a4c336819cc43c4fe3b96800dca-58a0fffbf7fe1b606e5db033230de382-1797658682-
+#EXTINF:-1 tvg-id="zicotv-63745" tvg-name="[DAZN 🇺🇸] Worthing vs. Gateshead" group-title="Eventos en Directo",[DAZN 🇺🇸] Worthing vs. Gateshead
+https://s6.zicotv.cc/daznde_worthing_vs_gateshead/index.m3u8?token=ebe5ae7b613b126f7d4c84d9ac6a13b0b30a3e17-d4fbff4b4494bf1ae44f5c53e0095fe2-1797658680-
 
 # -------- FÚTBOL --------
 #EXTINF:-1 tvg-id="zicotv-1" tvg-name="DAZN LaLiga" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/98/DAZN_LaLiga_2023_Logo.svg" group-title="Fútbol",DAZN LaLiga
-https://s6.zicotv.cc/dazn-liga-1/index.m3u8?token=99ccb4eeed75871670c7e497ce8f20790d673700-465502c2a94c10d3a53aef87874ff75e-1797645803-
+https://s6.zicotv.cc/dazn-liga-1/index.m3u8?token=126c98a692310b235ca3e7ffe3b96294ff2c46f5-07e0a5614ad1efa6d6c57bb1d4672044-1797658652-
 #EXTINF:-1 tvg-id="zicotv-15" tvg-name="DAZN LaLiga 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/9/98/DAZN_LaLiga_2023_Logo.svg" group-title="Fútbol",DAZN LaLiga 2
-https://s7.zicotv.cc/dazn-liga-2/index.m3u8?token=9570d953fdce4ad0fcf53e9569c6e07864b59ee4-51b54743bd45bde1da60d98230379689-1797645804-
+https://s6.zicotv.cc/dazn-liga-2/index.m3u8?token=f912b31c09d92d90145cfd883f3a91874abbc342-521f7c9463c9ad56e0496fdd877a6145-1797658652-
 #EXTINF:-1 tvg-id="zicotv-49498" tvg-name="FEF TV Primera 1" group-title="Fútbol",FEF TV Primera 1
-https://s7.zicotv.cc/fef-tv-primera-1/index.m3u8?token=3d9e84fc4351b876ba0275503f099330f6fe2948-e64072c912c9da6d80bc43766de82a59-1797645805-
+https://s6.zicotv.cc/fef-tv-primera-1/index.m3u8?token=d8a63ec86b0358fa3bdd832f52e97ec413864db0-33ccfef163b7e81512b6f07248a7292c-1797658654-
 #EXTINF:-1 tvg-id="zicotv-22" tvg-name="LaLiga TV 2 por Movistar Plus" group-title="Fútbol",LaLiga TV 2 por Movistar Plus
-https://s2.zicotv.cc/m-liga-2/index.m3u8?token=7fcc5b739fa553012e1f787990afd02769ff04f0-7559c2e6b87eab7ab53fb1b41f6a5f89-1797645804-
+https://s6.zicotv.cc/m-liga-2/index.m3u8?token=3663b5b9320cbecac2c260746cad885262ad949a-00b3a8ce41e8f63872d7a01fd844f164-1797658653-
 #EXTINF:-1 tvg-id="zicotv-4" tvg-name="LaLiga TV Bar" group-title="Fútbol",LaLiga TV Bar
-https://s7.zicotv.cc/m-liga/index.m3u8?token=8a0d088396664fab9c23e88ec9b6369b7f1cc810-aab58faed051d6a09cfabc8c0610abab-1797645803-
+https://s7.zicotv.cc/m-liga/index.m3u8?token=361e4d2ffff1f197d4449d98ecd354cea9538b82-90b1c6d9d6800ca01e7de1b1957800b8-1797658652-
 #EXTINF:-1 tvg-id="zicotv-38" tvg-name="LaLiga TV Bar Aux" group-title="Fútbol",LaLiga TV Bar Aux
-https://s7.zicotv.cc/m-liga-2/index.m3u8?token=a5a41bc6975d39acd5039296669db147e900e488-89a52ccc2861ddf3076bedcbf5bfdc29-1797645805-
+https://s6.zicotv.cc/m-liga-2/index.m3u8?token=52e9b54c6eceadb1cdba6fd98a38dab9ea9a0a52-a11de4acc9d86eae48989ff6b1eca202-1797658653-
 #EXTINF:-1 tvg-id="zicotv-12" tvg-name="LaLiga TV Hypermotion" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/28/Ion_logo.svg" group-title="Fútbol",LaLiga TV Hypermotion
-https://s6.zicotv.cc/hypermotion/index.m3u8?token=0248da7d32a80cd864cdf441030455e9857ee5e4-d3b339b768ee04db76aab0f9273dc71e-1797645804-
+https://s7.zicotv.cc/hypermotion/index.m3u8?token=1c9c6893a46ba676c0688cb47ab9655531d15220-68b330623654139c519c6a17639c34eb-1797658652-
 #EXTINF:-1 tvg-id="zicotv-24" tvg-name="LaLiga TV Hypermotion 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/28/Ion_logo.svg" group-title="Fútbol",LaLiga TV Hypermotion 2
-https://s8.zicotv.cc/hypermotion-2/index.m3u8?token=66e9d18866c34bba9550dc42a1c72f9455692961-b0cb39fdd9816888a4c0f7719e7c7575-1797645804-
+https://s7.zicotv.cc/hypermotion-2/index.m3u8?token=974c55ebc434fd52cf2253226d3e604390f2308c-6f2b818a825d3c7cafeacd1eb1e72868-1797658653-
 #EXTINF:-1 tvg-id="zicotv-48293" tvg-name="M+ LaLiga 3 HD" group-title="Fútbol",M+ LaLiga 3 HD
-https://s8.zicotv.cc/m-laliga-3-hd/index.m3u8?token=ef192e21d5b95a72b9e517f553642876a037a130-52904271e843a83718af4517e7d3bd56-1797645805-
+https://s8.zicotv.cc/m-laliga-3-hd/index.m3u8?token=390a1504518e1b16348d62c309c79e7041f79c9f-8cf3f97d02c85e3be37c62f41ec7e0df-1797658654-
 #EXTINF:-1 tvg-id="zicotv-64889" tvg-name="MLS Season Pass" group-title="Fútbol",MLS Season Pass
-https://s6.zicotv.cc/iptv_mls_401938809/index.m3u8?token=fd73036f47c62db768e43f5e92f45dd31d201fe2-64a331ded5f0aaafaef5922c4e956e02-1797645809-
+https://s7.zicotv.cc/iptv_mls_401938809/index.m3u8?token=ed4bff0e1d53aa5f0c7db5f1d3a1d366b480bf5a-63a95d174bdfcac316a18d97bd4aa2c1-1797658657-
 #EXTINF:-1 tvg-id="zicotv-42771" tvg-name="Movistar LaLiga 1" tvg-logo="https://tse3.mm.bing.net/th?id=OIP.RzdPVT_B5jQSn9AyjcqrvQHaCl&pid=Api&P=0&w=300&h=300" group-title="Fútbol",Movistar LaLiga 1
-https://s7.zicotv.cc/m-liga/index.m3u8?token=950877e1d0a70c226c461ffa8b8b1aa3095ab8cc-4f1da327406e1deec2fe9daa7e1a5028-1797645806-
+https://s8.zicotv.cc/m-liga/index.m3u8?token=12ac945975f4ed29c0989a5c8dd063928a8f8cfc-e7ddbdb3af8cf153c90f7ca65fe0d1cf-1797658654-
 #EXTINF:-1 tvg-id="zicotv-43207" tvg-name="Movistar LaLiga 2" tvg-logo="https://tse3.mm.bing.net/th?id=OIP.RzdPVT_B5jQSn9AyjcqrvQHaCl&pid=Api&P=0&w=300&h=300" group-title="Fútbol",Movistar LaLiga 2
-https://s7.zicotv.cc/m-liga-2/index.m3u8?token=f7c1b136ff88f2ddf9b79e3ff200dc78bca26a2b-142ba010f64c075572c52b6852dca67c-1797645806-
+https://s8.zicotv.cc/m-liga-2/index.m3u8?token=3e7366412f39be4bce00e6bd688dc87903ff298f-3d8d27a51970b02a11226419112b8477-1797658654-
 #EXTINF:-1 tvg-id="zicotv-41" tvg-name="Movistar LaLiga 3" tvg-logo="https://tse3.mm.bing.net/th?id=OIP.RzdPVT_B5jQSn9AyjcqrvQHaCl&pid=Api&P=0&w=300&h=300" group-title="Fútbol",Movistar LaLiga 3
-https://s6.zicotv.cc/m-liga-3/index.m3u8?token=19a332fe7d0ee73ed22cc2b355b4f0eee959480e-35c70db59aadf7048d8c6517efdb1d53-1797645805-
+https://s7.zicotv.cc/m-liga-3/index.m3u8?token=dfb748545ac98756e2e010501905f214d0ce524f-0e27d047a680c3e7180a89dc7fd15e70-1797658653-
 #EXTINF:-1 tvg-id="zicotv-39" tvg-name="Movistar LaLiga 4" tvg-logo="https://tse3.mm.bing.net/th?id=OIP.RzdPVT_B5jQSn9AyjcqrvQHaCl&pid=Api&P=0&w=300&h=300" group-title="Fútbol",Movistar LaLiga 4
-https://s7.zicotv.cc/m-liga-4/index.m3u8?token=f7f87afb61658e2a5ab29b7659557581bb8a25be-5b369d39f54193d17516ed6c5db5e3dc-1797645805-
+https://s8.zicotv.cc/m-liga-4/index.m3u8?token=9320dffa5630b4406c126462f77ae476963bead3-00a591efa5ea6dd26799d5c575815d0e-1797658653-
 #EXTINF:-1 tvg-id="zicotv-6" tvg-name="Movistar Liga de Campeones" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Movistar_Liga_de_Campeones.svg/2560px-Movistar_Liga_de_Campeones.svg.png" group-title="Fútbol",Movistar Liga de Campeones
-https://s7.zicotv.cc/liga-campeones/index.m3u8?token=10c3cdcdef0afd39766097e498cd5e1a063557a4-1ac13c47a8e804e41cd508579394c1da-1797645803-
+https://s8.zicotv.cc/liga-campeones/index.m3u8?token=067a0f9129be18f3f62f64b7447bef5ed6f0d658-2e7c0f9684fe431d3c5d758ff80830d4-1797658652-
 #EXTINF:-1 tvg-id="zicotv-8" tvg-name="Movistar Liga de Campeones 2" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Movistar_Liga_de_Campeones.svg/2560px-Movistar_Liga_de_Campeones.svg.png" group-title="Fútbol",Movistar Liga de Campeones 2
-https://s7.zicotv.cc/liga-campeones-2/index.m3u8?token=6436c24e7b351f72887f83a279b0bbd30916e323-be0e3b0b2a59891f510d6f6018b43c56-1797645803-
+https://s7.zicotv.cc/liga-campeones-2/index.m3u8?token=5a3c15935a0e8eb4b7cc2178eb5f6e5d2300235e-462ce64599c31d44f0fdd1fb04b83bd1-1797658652-
 #EXTINF:-1 tvg-id="zicotv-5" tvg-name="Movistar Liga de Campeones 3" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Movistar_Liga_de_Campeones.svg/2560px-Movistar_Liga_de_Campeones.svg.png" group-title="Fútbol",Movistar Liga de Campeones 3
-https://s7.zicotv.cc/liga-campeones-3/index.m3u8?token=09f016e6b58595bfc90990d2f89a7e495f180c20-3d408d20abf79ef088b116a33cd09d3d-1797645803-
+https://s7.zicotv.cc/liga-campeones-3/index.m3u8?token=75e76d885d78f2dc812de66b39b13bd9b0300acd-f9d3ea304dead976c43d8b6bb91aba43-1797658651-
 #EXTINF:-1 tvg-id="zicotv-7" tvg-name="Movistar Liga de Campeones 4" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Movistar_Liga_de_Campeones.svg/2560px-Movistar_Liga_de_Campeones.svg.png" group-title="Fútbol",Movistar Liga de Campeones 4
-https://s7.zicotv.cc/liga-campeones-4/index.m3u8?token=3bccf8cf2b8d2712d73036ba73870b69c594f568-64aa5b84533b02fe47b426054a85ec4f-1797645803-
+https://s7.zicotv.cc/liga-campeones-4/index.m3u8?token=018e21ee45bab24ef1f63e3b910ceb13efa27cd2-1216360c7efefee8c26460b8affccd21-1797658652-
 #EXTINF:-1 tvg-id="zicotv-14" tvg-name="Movistar Liga de Campeones 5" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Movistar_Liga_de_Campeones.svg/2560px-Movistar_Liga_de_Campeones.svg.png" group-title="Fútbol",Movistar Liga de Campeones 5
-https://s6.zicotv.cc/liga-campeones-5/index.m3u8?token=69d56f13fa5251ab4e7d840b5e8d923ba2d618db-65b31f6a4accca894a8e7f494a9e070f-1797645804-
+https://s6.zicotv.cc/liga-campeones-5/index.m3u8?token=4698d22ed3d53eef7e087055888b41b56bf87348-aa53c0fc5ee61d9c6e8dafcc035c3a0c-1797658652-
 #EXTINF:-1 tvg-id="zicotv-48" tvg-name="Movistar Liga de Campeones 6" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Movistar_Liga_de_Campeones.svg/2560px-Movistar_Liga_de_Campeones.svg.png" group-title="Fútbol",Movistar Liga de Campeones 6
-https://s7.zicotv.cc/liga-campeones-6/index.m3u8?token=198b46ea14434fbe2a8f8bc7f679c10dff286060-388a9829405fe1be6fe3c136879fb807-1797645805-
+https://s6.zicotv.cc/liga-campeones-6/index.m3u8?token=17a06a27e99ffd7f05c23df0d4468d9edfbf47c3-1c67b1d769f1ae60fccf7dcb08072e1c-1797658654-
 #EXTINF:-1 tvg-id="zicotv-47" tvg-name="Movistar Liga de Campeones 7" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Movistar_Liga_de_Campeones.svg/2560px-Movistar_Liga_de_Campeones.svg.png" group-title="Fútbol",Movistar Liga de Campeones 7
-https://s8.zicotv.cc/liga-campeones-7/index.m3u8?token=24fdc3d2074d1b732dc9dd882027037175ca47a7-bef7d931e1954c2048f8d7f89f4354a4-1797645805-
+https://s7.zicotv.cc/liga-campeones-7/index.m3u8?token=9b3331bd55fc0014d7bdcaccd49b5737c7d66d55-8b5d73bb20507e91c666966f678466ab-1797658653-
 #EXTINF:-1 tvg-id="zicotv-46" tvg-name="Movistar Liga de Campeones 8" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/e/ec/Movistar_Liga_de_Campeones.svg/2560px-Movistar_Liga_de_Campeones.svg.png" group-title="Fútbol",Movistar Liga de Campeones 8
-https://s8.zicotv.cc/liga-campeones-8/index.m3u8?token=6d3283945ff2368854ab81e81174f6acf0bc1e5d-7439dbbe5f84c777e71134bc499efcf6-1797645805-
+https://s8.zicotv.cc/liga-campeones-8/index.m3u8?token=250df7ddc95fc4327df798988e259f0242f343e3-a8409a46ac3d89f2bde9c68c12ff4c45-1797658653-
 #EXTINF:-1 tvg-id="zicotv-32" tvg-name="Multichampions" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/28/Ion_logo.svg" group-title="Fútbol",Multichampions
-https://s7.zicotv.cc/liga-campeones-4/index.m3u8?token=9247543eae4ee81694b7c66620d4831bc0415f98-2175a7eb6c891f2990c13a83d02161b2-1797645805-
+https://s6.zicotv.cc/liga-campeones-4/index.m3u8?token=033ff86effa83f44d76e11846ecec1f91a579c65-96ea9b5d0a0dac5afbe411525a50861b-1797658653-
+#EXTINF:-1 tvg-id="zicotv-64440" tvg-name="Sky Sport 3 NZ" tvg-logo="https://upload.wikimedia.org/wikipedia/en/archive/c/c1/20231124021550%21Sky_Sport_NZ_2019.svg" group-title="Fútbol",Sky Sport 3 NZ
+https://s6.zicotv.cc/iptv_skysport3_nz/index.m3u8?token=00cd32c8e68f87c37aa36e67db839a1faa522274-1df26fbc445499d1b1785d9867008070-1797658657-
+#EXTINF:-1 tvg-id="zicotv-64441" tvg-name="Sky Sport 4 NZ" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/c/c1/Sky_Sport_NZ_2019.svg/2560px-Sky_Sport_NZ_2019.svg.png" group-title="Fútbol",Sky Sport 4 NZ
+https://s6.zicotv.cc/iptv_skysport4_nz/index.m3u8?token=a5ef30928245820deee820dc63da47250722603b-703c3eab9d4b2ba5ac8ed99d5dc73710-1797658657-
 #EXTINF:-1 tvg-id="zicotv-64453" tvg-name="Sky Sports Football" tvg-logo="https://tse2.mm.bing.net/th?id=OIP.hB7fIlRXJ1Y8nsSDWv2SWgHaBN&pid=Api&P=0&w=300&h=300" group-title="Fútbol",Sky Sports Football
-https://s6.zicotv.cc/iptv_skysportsfootball_uk/index.m3u8?token=85aedc77f7ff8c373db18b23a106a45bcd67a0d1-7d624e9d9c845b51342beba5960803dd-1797645806-
-#EXTINF:-1 tvg-id="zicotv-64857" tvg-name="[COMPE] ESPN" tvg-logo="https://tse2.mm.bing.net/th?id=OIP.MiekxPfGMLvOFb4LBwtERwHaD6&pid=Api&P=0&w=300&h=300" group-title="Fútbol",[COMPE] ESPN
-https://s8.zicotv.cc/competencia_0ec93cae99d6/index.m3u8?token=c5f2f6e385dec9a55a363e33f5f37160ad3dad35-49b672eef0f509eb575c1c85b900bebb-1797645806-
-#EXTINF:-1 tvg-id="zicotv-64850" tvg-name="[COMPE] ESPN 2" tvg-logo="https://tse2.mm.bing.net/th?id=OIP.MiekxPfGMLvOFb4LBwtERwHaD6&pid=Api&P=0&w=300&h=300" group-title="Fútbol",[COMPE] ESPN 2
-https://s7.zicotv.cc/competencia_9020ae72f1a6/index.m3u8?token=d325cae08ad9def43e0639ce49aa4c52d29d1b57-a50a656e18ac68e749c79739dc82a6c2-1797645805-
-#EXTINF:-1 tvg-id="zicotv-64851" tvg-name="[COMPE] ESPN 2" tvg-logo="https://tse2.mm.bing.net/th?id=OIP.MiekxPfGMLvOFb4LBwtERwHaD6&pid=Api&P=0&w=300&h=300" group-title="Fútbol",[COMPE] ESPN 2
-https://s6.zicotv.cc/competencia_625c74054956/index.m3u8?token=530420cd62e2b3dccbeca2efd77fb377390fdf3b-2d53115acbdfda76e4314a1bd1cbe1a3-1797645805-
-#EXTINF:-1 tvg-id="zicotv-64858" tvg-name="[COMPE] ESPN 3" tvg-logo="https://tse2.mm.bing.net/th?id=OIP.MiekxPfGMLvOFb4LBwtERwHaD6&pid=Api&P=0&w=300&h=300" group-title="Fútbol",[COMPE] ESPN 3
-https://s7.zicotv.cc/competencia_13ead194227e/index.m3u8?token=e409ccfc0bae59d9cafa15add85ed783772ae4b2-2f862c61810cd3da0a49cd5f41ea2a74-1797645806-
+https://s8.zicotv.cc/iptv_skysportsfootball_uk/index.m3u8?token=4df307e60d075909cdb167e3f2c6739f66bd4f14-5938bfc2fe1161bb1c5bd1ee3f29dd13-1797658654-
+#EXTINF:-1 tvg-id="zicotv-64500" tvg-name="TNT Sports 2" tvg-logo="https://media.info/l/o/1/1540.1690027877.png" group-title="Fútbol",TNT Sports 2
+https://s8.zicotv.cc/iptv_tntsports2_uk/index.m3u8?token=1060e006dae4d8a17509b623a8a632c85db07881-88d131307da13747eebce795aa38f88e-1797658657-
 #EXTINF:-1 tvg-id="zicotv-63696" tvg-name="[DAZN 🇨🇦] AD Mérida - CD Extremadura" group-title="Fútbol",[DAZN 🇨🇦] AD Mérida - CD Extremadura
-https://s6.zicotv.cc/danca_ad_merida_cd_extremadura/index.m3u8?token=4f67d1a42d563c26b70fac907bb947a917f39b43-8e4ca115d6fd12e5bc32c79c32138171-1797645842-
-#EXTINF:-1 tvg-id="zicotv-63691" tvg-name="[DAZN 🇨🇦] Arsenal - Manchester United" group-title="Fútbol",[DAZN 🇨🇦] Arsenal - Manchester United
-https://s7.zicotv.cc/danca_arsenal_manchester_united/index.m3u8?token=77f173e83b0f0e47640c3f61a5e55fa530cbcc49-f6ea787889fc2e12a72677787f677429-1797645841-
-#EXTINF:-1 tvg-id="zicotv-63682" tvg-name="[DAZN 🇨🇦] CD Tenerife - Real Oviedo" group-title="Fútbol",[DAZN 🇨🇦] CD Tenerife - Real Oviedo
-https://s6.zicotv.cc/danca_cd_tenerife_real_oviedo/index.m3u8?token=8652201da695b03205046582d445951d490e9378-4c5ea3870ef2e0e047362f7989023139-1797645840-
+https://s2.zicotv.cc/danca_ad_merida_cd_extremadura/index.m3u8?token=618b6056f3c6f933a9a4d70ed5509319e5c2d1a2-66ec495a53058395a99f9843da7e3685-1797658716-
+#EXTINF:-1 tvg-id="zicotv-63645" tvg-name="[DAZN 🇨🇦] AS Roma - Juventus" group-title="Fútbol",[DAZN 🇨🇦] AS Roma - Juventus
+https://s8.zicotv.cc/danca_as_roma_juventus/index.m3u8?token=0d1aba1d04c75c897a6d9ad0a8b3978014e3b5d2-9bda707aa563dbbb7c6cc4cf583e2691-1797658683-
+#EXTINF:-1 tvg-id="zicotv-63636" tvg-name="[DAZN 🇨🇦] Burgos CF - Girona FC" group-title="Fútbol",[DAZN 🇨🇦] Burgos CF - Girona FC
+https://s6.zicotv.cc/danca_burgos_cf_girona_fc/index.m3u8?token=d18aa19d1ff24cd20ae911c8299ee49dc03401bd-51cf648328870232d98b1a015dbeaf48-1797658681-
+#EXTINF:-1 tvg-id="zicotv-63640" tvg-name="[DAZN 🇨🇦] Cultural y Deportiva Leonesa - Real Avilés Industrial" group-title="Fútbol",[DAZN 🇨🇦] Cultural y Deportiva Leonesa - Real Avilés Industrial
+https://s2.zicotv.cc/danca_cultural_y_deportiva_leonesa_real_aviles_industrial/index.m3u8?token=d4c07a492eab58739bb930e55a8a2cd1ff7ab311-3097cd4074b9af8fd17a869e1524c660-1797658681-
 #EXTINF:-1 tvg-id="zicotv-63699" tvg-name="[DAZN 🇨🇦] FC Andorra - Cádiz CF" group-title="Fútbol",[DAZN 🇨🇦] FC Andorra - Cádiz CF
-https://s6.zicotv.cc/danca_fc_andorra_cadiz_cf/index.m3u8?token=0ccb0509b5b23eb551644d52f0d382d3e5187e77-ff7900e2972193628731daf3c475a64c-1797645842-
+https://s7.zicotv.cc/danca_fc_andorra_cadiz_cf/index.m3u8?token=47b44e7cb19e04aa300fe3da9f6c61e585746678-ec08d65421e0dc9c6213206b28d0f76b-1797658716-
 #EXTINF:-1 tvg-id="zicotv-63693" tvg-name="[DAZN 🇨🇦] Genoa - Udinese" group-title="Fútbol",[DAZN 🇨🇦] Genoa - Udinese
-https://s6.zicotv.cc/danca_genoa_udinese/index.m3u8?token=7529a1f9422b8c8f4d2158cbfb1915c1c9bccec0-36bc95dc975dfd868f088bddd9750da4-1797645842-
+https://s7.zicotv.cc/danca_genoa_udinese/index.m3u8?token=3f00118fd4a66a0d8a5d8a9f4e143f7211414868-2f35d2633d4c2174bcc388001e92e406-1797658715-
 #EXTINF:-1 tvg-id="zicotv-63695" tvg-name="[DAZN 🇨🇦] Getafe CF - Levante UD" group-title="Fútbol",[DAZN 🇨🇦] Getafe CF - Levante UD
-https://s6.zicotv.cc/danca_getafe_cf_levante_ud/index.m3u8?token=8b07a72c7c05b0974c35be0937ad215aaa7c6d0e-dfef78d3678310d14878c2acf145e580-1797645842-
-#EXTINF:-1 tvg-id="zicotv-63683" tvg-name="[DAZN 🇨🇦] Go Ahead Eagles - Ajax" group-title="Fútbol",[DAZN 🇨🇦] Go Ahead Eagles - Ajax
-https://s7.zicotv.cc/danca_go_ahead_eagles_ajax/index.m3u8?token=7fc4f0c32465fc2902287c183691616a0f08e7bf-d733d9bb5384d9339166e53b965da5b8-1797645840-
+https://s8.zicotv.cc/danca_getafe_cf_levante_ud/index.m3u8?token=b9d27c76f1bdf17bd0e6478370f56907bd93958d-15a072809e0cb097940030ebd6003683-1797658716-
+#EXTINF:-1 tvg-id="zicotv-63632" tvg-name="[DAZN 🇨🇦] Liverpool - Tottenham" group-title="Fútbol",[DAZN 🇨🇦] Liverpool - Tottenham
+https://s8.zicotv.cc/danca_liverpool_tottenham/index.m3u8?token=11604a4aa1953f6f139ace1e568576648466405c-3d6258a6989758c005b0fc78519f011a-1797658681-
+#EXTINF:-1 tvg-id="zicotv-63633" tvg-name="[DAZN 🇨🇦] RB Leipzig - Borussia Dortmund" group-title="Fútbol",[DAZN 🇨🇦] RB Leipzig - Borussia Dortmund
+https://s6.zicotv.cc/danca_rb_leipzig_borussia_dortmund/index.m3u8?token=92eabd1f6537da8526885885e4af4c5a704a5bb0-d984512a0e3d5d119ce1fa0640d171bf-1797658681-
+#EXTINF:-1 tvg-id="zicotv-63638" tvg-name="[DAZN 🇨🇦] Real Sociedad B - Córdoba CF" group-title="Fútbol",[DAZN 🇨🇦] Real Sociedad B - Córdoba CF
+https://s2.zicotv.cc/danca_real_sociedad_b_cordoba_cf/index.m3u8?token=5c2968300d267ba6d8f7e40405013fb47d901281-81b4518d03970d2dce5828d48c3923a9-1797658681-
 #EXTINF:-1 tvg-id="zicotv-63698" tvg-name="[DAZN 🇨🇦] Real Sporting - CD Leganés" group-title="Fútbol",[DAZN 🇨🇦] Real Sporting - CD Leganés
-https://s7.zicotv.cc/danca_real_sporting_cd_leganes/index.m3u8?token=27926796b144afc1fe2e8e3f7093393597686805-ae486afc0da0ad1547b77bd4e793efc5-1797645842-
-#EXTINF:-1 tvg-id="zicotv-63085" tvg-name="[DAZN 🇨🇦] UD Ibiza - Real Murcia CF" group-title="Fútbol",[DAZN 🇨🇦] UD Ibiza - Real Murcia CF
-https://s7.zicotv.cc/danca_ud_ibiza_real_murcia_cf/index.m3u8?token=10d9c87e0210a85052e83acdca8d01ea174c54ad-7dae9c8090d7859f0e851c0bd9876007-1797645807-
+https://s8.zicotv.cc/danca_real_sporting_cd_leganes/index.m3u8?token=7f11322464d636a97b3cff817a96a3c27e8a2eec-07c013eb3a6b17c563af6580955f485b-1797658716-
+#EXTINF:-1 tvg-id="zicotv-63711" tvg-name="[DAZN 🇨🇦] Schalke 04 - Borussia Mönchengladbach" group-title="Fútbol",[DAZN 🇨🇦] Schalke 04 - Borussia Mönchengladbach
+https://s7.zicotv.cc/danca_schalke_04_borussia_monchengladbach/index.m3u8?token=56afe23e780b67d4910bc94378a5672fcb00c191-50d38d097681d74e54f919d6aaf1132f-1797658718-
+#EXTINF:-1 tvg-id="zicotv-63647" tvg-name="[DAZN 🇨🇦] Sporting Charleroi - Genk" group-title="Fútbol",[DAZN 🇨🇦] Sporting Charleroi - Genk
+https://s6.zicotv.cc/danca_sporting_charleroi_genk/index.m3u8?token=4e1d2557e350b240d81cf4a876f43dbc8699135f-b31bcff2e7ec2f140c40be9e15494c4c-1797658683-
+#EXTINF:-1 tvg-id="zicotv-63649" tvg-name="[DAZN 🇨🇦] UD Almería - Real Valladolid" group-title="Fútbol",[DAZN 🇨🇦] UD Almería - Real Valladolid
+https://s8.zicotv.cc/danca_ud_almeria_real_valladolid/index.m3u8?token=c10e95d49f90c9dacc8e40ebfa98ae0a53a96c81-0b36610d386db649e4d4487b90306f11-1797658683-
 #EXTINF:-1 tvg-id="zicotv-63692" tvg-name="[DAZN 🇨🇦] Union Berlin - Hoffenheim" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/28/Ion_logo.svg" group-title="Fútbol",[DAZN 🇨🇦] Union Berlin - Hoffenheim
-https://s8.zicotv.cc/danca_union_berlin_hoffenheim/index.m3u8?token=1ff7cac4c82c120320ffd8cc297a608ee72e7d39-edfb6bc17e745a8abc6612bafb5ffff4-1797645841-
+https://s2.zicotv.cc/danca_union_berlin_hoffenheim/index.m3u8?token=964a2591a97a41b1b5a78a7035cca6389c98bb24-a65d8377d81cd6cb32d7942a92edbb5f-1797658715-
 #EXTINF:-1 tvg-id="zicotv-63700" tvg-name="[DAZN 🇨🇦] Union Saint-Gilloise - Club Brugge" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/28/Ion_logo.svg" group-title="Fútbol",[DAZN 🇨🇦] Union Saint-Gilloise - Club Brugge
-https://s6.zicotv.cc/danca_union_saint_gilloise_club_brugge/index.m3u8?token=cb226963f185515f0ed716edbe8ec2b15826da1a-86c2972c4a86df6a2ec0189331283a69-1797645842-
+https://s8.zicotv.cc/danca_union_saint_gilloise_club_brugge/index.m3u8?token=c66012c79d9104d0e05d1520760173ac7ca2d949-017e521ce1d53a58512691344cb6c9e3-1797658716-
 #EXTINF:-1 tvg-id="zicotv-63991" tvg-name="[DAZN 🇪🇸] AD Mérida - CD Extremadura" group-title="Fútbol",[DAZN 🇪🇸] AD Mérida - CD Extremadura
-https://s7.zicotv.cc/ad_merida_cd_extremadura/index.m3u8?token=9e371d97c33311a968b5857e90829a8d175b6aa5-18b0ff5a01359b08c9b6d6dd98a873f5-1797645842-
-#EXTINF:-1 tvg-id="zicotv-63986" tvg-name="[DAZN 🇪🇸] Arsenal - Manchester United" group-title="Fútbol",[DAZN 🇪🇸] Arsenal - Manchester United
-https://s6.zicotv.cc/arsenal_manchester_united/index.m3u8?token=b44ffd50a8df7d2db94fbd3dff1074593344d3c5-0acccbc518c2bb0675de6140ded3e268-1797645841-
-#EXTINF:-1 tvg-id="zicotv-63977" tvg-name="[DAZN 🇪🇸] CD Tenerife - Real Oviedo" group-title="Fútbol",[DAZN 🇪🇸] CD Tenerife - Real Oviedo
-https://s6.zicotv.cc/cd_tenerife_real_oviedo/index.m3u8?token=8e8f6588424eb52e1bf26cd55bc8e53b553bdb35-472c629ca99aaa06dd50bfc75afd63c8-1797645840-
+https://s7.zicotv.cc/ad_merida_cd_extremadura/index.m3u8?token=5dda2684b6e11a0dca253ad81051278ee1328811-95ba569e0e84aca549e8d17b47988a35-1797658716-
+#EXTINF:-1 tvg-id="zicotv-63395" tvg-name="[DAZN 🇪🇸] AS Roma - Juventus" group-title="Fútbol",[DAZN 🇪🇸] AS Roma - Juventus
+https://s7.zicotv.cc/as_roma_juventus/index.m3u8?token=fd5bc22398e0bf98e90e4c811058d49709fbd8b2-ab4c3aeb25d7102925cffe13bd46cb20-1797658682-
+#EXTINF:-1 tvg-id="zicotv-63386" tvg-name="[DAZN 🇪🇸] Burgos CF - Girona FC" group-title="Fútbol",[DAZN 🇪🇸] Burgos CF - Girona FC
+https://s7.zicotv.cc/burgos_cf_girona_fc/index.m3u8?token=39a6f3d35da37a8184c3359522c8894ae9a08790-8fce46c205247ad3c9124b08874ee99a-1797658681-
+#EXTINF:-1 tvg-id="zicotv-64786" tvg-name="[DAZN 🇪🇸] Charleroi vs. Genk" group-title="Fútbol",[DAZN 🇪🇸] Charleroi vs. Genk
+https://s8.zicotv.cc/charleroi_vs_genk/index.m3u8?token=3383c884bd513867045d2cd17fc2ceac9770f1e3-4b4757d205694104c3ee5f070b150c4e-1797658683-
+#EXTINF:-1 tvg-id="zicotv-63390" tvg-name="[DAZN 🇪🇸] Cultural y Deportiva Leonesa - Real Avilés Industrial" group-title="Fútbol",[DAZN 🇪🇸] Cultural y Deportiva Leonesa - Real Avilés Industrial
+https://s7.zicotv.cc/cultural_y_deportiva_leonesa_real_aviles_industrial/index.m3u8?token=df41ffba07cb5731d4906f236b11e81d5a549641-4cbdfd866bab4fa435aca6ebe57c80b8-1797658681-
 #EXTINF:-1 tvg-id="zicotv-63994" tvg-name="[DAZN 🇪🇸] FC Andorra - Cádiz CF" group-title="Fútbol",[DAZN 🇪🇸] FC Andorra - Cádiz CF
-https://s7.zicotv.cc/fc_andorra_cadiz_cf/index.m3u8?token=0412d18ef072e8cc9d85387a8ac2d6585b368de3-d78a94eba769be2eab8cab0e7535cbcb-1797645842-
+https://s7.zicotv.cc/fc_andorra_cadiz_cf/index.m3u8?token=61bf1136ccb07f77c3a97fd859eb628ff634a73a-8b6c15af208f4108a9ab228ecb6dabd4-1797658716-
 #EXTINF:-1 tvg-id="zicotv-63988" tvg-name="[DAZN 🇪🇸] Genoa - Udinese" group-title="Fútbol",[DAZN 🇪🇸] Genoa - Udinese
-https://s7.zicotv.cc/genoa_udinese/index.m3u8?token=0b479115a0d0a6213b75fbadfd587f9765a54c9c-416ecb79e6fc316c0f3eb41d0fe48686-1797645842-
+https://s7.zicotv.cc/genoa_udinese/index.m3u8?token=a34bcbce27a599e39303234630bf5ce9b15b29f9-5bc3017baddc044ea987d5844b6732d3-1797658715-
 #EXTINF:-1 tvg-id="zicotv-63990" tvg-name="[DAZN 🇪🇸] Getafe CF - Levante UD" group-title="Fútbol",[DAZN 🇪🇸] Getafe CF - Levante UD
-https://s6.zicotv.cc/getafe_cf_levante_ud/index.m3u8?token=ab6f538607dea743ffe5accf970d40b3d7ecabbf-fedfa1bfade829c77437086a1186876a-1797645842-
-#EXTINF:-1 tvg-id="zicotv-63978" tvg-name="[DAZN 🇪🇸] Go Ahead Eagles - Ajax" group-title="Fútbol",[DAZN 🇪🇸] Go Ahead Eagles - Ajax
-https://s8.zicotv.cc/go_ahead_eagles_ajax/index.m3u8?token=76d55279930538e0fdb29801f8eb1237b091ae40-352e7c27d2c8627dc39ecb4affe379fb-1797645840-
+https://s8.zicotv.cc/getafe_cf_levante_ud/index.m3u8?token=461bd0f3b322f3dd10b9f0d1d6f0e25b5b2bc24e-2c9f468302559ab3a5d495fb0d099bb7-1797658716-
+#EXTINF:-1 tvg-id="zicotv-63382" tvg-name="[DAZN 🇪🇸] Liverpool - Tottenham" group-title="Fútbol",[DAZN 🇪🇸] Liverpool - Tottenham
+https://s6.zicotv.cc/liverpool_tottenham/index.m3u8?token=ccb6399d16a8841aa22f84bb84266c23526e9dc3-896363adb5a963ce7270543b1a91b3fb-1797658680-
+#EXTINF:-1 tvg-id="zicotv-63383" tvg-name="[DAZN 🇪🇸] RB Leipzig - Borussia Dortmund" group-title="Fútbol",[DAZN 🇪🇸] RB Leipzig - Borussia Dortmund
+https://s7.zicotv.cc/rb_leipzig_borussia_dortmund/index.m3u8?token=9f4e6793161dfad361341801b0a9d70a3c35a037-a5a75df5285414d3ee3e60d96722beb8-1797658681-
+#EXTINF:-1 tvg-id="zicotv-63388" tvg-name="[DAZN 🇪🇸] Real Sociedad B - Córdoba CF" group-title="Fútbol",[DAZN 🇪🇸] Real Sociedad B - Córdoba CF
+https://s6.zicotv.cc/real_sociedad_b_cordoba_cf/index.m3u8?token=8516f260416e08393657df1b67a86be3f4a79724-5eaa5ce270d49e0b3b457898420ae46e-1797658681-
 #EXTINF:-1 tvg-id="zicotv-63993" tvg-name="[DAZN 🇪🇸] Real Sporting - CD Leganés" group-title="Fútbol",[DAZN 🇪🇸] Real Sporting - CD Leganés
-https://s7.zicotv.cc/real_sporting_cd_leganes/index.m3u8?token=78b053c4ae50a8a1f9019f9a137a0291f54eab79-97856b6415a4dfc12557fdc09826efaf-1797645842-
-#EXTINF:-1 tvg-id="zicotv-63332" tvg-name="[DAZN 🇪🇸] UD Ibiza - Real Murcia CF" group-title="Fútbol",[DAZN 🇪🇸] UD Ibiza - Real Murcia CF
-https://s7.zicotv.cc/ud_ibiza_real_murcia_cf/index.m3u8?token=f0ef5d323b4c4cb927cf94dd190cf6a448803bb9-7c8b0139e760183dc3614c87818bfee1-1797645807-
-#EXTINF:-1 tvg-id="zicotv-63987" tvg-name="[DAZN 🇪🇸] Union Berlin - Hoffenheim" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/28/Ion_logo.svg" group-title="Fútbol",[DAZN 🇪🇸] Union Berlin - Hoffenheim
-https://s2.zicotv.cc/union_berlin_hoffenheim/index.m3u8?token=9ff48d9f8615bd98ffec9d4b23a53505825e889d-c0fd2ac100d57d8ab102da591a6d6ed2-1797645841-
+https://s6.zicotv.cc/real_sporting_cd_leganes/index.m3u8?token=5914d840a796730bcc21b3d495478b1274ebf45e-8a055bb628d5c44daffe6098d48738d6-1797658716-
+#EXTINF:-1 tvg-id="zicotv-64009" tvg-name="[DAZN 🇪🇸] Schalke 04 - Borussia Mönchengladbach" group-title="Fútbol",[DAZN 🇪🇸] Schalke 04 - Borussia Mönchengladbach
+https://s6.zicotv.cc/schalke_04_borussia_monchengladbach/index.m3u8?token=ace11b1031628cc6d028baf2fa08bc6e90e034da-fc0900484be73ec8e49155a8556d40a5-1797658719-
+#EXTINF:-1 tvg-id="zicotv-63397" tvg-name="[DAZN 🇪🇸] Sporting Charleroi - Genk" group-title="Fútbol",[DAZN 🇪🇸] Sporting Charleroi - Genk
+https://s2.zicotv.cc/sporting_charleroi_genk/index.m3u8?token=e2d3c06461520376e87598178444411afab2defd-9d69e2adf60e9c852f5aa01b1e505c9a-1797658683-
+#EXTINF:-1 tvg-id="zicotv-63399" tvg-name="[DAZN 🇪🇸] UD Almería - Real Valladolid" group-title="Fútbol",[DAZN 🇪🇸] UD Almería - Real Valladolid
+https://s8.zicotv.cc/ud_almeria_real_valladolid/index.m3u8?token=f1a1c174deab5c981b18ebc41d4190a3eaa337e9-ffb7c52a52c9a17580626076072d75dc-1797658683-
 #EXTINF:-1 tvg-id="zicotv-63995" tvg-name="[DAZN 🇪🇸] Union Saint-Gilloise - Club Brugge" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/28/Ion_logo.svg" group-title="Fútbol",[DAZN 🇪🇸] Union Saint-Gilloise - Club Brugge
-https://s8.zicotv.cc/union_saint_gilloise_club_brugge/index.m3u8?token=6a802a25c394cd5c116fc802639cbea205c74342-c65601d198619dcd3e68339a11b60b65-1797645842-
+https://s7.zicotv.cc/union_saint_gilloise_club_brugge/index.m3u8?token=f2daa96de90619677310ec1c9383ebe5ccd99d8a-1dd5add2bb5ad033636969ce9440d6ed-1797658716-
 #EXTINF:-1 tvg-id="zicotv-64808" tvg-name="[DAZN 🇪🇸] Union Saint-Gilloise vs. Club Brugge" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/28/Ion_logo.svg" group-title="Fútbol",[DAZN 🇪🇸] Union Saint-Gilloise vs. Club Brugge
-https://s7.zicotv.cc/union_saint_gilloise_vs_club_brugge/index.m3u8?token=aac406a308e13cd8da7e6b9f4841bef82a24b794-8d76c7b25c854dd8377432422bb2a509-1797645842-
+https://s7.zicotv.cc/union_saint_gilloise_vs_club_brugge/index.m3u8?token=7785b41fa50fa14401a9de0f272877d97d043c1a-3983574cb379f066707a99869bad7a3b-1797658716-
+#EXTINF:-1 tvg-id="zicotv-65005" tvg-name="[DAZN 🇺🇸] Charleroi vs. Genk" group-title="Fútbol",[DAZN 🇺🇸] Charleroi vs. Genk
+https://s7.zicotv.cc/daznde_charleroi_vs_genk/index.m3u8?token=63005f02c2ce0d86130c21241fb7756124b52710-372fc17d88c7e0904031ec98512fbd92-1797658683-
 #EXTINF:-1 tvg-id="zicotv-63772" tvg-name="[DAZN 🇺🇸] Union Saint-Gilloise vs. Club Brugge" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/28/Ion_logo.svg" group-title="Fútbol",[DAZN 🇺🇸] Union Saint-Gilloise vs. Club Brugge
-https://s8.zicotv.cc/daznde_union_saint_gilloise_vs_club_brugge/index.m3u8?token=433900e10979b5a969625be54932eef7a50b5905-4ef35197583354cdaa1632bc8bad9e24-1797645842-
-#EXTINF:-1 tvg-id="zicotv-64866" tvg-name="[RAVEN] DAZN EVENTOS 37" group-title="Fútbol",[RAVEN] DAZN EVENTOS 37
-https://s6.zicotv.cc/raven_dazn_eventos_37/index.m3u8?token=0b4218682f433be1d422f83ce372d728929e73da-c7f5f8e22dfc18ee999be44210df3086-1797645806-
-#EXTINF:-1 tvg-id="zicotv-64892" tvg-name="[RAVEN] DAZN EVENTOS 39" group-title="Fútbol",[RAVEN] DAZN EVENTOS 39
-https://s7.zicotv.cc/raven_dazn_eventos_39/index.m3u8?token=95cc333391ef97b05e016c092de71006b0737559-9a741225c2544aa48b7170c7706389ef-1797645807-
-#EXTINF:-1 tvg-id="zicotv-65050" tvg-name="[RAVEN] DAZN EVENTOS 42" group-title="Fútbol",[RAVEN] DAZN EVENTOS 42
-https://s6.zicotv.cc/raven_dazn_eventos_42/index.m3u8?token=e849a7d833a6a20631510c65029058bfa68af783-2ff9c8346c2f4157fbfa216a63075ad5-1797645807-
-#EXTINF:-1 tvg-id="zicotv-65051" tvg-name="[RAVEN] DAZN EVENTOS 43" group-title="Fútbol",[RAVEN] DAZN EVENTOS 43
-https://s6.zicotv.cc/raven_dazn_eventos_43/index.m3u8?token=6d3b230e9f894a0dd64104bcb2ab9c39ae36a811-dfc9e5260342dcb51f36c315be3b4670-1797645807-
-#EXTINF:-1 tvg-id="zicotv-65052" tvg-name="[RAVEN] DAZN EVENTOS 44" group-title="Fútbol",[RAVEN] DAZN EVENTOS 44
-https://s8.zicotv.cc/raven_dazn_eventos_44/index.m3u8?token=682b23d183755fc3c322836c70fe1f571eb6e8f6-409e8e8a29a80095f77f9d50f2f40fca-1797645807-
-#EXTINF:-1 tvg-id="zicotv-64865" tvg-name="[RAVEN] FEF TV Primera 2" group-title="Fútbol",[RAVEN] FEF TV Primera 2
-https://s8.zicotv.cc/raven_fef_tv_primera_2/index.m3u8?token=8753bac9b2b171666035dd7bd1788a92ec774a81-cef112e77b5d6b8bc08027a3c982e18a-1797645806-
-#EXTINF:-1 tvg-id="zicotv-64896" tvg-name="[RAVEN] FEF TV Primera 3" group-title="Fútbol",[RAVEN] FEF TV Primera 3
-https://s7.zicotv.cc/raven_fef_tv_primera_3/index.m3u8?token=244fa0038f8932d8194c0cf9c67f789217eeb890-90bebb2e6b6314a31e96a811b39f540c-1797645807-
+https://s8.zicotv.cc/daznde_union_saint_gilloise_vs_club_brugge/index.m3u8?token=8be8f4af3cf51dc685a117f114faac8f592ffd8d-87375e1a3c913bf9b27dbf5de5ca9c2d-1797658716-
+#EXTINF:-1 tvg-id="zicotv-65058" tvg-name="[RAVEN] DAZN EVENTOS 1" group-title="Fútbol",[RAVEN] DAZN EVENTOS 1
+https://s8.zicotv.cc/raven_dazn_eventos_1/index.m3u8?token=e8059976b496f992ea01fbf5efab42468121c3a1-2f151edd9cd024615d0600c1ee27cd10-1797658655-
+#EXTINF:-1 tvg-id="zicotv-65059" tvg-name="[RAVEN] DAZN EVENTOS 2" group-title="Fútbol",[RAVEN] DAZN EVENTOS 2
+https://s7.zicotv.cc/raven_dazn_eventos_2/index.m3u8?token=144c23abcabe4dcbc3bc46b986096ff4ab8d675f-83aab31472158b931c36eb796beb49a4-1797658655-
+#EXTINF:-1 tvg-id="zicotv-65060" tvg-name="[RAVEN] DAZN EVENTOS 3" group-title="Fútbol",[RAVEN] DAZN EVENTOS 3
+https://s8.zicotv.cc/raven_dazn_eventos_3/index.m3u8?token=7cb65b8009e61580d8402e88361d222f0b29ee91-14b1ad7840ac17d0b89a9b3a6ec21913-1797658655-
+#EXTINF:-1 tvg-id="zicotv-65064" tvg-name="[RAVEN] DAZN EVENTOS 4" group-title="Fútbol",[RAVEN] DAZN EVENTOS 4
+https://s6.zicotv.cc/raven_dazn_eventos_4/index.m3u8?token=6dabd90e60ee10b1a7f8950c7ef90e1a86972ff5-43049a9b775e7fc80c2eef4b9f591202-1797658656-
+#EXTINF:-1 tvg-id="zicotv-55009" tvg-name="beIN Sports USA" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/9/9b/BeIN-Sports-Logo.svg/2560px-BeIN-Sports-Logo.svg.png" group-title="Fútbol",beIN Sports USA
+https://s7.zicotv.cc/bein-sports-usa/index.m3u8?token=e13a172abcd27ad1a366fccb4a048867ca943e56-886f7f05d01093207de5ecac017695ba-1797658654-
 
 # -------- FÚTBOL AMERICANO --------
+#EXTINF:-1 tvg-id="zicotv-64372" tvg-name="ESPNEWS" tvg-logo="https://tse1.mm.bing.net/th?id=OIP.7kK2sLFkAgW4iZgTbZDfLwHaBB&pid=Api&P=0&w=300&h=300" group-title="Fútbol Americano",ESPNEWS
+https://s6.zicotv.cc/iptv_espnews_usa/index.m3u8?token=fe1e01b0b57937bd78f9181a9001346d2825474d-eb6b6fcd5db4169e47a6c2d39599eb08-1797658657-
+#EXTINF:-1 tvg-id="zicotv-63702" tvg-name="[DAZN 🇨🇦] Bengals @ Panthers" group-title="Fútbol Americano",[DAZN 🇨🇦] Bengals @ Panthers
+https://s2.zicotv.cc/danca_bengals_at_panthers/index.m3u8?token=7717c080ad5e525719cab03763973224e03c31ab-894a2b2637a9ae84f9a83191703fd5b7-1797658718-
+#EXTINF:-1 tvg-id="zicotv-63703" tvg-name="[DAZN 🇨🇦] Browns @ Giants" group-title="Fútbol Americano",[DAZN 🇨🇦] Browns @ Giants
+https://s6.zicotv.cc/danca_browns_at_giants/index.m3u8?token=8fb4e069d35ee296aee6c9ec9fbe405332bb5b4c-2418ff4daf5310988c5139f0ebfbc1d3-1797658717-
+#EXTINF:-1 tvg-id="zicotv-64935" tvg-name="[DAZN 🇨🇦] Browns @ Giants (en castellano)" group-title="Fútbol Americano",[DAZN 🇨🇦] Browns @ Giants (en castellano)
+https://s6.zicotv.cc/danca_browns_at_giants_en_castellano/index.m3u8?token=aefb24b89091f8cba66d4aa56b852ef6116ceecb-da418ade84df7e8d2b730086fb5fe9cc-1797658717-
+#EXTINF:-1 tvg-id="zicotv-63705" tvg-name="[DAZN 🇨🇦] Colts @ Titans" group-title="Fútbol Americano",[DAZN 🇨🇦] Colts @ Titans
+https://s6.zicotv.cc/danca_colts_at_titans/index.m3u8?token=4a26c80007c6d29c2f45a7b097ba7a5b2f7ddea6-06964b0c27930e263070fc76b23cc422-1797658717-
 #EXTINF:-1 tvg-id="zicotv-63707" tvg-name="[DAZN 🇨🇦] Dolphins @ Packers" group-title="Fútbol Americano",[DAZN 🇨🇦] Dolphins @ Packers
-https://s7.zicotv.cc/danca_dolphins_at_packers/index.m3u8?token=41c7a78fee4cdded9a8a8f9db2ecbe96f9faf930-b34b569dade745a57c820977468be3be-1797645843-
-
-# -------- FÚTBOL SALA --------
-#EXTINF:-1 tvg-id="zicotv-64893" tvg-name="[RAVEN] DAZN EVENTOS 38" group-title="Fútbol Sala",[RAVEN] DAZN EVENTOS 38
-https://s7.zicotv.cc/raven_dazn_eventos_38/index.m3u8?token=f1ecc2093ff91c54570fb460321d8b99b1e0ea52-8634e640df2cd02467c8b29c2662ad58-1797645807-
+https://s7.zicotv.cc/danca_dolphins_at_packers/index.m3u8?token=58ae314cdf24f4e861715c5dc0b93487602934f8-0841762da1394f31fa8d7b589d0fd1e9-1797658717-
+#EXTINF:-1 tvg-id="zicotv-63706" tvg-name="[DAZN 🇨🇦] Falcons @ Commanders" group-title="Fútbol Americano",[DAZN 🇨🇦] Falcons @ Commanders
+https://s8.zicotv.cc/danca_falcons_at_commanders/index.m3u8?token=0456af98bdb2721dc951b4309834302940af5844-9ff42f95b3741972772a4f4455ef06d6-1797658718-
+#EXTINF:-1 tvg-id="zicotv-63704" tvg-name="[DAZN 🇨🇦] Jaguars @ Texans" group-title="Fútbol Americano",[DAZN 🇨🇦] Jaguars @ Texans
+https://s7.zicotv.cc/danca_jaguars_at_texans/index.m3u8?token=96be7c34fca7bd4e51f7a3084556e338d44b4f68-c8bad71f5947c97f2a50612faa0f4144-1797658718-
+#EXTINF:-1 tvg-id="zicotv-64936" tvg-name="[DAZN 🇨🇦] Jaguars @ Texans (en castellano)" group-title="Fútbol Americano",[DAZN 🇨🇦] Jaguars @ Texans (en castellano)
+https://s6.zicotv.cc/danca_jaguars_at_texans_en_castellano/index.m3u8?token=2ce5f56ddd7d4fd3aca48c2bfbf01bfe41615fd1-9209555c2bf0136cadd46b9acf631f77-1797658718-
+#EXTINF:-1 tvg-id="zicotv-63701" tvg-name="[DAZN 🇨🇦] Ravens @ Steelers" group-title="Fútbol Americano",[DAZN 🇨🇦] Ravens @ Steelers
+https://s6.zicotv.cc/danca_ravens_at_steelers/index.m3u8?token=0b50787cdb2f76f56b5a9cca29c8436ec419a271-236abe149478c23bf50f3b816dde796b-1797658718-
+#EXTINF:-1 tvg-id="zicotv-63708" tvg-name="[DAZN 🇨🇦] Saints @ Buccaneers" group-title="Fútbol Americano",[DAZN 🇨🇦] Saints @ Buccaneers
+https://s6.zicotv.cc/danca_saints_at_buccaneers/index.m3u8?token=83e43526a832c8a7eb61ecc0447b8011f7ac6c73-ae416e251729ec3b91a3c2c77fd3b1ad-1797658718-
+#EXTINF:-1 tvg-id="zicotv-63997" tvg-name="[DAZN 🇪🇸] Bengals @ Panthers" group-title="Fútbol Americano",[DAZN 🇪🇸] Bengals @ Panthers
+https://s2.zicotv.cc/bengals_at_panthers/index.m3u8?token=52947c21d9a31a72e81dbd7313963c1724d38c20-859d5cfa68b3adb2c3f32e9435492fa6-1797658718-
+#EXTINF:-1 tvg-id="zicotv-63998" tvg-name="[DAZN 🇪🇸] Browns @ Giants" group-title="Fútbol Americano",[DAZN 🇪🇸] Browns @ Giants
+https://s7.zicotv.cc/browns_at_giants/index.m3u8?token=96d3aa87a41f5f67799ec8c24109f496dc413d53-27fd54799b68b8dd96e82659a999845f-1797658717-
+#EXTINF:-1 tvg-id="zicotv-64005" tvg-name="[DAZN 🇪🇸] Browns @ Giants (en castellano)" group-title="Fútbol Americano",[DAZN 🇪🇸] Browns @ Giants (en castellano)
+https://s7.zicotv.cc/browns_at_giants_en_castellano/index.m3u8?token=a6b990b73889f063617e5840239bd5e87c656f94-79e02e680892c2d9aecfe74de37275b5-1797658717-
+#EXTINF:-1 tvg-id="zicotv-64000" tvg-name="[DAZN 🇪🇸] Colts @ Titans" group-title="Fútbol Americano",[DAZN 🇪🇸] Colts @ Titans
+https://s8.zicotv.cc/colts_at_titans/index.m3u8?token=f209e54a31f29b959333d0c7bf5b456359a03866-b3b68c64a0864372a17006738dc7a4f7-1797658717-
+#EXTINF:-1 tvg-id="zicotv-64002" tvg-name="[DAZN 🇪🇸] Dolphins @ Packers" group-title="Fútbol Americano",[DAZN 🇪🇸] Dolphins @ Packers
+https://s6.zicotv.cc/dolphins_at_packers/index.m3u8?token=1e276ffb0fc9a5e995aa6a5b7956c59c458055ef-ab606a1b9ae37a00a5523032d863f5e2-1797658717-
+#EXTINF:-1 tvg-id="zicotv-64001" tvg-name="[DAZN 🇪🇸] Falcons @ Commanders" group-title="Fútbol Americano",[DAZN 🇪🇸] Falcons @ Commanders
+https://s6.zicotv.cc/falcons_at_commanders/index.m3u8?token=d11d741c463c902ac338837b57933a22417b7675-f073ac1c78923e0c6e2cb575cdac6d25-1797658718-
+#EXTINF:-1 tvg-id="zicotv-63996" tvg-name="[DAZN 🇪🇸] Jaguars @ Texans" group-title="Fútbol Americano",[DAZN 🇪🇸] Jaguars @ Texans
+https://s6.zicotv.cc/jaguars_at_texans/index.m3u8?token=a6580f7d290e0a2d15367ff8c9696daba55c1476-d248dca4f412c4ac1c90b3e0d8db304e-1797658718-
+#EXTINF:-1 tvg-id="zicotv-64004" tvg-name="[DAZN 🇪🇸] Jaguars @ Texans (en castellano)" group-title="Fútbol Americano",[DAZN 🇪🇸] Jaguars @ Texans (en castellano)
+https://s6.zicotv.cc/jaguars_at_texans_en_castellano/index.m3u8?token=f3ec38dec03bd57fe2ef3141ede2fb9e89055188-0d7d08ed48ee3247ffc199f620cee6ef-1797658718-
+#EXTINF:-1 tvg-id="zicotv-63999" tvg-name="[DAZN 🇪🇸] Ravens @ Steelers" group-title="Fútbol Americano",[DAZN 🇪🇸] Ravens @ Steelers
+https://s6.zicotv.cc/ravens_at_steelers/index.m3u8?token=769a310945b3c29fde8e50ac18cbe1617b45b109-f48ace4bd32d4b8ac3f11ed4cd624c04-1797658718-
+#EXTINF:-1 tvg-id="zicotv-64003" tvg-name="[DAZN 🇪🇸] Saints @ Buccaneers" group-title="Fútbol Americano",[DAZN 🇪🇸] Saints @ Buccaneers
+https://s7.zicotv.cc/saints_at_buccaneers/index.m3u8?token=0077a13203654eab08b7ee0217f6353045326187-f4c50ee0eb014f796d0818967d86f87e-1797658718-
 
 # -------- GENERAL --------
 #EXTINF:-1 tvg-id="zicotv-28" tvg-name="Movistar Plus+" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/0/07/Movistar_Plus%2B_2023_logo.svg/512px-Movistar_Plus%2B_2023_logo.svg.png" group-title="General",Movistar Plus+
-https://s6.zicotv.cc/m-plus/index.m3u8?token=d534663de745d610d824b240694483ca10856200-d6ddc970dca02762737b69efa71ad5c2-1797645804-
+https://s6.zicotv.cc/m-plus/index.m3u8?token=d396274e6fecf234a3e2c23435aa701b4527006d-3ba023d95f0142e9ea9a8a765056e0ee-1797658653-
 
 # -------- HOCKEY HIELO --------
-#EXTINF:-1 tvg-id="zicotv-64876" tvg-name="ESPN+" tvg-logo="https://tse2.mm.bing.net/th?id=OIP.MiekxPfGMLvOFb4LBwtERwHaD6&pid=Api&P=0&w=300&h=300" group-title="Hockey Hielo",ESPN+
-https://s8.zicotv.cc/iptv_nhl_401892956/index.m3u8?token=19969d6e2d91455d819e8fdc523b9ac467064f58-3f1395b1740909343747682186edc7f7-1797645808-
 #EXTINF:-1 tvg-id="zicotv-64875" tvg-name="ESPN+" tvg-logo="https://tse2.mm.bing.net/th?id=OIP.MiekxPfGMLvOFb4LBwtERwHaD6&pid=Api&P=0&w=300&h=300" group-title="Hockey Hielo",ESPN+
-https://s6.zicotv.cc/iptv_nhl_401892955/index.m3u8?token=f4927a23951915ee30fd4426cb9490c1911bce50-1c5095619421ac2b38a816740bcea46b-1797645808-
+https://s7.zicotv.cc/iptv_nhl_401892955/index.m3u8?token=be649ab0d86c8a5af4c05d87405df520885efd3b-b048f74a2b24f73c4053df9151b0206e-1797658655-
 #EXTINF:-1 tvg-id="zicotv-64877" tvg-name="ESPN+" tvg-logo="https://tse2.mm.bing.net/th?id=OIP.MiekxPfGMLvOFb4LBwtERwHaD6&pid=Api&P=0&w=300&h=300" group-title="Hockey Hielo",ESPN+
-https://s6.zicotv.cc/iptv_nhl_401892957/index.m3u8?token=b0fa625459423dc5b3b923374637912eecd60904-0f0662567a6ea194ece3f493a3f2cc0c-1797645808-
+https://s7.zicotv.cc/iptv_nhl_401892957/index.m3u8?token=683378dec31d8ab0113249a2fd9bb55f5324d57e-d3ed2a7acffae6d41a3edcd79cc71975-1797658655-
+#EXTINF:-1 tvg-id="zicotv-64876" tvg-name="ESPN+" tvg-logo="https://tse2.mm.bing.net/th?id=OIP.MiekxPfGMLvOFb4LBwtERwHaD6&pid=Api&P=0&w=300&h=300" group-title="Hockey Hielo",ESPN+
+https://s6.zicotv.cc/iptv_nhl_401892956/index.m3u8?token=541e37fde6d8e3737e3f9a09ca9b572abce5ab58-9478c10e2aa67e6cf3fbf1f43e19d800-1797658655-
 #EXTINF:-1 tvg-id="zicotv-64881" tvg-name="ESPN+" tvg-logo="https://tse2.mm.bing.net/th?id=OIP.MiekxPfGMLvOFb4LBwtERwHaD6&pid=Api&P=0&w=300&h=300" group-title="Hockey Hielo",ESPN+
-https://s8.zicotv.cc/iptv_nhl_401892954/index.m3u8?token=ab98e74c59dc5fd17cd072a2c7ee9104ad995bbc-2cbbe031ba3c17d455dc45062aa5a6c8-1797645808-
+https://s7.zicotv.cc/iptv_nhl_401892954/index.m3u8?token=5c8b4b48ddb1294dec019046403a1e6239b03443-9d5ab3fafa7ee28c6de9c9b27e463108-1797658656-
 #EXTINF:-1 tvg-id="zicotv-64888" tvg-name="ESPN+" tvg-logo="https://tse2.mm.bing.net/th?id=OIP.MiekxPfGMLvOFb4LBwtERwHaD6&pid=Api&P=0&w=300&h=300" group-title="Hockey Hielo",ESPN+
-https://s7.zicotv.cc/iptv_nhl_401892958/index.m3u8?token=ddaa637b982f67344518e650b660991beb338cf1-69ac983030975ff462809e5529688fd9-1797645808-
-#EXTINF:-1 tvg-id="zicotv-64890" tvg-name="ESPN+" tvg-logo="https://tse2.mm.bing.net/th?id=OIP.MiekxPfGMLvOFb4LBwtERwHaD6&pid=Api&P=0&w=300&h=300" group-title="Hockey Hielo",ESPN+
-https://s7.zicotv.cc/iptv_nhl_401892959/index.m3u8?token=90a8134114a2ddd4ab1f83f3b12f5db8dbb6c1bc-ee96b03e405daac0b0e4134afba37958-1797645809-
+https://s8.zicotv.cc/iptv_nhl_401892958/index.m3u8?token=b36877eb1851ae5959f696389c286b86fba8513f-b2047c0c2eb85201c4d43b79215bffdb-1797658656-
 #EXTINF:-1 tvg-id="zicotv-64891" tvg-name="ESPN+" tvg-logo="https://tse2.mm.bing.net/th?id=OIP.MiekxPfGMLvOFb4LBwtERwHaD6&pid=Api&P=0&w=300&h=300" group-title="Hockey Hielo",ESPN+
-https://s6.zicotv.cc/iptv_nhl_401892960/index.m3u8?token=39c674d6d7d24187d6ba8c3537e6b5f3bb8b7e99-810d712b87060e3da69518f2599adc53-1797645809-
+https://s6.zicotv.cc/iptv_nhl_401892960/index.m3u8?token=51d4127480bc5f62ee263ce8ccd7b2e592f5148a-03568c9dd9f3641f284f573c6f2b680e-1797658657-
+#EXTINF:-1 tvg-id="zicotv-64890" tvg-name="ESPN+" tvg-logo="https://tse2.mm.bing.net/th?id=OIP.MiekxPfGMLvOFb4LBwtERwHaD6&pid=Api&P=0&w=300&h=300" group-title="Hockey Hielo",ESPN+
+https://s6.zicotv.cc/iptv_nhl_401892959/index.m3u8?token=4c2a1ecf762e1f0a0b2024dca2a4d4845365445a-bf1bfecab6166d18cda91a114e3a8d4c-1797658657-
+#EXTINF:-1 tvg-id="zicotv-64406" tvg-name="NBC Sports Philadelphia" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/0/01/NBC_Sports_Philadelphia.png" group-title="Hockey Hielo",NBC Sports Philadelphia
+https://s8.zicotv.cc/iptv_nbc_sports_philly/index.m3u8?token=02fb252e93ccda4e69cde8da898c60f83263c10f-c5471152e3208315d40c1b6b060b046e-1797658718-
 #EXTINF:-1 tvg-id="zicotv-64408" tvg-name="NHL Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/NHL_Network_2012.svg/2560px-NHL_Network_2012.svg.png" group-title="Hockey Hielo",NHL Network
-https://s6.zicotv.cc/iptv_nhlnetwork_usa/index.m3u8?token=416ac57ed9b53ff806503c77793b12b65c0f04c9-8ca707ad9f706a276c0b47e68443d940-1797645805-
+https://s2.zicotv.cc/iptv_nhlnetwork_usa/index.m3u8?token=b8246042b8c0f9f8f2f742e18c8e3138d7a07229-15bcdbd18ff1e53a5af5d4362dc17c94-1797658654-
 
 # -------- MOTOR --------
 #EXTINF:-1 tvg-id="zicotv-11" tvg-name="DAZN F1 Spain" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/1/1a/DAZN_F1_logo.png/512px-DAZN_F1_logo.png" group-title="Motor",DAZN F1 Spain
-https://s6.zicotv.cc/dazn-f1/index.m3u8?token=e9d32eec82cd5bdeaea6fe9795a4a3dae0e74729-ce73224f42609848247b41f5a65730fc-1797645804-
+https://s6.zicotv.cc/dazn-f1/index.m3u8?token=b90187d046624696ab06e7783e3e2938052bcca4-90e1a103942cdd83a290a1c550abfb34-1797658652-
 
 # -------- RUGBY --------
+#EXTINF:-1 tvg-id="zicotv-64438" tvg-name="Sky Sport 1 NZ" tvg-logo="https://upload.wikimedia.org/wikipedia/en/c/c1/Sky_Sport_NZ_2019.svg" group-title="Rugby",Sky Sport 1 NZ
+https://s7.zicotv.cc/iptv_skysport1_nz/index.m3u8?token=05b0d2fa0060e445497ae1675922f87533fd75d3-c33e58e3dbf99aa03c4280ec00781cf3-1797658681-
 #EXTINF:-1 tvg-id="zicotv-64439" tvg-name="Sky Sport 2 NZ" tvg-logo="https://r2.thesportsdb.com/images/media/channel/logo/ilzqfu1642606956.png" group-title="Rugby",Sky Sport 2 NZ
-https://s7.zicotv.cc/iptv_skysport2_nz/index.m3u8?token=f2c8e3f3119ce4eeb837f10d11c5d187246e8851-d7354db32ea0efe5a5493510cf2825cc-1797645806-
+https://s6.zicotv.cc/iptv_skysport2_nz/index.m3u8?token=47bfa3a0d60fb381785a6f2f667f749eefc42bbd-91b7add32752ef95aecb40f07f0aaf31-1797658654-
