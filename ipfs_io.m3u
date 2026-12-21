@@ -1,7 +1,11 @@
 #EXTM3U
-# IPFS Acestream Channels - 2026-12-21 08:49:21
-# Total Channels: 21
-# Generated: 2026-12-21T08:30:04Z
+# IPFS Acestream Channels - 2026-12-21 18:54:13
+# Total Channels: 26
+# Generated: 2026-12-21T18:30:05Z
+
+# -------- BALONCESTO --------
+#EXTINF:-1 tvg-id="DAZN Baloncesto" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2025/12/dazn-baloncesto-movistar-plus.png" group-title="BALONCESTO",DAZN Baloncesto 1080p *
+http://127.0.0.1:6878/ace/getstream?id=0aebb24ca675189761f41f7b53a8fc02a0c5bdde
 
 # -------- DAZN --------
 #EXTINF:-1 tvg-id="DAZN 1 HD" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DAZN",DAZN 1 720p *
@@ -10,17 +14,28 @@ http://127.0.0.1:6878/ace/getstream?id=c0937096c6fed5b4b85bc25d1f1349b1c82295ed
 #EXTINF:-1 tvg-id="DAZN 1 HD" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DAZN",DAZN 1 720p **
 http://127.0.0.1:6878/ace/getstream?id=132687edeb841ae5bb15955be2e2c210c6e7d6e6
 
-# -------- FORMULA 1 --------
-#EXTINF:-1 tvg-id="DAZN F1 HD" tvg-logo="https://i.ibb.co/2Ndmtbp/f1.png" group-title="FORMULA 1",DAZN F1 720p **
-http://127.0.0.1:6878/ace/getstream?id=072e56a63c23448aceb980d7fdf50250b2d4a8ad
+#EXTINF:-1 tvg-id="DAZN 1 HD" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DAZN",DAZN 1 1080p **
+http://127.0.0.1:6878/ace/getstream?id=b1a7a812a1640307edb27f275e6b7c5a92568fc2
+
+#EXTINF:-1 tvg-id="DAZN 2 HD" tvg-logo="https://i.ibb.co/Kz0GXSX/dazn2.png" group-title="DAZN",DAZN 2 720p **
+http://127.0.0.1:6878/ace/getstream?id=6e904462be06833545511759daeea780cac0e162
+
+#EXTINF:-1 tvg-id="DAZN 2 HD" tvg-logo="https://i.ibb.co/Kz0GXSX/dazn2.png" group-title="DAZN",DAZN 2 1080p *
+http://127.0.0.1:6878/ace/getstream?id=9a7b56dbb2552601c57db8c7c5e31fd10a399275
+
+#EXTINF:-1 tvg-id="DAZN 2 HD" tvg-logo="https://i.ibb.co/Kz0GXSX/dazn2.png" group-title="DAZN",DAZN 2 1080p **
+http://127.0.0.1:6878/ace/getstream?id=bb2d66e9e35c23e2b0d5e5eec1c9b3ede4296bdc
+
+#EXTINF:-1 tvg-id="DAZN 3 HD" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DAZN",DAZN 3 1080p *
+http://127.0.0.1:6878/ace/getstream?id=2f2454fb1f0c70807683d6c6dc28d766a4f1f2ea
+
+#EXTINF:-1 tvg-id="DAZN 3 HD" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DAZN",DAZN 3 1080p **
+http://127.0.0.1:6878/ace/getstream?id=d5e95b6c9ca37d3691a06c845b77d4f2e8b78b67
+
+#EXTINF:-1 tvg-id="DAZN 4 HD" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DAZN",DAZN 4 1080p *
+http://127.0.0.1:6878/ace/getstream?id=84d4a97e05e2bd5885eb9b0bc07aa95e8f4f079d
 
 # -------- LA LIGA --------
-#EXTINF:-1 tvg-id="DAZN LaLiga HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/dazn-laliga-es.png" group-title="LA LIGA",DAZN LaLiga 720p *
-http://127.0.0.1:6878/ace/getstream?id=645dc3b0e135e5e0a354d81f7f6faaf32561700b
-
-#EXTINF:-1 tvg-id="DAZN LaLiga HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/dazn-laliga-es.png" group-title="LA LIGA",DAZN LaLiga 720p **
-http://127.0.0.1:6878/ace/getstream?id=6bdb9b7e3dd3a9a1e53ab962ac681db6219c54a8
-
 #EXTINF:-1 tvg-id="DAZN LaLiga HD" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/spain/dazn-laliga-es.png" group-title="LA LIGA",DAZN LaLiga 1080p *
 http://127.0.0.1:6878/ace/getstream?id=3bfecb2b7552ad6956bf9f2e489d7dbb58f149af
 
@@ -40,15 +55,12 @@ http://127.0.0.1:6878/ace/getstream?id=7f64c3b4a2ac7368f7733225f489f88541a36be1
 #EXTINF:-1 tvg-id="M+ Liga de Campeones HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 1080p **
 http://127.0.0.1:6878/ace/getstream?id=1fd4a3eb4f466ff7d75553cb717953f89a7660f4
 
-#EXTINF:-1 tvg-id="M+ Liga de Campeones 3 HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones%203.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 3 1080p **
-http://127.0.0.1:6878/ace/getstream?id=566f4209de034ae4ba9b4c16118612fc99585f87
-
 # -------- MOVISTAR DEPORTES --------
 #EXTINF:-1 tvg-id="M+ Vamos HD" tvg-logo="https://i.ibb.co/gWMRpFB/vamos.png" group-title="MOVISTAR DEPORTES",M+ Vamos 720p *
 http://127.0.0.1:6878/ace/getstream?id=d1a9a189464dcfe3db3677444e4992397d90dd91
 
 #EXTINF:-1 tvg-id="M+ Vamos HD" tvg-logo="https://i.ibb.co/gWMRpFB/vamos.png" group-title="MOVISTAR DEPORTES",M+ Vamos 720p **
-http://127.0.0.1:6878/ace/getstream?id=83be55056a1f325ecd6a83e3e088e5872bae2fa0
+http://127.0.0.1:6878/ace/getstream?id=c36eac6256ebdf95bc43fa6f9fba41fc0b37a9db
 
 #EXTINF:-1 tvg-id="M+ Vamos HD" tvg-logo="https://i.ibb.co/gWMRpFB/vamos.png" group-title="MOVISTAR DEPORTES",M+ Vamos 1080p *
 http://127.0.0.1:6878/ace/getstream?id=fa27fd3ba40af20d48b85f1c822a5c9f7dbdc7d7
@@ -58,6 +70,9 @@ http://127.0.0.1:6878/ace/getstream?id=266cd93a10004f8ed2e3d47c1008eb91d62b8d74
 
 #EXTINF:-1 tvg-id="M+ Vamos 2" tvg-logo="https://i.ibb.co/gWMRpFB/vamos.png" group-title="MOVISTAR DEPORTES",M+ VAMOS 2 1080p **
 http://127.0.0.1:6878/ace/getstream?id=e87883933b3398a5b38de69fd2ca86ab2522bb9e
+
+#EXTINF:-1 tvg-id="M+ Vamos 2" tvg-logo="https://i.ibb.co/gWMRpFB/vamos.png" group-title="MOVISTAR DEPORTES",M+ VAMOS 2 1080p **
+http://127.0.0.1:6878/ace/getstream?id=12f872ccf8d6d1e824fe010c3677084bd813e53a
 
 #EXTINF:-1 tvg-id="M+ Vamos 3" tvg-logo="https://i.ibb.co/gWMRpFB/vamos.png" group-title="MOVISTAR DEPORTES",M+ VAMOS 3 720p *
 http://127.0.0.1:6878/ace/getstream?id=3b9aa94815ac84a43dc3d613ed7b897e6fa25028
