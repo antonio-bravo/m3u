@@ -1,12 +1,9 @@
 #EXTM3U
-# IPFS Acestream Channels - 2026-12-22 08:49:29
-# Total Channels: 60
-# Generated: 2026-12-22T08:30:08Z
+# IPFS Acestream Channels - 2026-12-22 16:42:23
+# Total Channels: 56
+# Generated: 2026-12-22T16:30:07Z
 
 # -------- BALONCESTO --------
-#EXTINF:-1 tvg-id="DAZN Baloncesto" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2025/12/dazn-baloncesto-movistar-plus.png" group-title="BALONCESTO",DAZN Baloncesto 1080p **
-http://127.0.0.1:6878/ace/getstream?id=dc1c6e5e0a7d3e54eabb0fd6eae4ceb52a14b176
-
 #EXTINF:-1 tvg-id="DAZN Baloncesto 2" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2025/12/dazn-baloncesto-movistar-plus.png" group-title="BALONCESTO",DAZN Baloncesto 2 720p *
 http://127.0.0.1:6878/ace/getstream?id=93524b3f52055763a311b2683632bb48bf1cdd65
 
@@ -17,10 +14,10 @@ http://127.0.0.1:6878/ace/getstream?id=2acb4ae850f2726370bd35aaa376af3c07842ae7
 http://127.0.0.1:6878/ace/getstream?id=e02c30c1dc3d5f95efd87042c563227e7340a981
 
 #EXTINF:-1 tvg-id="DAZN Baloncesto 3" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2025/12/dazn-baloncesto-movistar-plus.png" group-title="BALONCESTO",DAZN Baloncesto 3 720p *
-http://127.0.0.1:6878/ace/getstream?id=07660d9f2e89f29b61cdf48310b0c3ae6e6be734
+http://127.0.0.1:6878/ace/getstream?id=a8e0be22fe3d0bdd10747fae4ad24022c1efd46a
 
 #EXTINF:-1 tvg-id="DAZN Baloncesto 3" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2025/12/dazn-baloncesto-movistar-plus.png" group-title="BALONCESTO",DAZN Baloncesto 3 720p *
-http://127.0.0.1:6878/ace/getstream?id=a8e0be22fe3d0bdd10747fae4ad24022c1efd46a
+http://127.0.0.1:6878/ace/getstream?id=07660d9f2e89f29b61cdf48310b0c3ae6e6be734
 
 #EXTINF:-1 tvg-id="DAZN Baloncesto 3" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2025/12/dazn-baloncesto-movistar-plus.png" group-title="BALONCESTO",DAZN Baloncesto 3 1080p **
 http://127.0.0.1:6878/ace/getstream?id=4ec6b90ce1d7a7277cb7477100793096145db57f
@@ -37,9 +34,6 @@ http://127.0.0.1:6878/ace/getstream?id=5df103dc969a9395a27d9cfc8366fcbd85fc063c
 #EXTINF:-1 tvg-id="" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2026/04/baloncesto-movistar-plus-canales.jpg" group-title="BALONCESTO",M+ Baloncesto 3 1080p *
 http://127.0.0.1:6878/ace/getstream?id=d3ef29903f8ec9e5c8b8d20243646be19f233089
 
-#EXTINF:-1 tvg-id="" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2026/04/baloncesto-movistar-plus-canales.jpg" group-title="BALONCESTO",M+ Baloncesto 3 1080p **
-http://127.0.0.1:6878/ace/getstream?id=7054dc430d2e8cc13f2d4a726c744f9b68cd7d3a
-
 #EXTINF:-1 tvg-id="" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2026/04/baloncesto-movistar-plus-canales.jpg" group-title="BALONCESTO",M+ Baloncesto 5 1080p *
 http://127.0.0.1:6878/ace/getstream?id=48bce686e397a14f85fccd4429f235743500a112
 
@@ -53,9 +47,6 @@ http://127.0.0.1:6878/ace/getstream?id=b5ad2382607f00ab8a1bae0b85062d35de31224b
 # -------- DAZN --------
 #EXTINF:-1 tvg-id="DAZN 1 HD" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DAZN",DAZN 1 720p *
 http://127.0.0.1:6878/ace/getstream?id=c0937096c6fed5b4b85bc25d1f1349b1c82295ed
-
-#EXTINF:-1 tvg-id="DAZN 1 HD" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DAZN",DAZN 1 720p **
-http://127.0.0.1:6878/ace/getstream?id=132687edeb841ae5bb15955be2e2c210c6e7d6e6
 
 #EXTINF:-1 tvg-id="DAZN 2 HD" tvg-logo="https://i.ibb.co/Kz0GXSX/dazn2.png" group-title="DAZN",DAZN 2 720p **
 http://127.0.0.1:6878/ace/getstream?id=6e904462be06833545511759daeea780cac0e162
@@ -81,9 +72,6 @@ http://127.0.0.1:6878/ace/getstream?id=63445be23a833f339df283006e1a92ecb0c30190
 
 #EXTINF:-1 tvg-id="" tvg-logo="" group-title="DEPORTES",Popular TV Murcia **
 http://127.0.0.1:6878/ace/getstream?id=d1200d1a1d1b6703bfa21c483b7ab7d96bbd7cc1
-
-#EXTINF:-1 tvg-id="Teledeporte" tvg-logo="https://img2.rtve.es/n/15966755" group-title="DEPORTES",Teledeporte 720p *
-http://127.0.0.1:6878/ace/getstream?id=68910a2b808f9b56e61f13775eff07c4fb448aa8
 
 #EXTINF:-1 tvg-id="Teledeporte" tvg-logo="https://img2.rtve.es/n/15966755" group-title="DEPORTES",Teledeporte 720p **
 http://127.0.0.1:6878/ace/getstream?id=8fd6284178a3dd5bd21a71a9f4df35b72642b2ce
