@@ -1,71 +1,287 @@
 <?xml version='1.0' encoding='utf-8'?>
 <events>
   <event>
-    <datetime>2026-12-23 11:00</datetime>
-    <league>Supercopa de Arabia Saudita</league>
-    <teams>Al Nassr vs Al Kholood</teams>
+    <datetime>2026-12-24 19:00</datetime>
+    <league>NBA</league>
+    <teams>Detroit Pistons vs Atlanta Hawks</teams>
     <channels>
       <channel>
-        <channel_name>Capo Deportes</channel_name>
+        <channel_name>Canal 10 (HD)</channel_name>
         <channel_id>1-1</channel_id>
-        <url>https://pirlotv.la/capo-deportes-2.php</url>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMTAucGhw</url>
       </channel>
       <channel>
-        <channel_name>Canal 1</channel_name>
+        <channel_name>Canal 11 (HD)</channel_name>
         <channel_id>1-2</channel_id>
-        <url>https://pirlotv.la/eventos.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMS5waHA=</url>
-      </channel>
-      <channel>
-        <channel_name>Canal 2 (HD)</channel_name>
-        <channel_id>1-3</channel_id>
-        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMi5waHA=</url>
-      </channel>
-      <channel>
-        <channel_name>Canal 3 (HD)</channel_name>
-        <channel_id>1-4</channel_id>
-        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMy5waHA=</url>
-      </channel>
-      <channel>
-        <channel_name>Canal 4 (HD)</channel_name>
-        <channel_id>1-5</channel_id>
-        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsNC5waHA=</url>
-      </channel>
-      <channel>
-        <channel_name>Canal 5 (HD)</channel_name>
-        <channel_id>1-6</channel_id>
-        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsNS5waHA=</url>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMTEucGhw</url>
       </channel>
     </channels>
   </event>
   <event>
-    <datetime>2026-12-23 13:00</datetime>
-    <league>Grecia Super League</league>
-    <teams>Olympiacos vs AEK Athens</teams>
+    <datetime>2026-12-24 19:00</datetime>
+    <league>NBA</league>
+    <teams>Charlotte Hornets vs Orlando Magic</teams>
     <channels>
       <channel>
-        <channel_name>Capo Deportes</channel_name>
+        <channel_name>Canal 12 (HD)</channel_name>
         <channel_id>2-1</channel_id>
-        <url>https://pirlotv.la/capo-deportes.php</url>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMTIucGhw</url>
       </channel>
       <channel>
-        <channel_name>Canal 6</channel_name>
+        <channel_name>Canal 13 (HD)</channel_name>
         <channel_id>2-2</channel_id>
-        <url>https://pirlotv.la/eventos.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsNi5waHA=</url>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMTMucGhw</url>
+      </channel>
+    </channels>
+  </event>
+  <event>
+    <datetime>2026-12-24 19:00</datetime>
+    <league>NBA</league>
+    <teams>Cleveland Cavaliers vs Washington Wizards</teams>
+    <channels>
+      <channel>
+        <channel_name>Canal 14 (HD)</channel_name>
+        <channel_id>3-1</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMTQucGhw</url>
       </channel>
       <channel>
-        <channel_name>Canal 7 (HD)</channel_name>
-        <channel_id>2-3</channel_id>
-        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsNy5waHA=</url>
+        <channel_name>Canal 15 (HD)</channel_name>
+        <channel_id>3-2</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMTUucGhw</url>
+      </channel>
+    </channels>
+  </event>
+  <event>
+    <datetime>2026-12-24 19:30</datetime>
+    <league>NBA</league>
+    <teams>Houston Rockets vs Philadelphia 76ers</teams>
+    <channels>
+      <channel>
+        <channel_name>Capo Deportes 2</channel_name>
+        <channel_id>4-1</channel_id>
+        <url>https://pirlotv.la/capo-deportes-2.php</url>
       </channel>
       <channel>
-        <channel_name>Canal 8 (HD)</channel_name>
-        <channel_id>2-4</channel_id>
-        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsOC5waHA=</url>
+        <channel_name>Canal 16</channel_name>
+        <channel_id>4-2</channel_id>
+        <url>https://pirlotv.la/eventos.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMTYucGhw</url>
       </channel>
       <channel>
-        <channel_name>Canal 9 (HD)</channel_name>
-        <channel_id>2-5</channel_id>
-        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsOS5waHA=</url>
+        <channel_name>Canal 17 (HD)</channel_name>
+        <channel_id>4-3</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMTcucGhw</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 18 (HD)</channel_name>
+        <channel_id>4-4</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMTgucGhw</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 19 (HD)</channel_name>
+        <channel_id>4-5</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMTkucGhw</url>
+      </channel>
+    </channels>
+  </event>
+  <event>
+    <datetime>2026-12-24 19:30</datetime>
+    <league>NBA</league>
+    <teams>Portland Trail Blazers vs Boston Celtics</teams>
+    <channels>
+      <channel>
+        <channel_name>Canal 20 (HD)</channel_name>
+        <channel_id>5-1</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMjAucGhw</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 21 (HD)</channel_name>
+        <channel_id>5-2</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMjEucGhw</url>
+      </channel>
+    </channels>
+  </event>
+  <event>
+    <datetime>2026-12-24 19:30</datetime>
+    <league>NBA</league>
+    <teams>San Antonio Spurs vs Brooklyn Nets</teams>
+    <channels>
+      <channel>
+        <channel_name>Canal 22 (HD)</channel_name>
+        <channel_id>6-1</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMjIucGhw</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 23 (HD)</channel_name>
+        <channel_id>6-2</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMjMucGhw</url>
+      </channel>
+    </channels>
+  </event>
+  <event>
+    <datetime>2026-12-24 19:30</datetime>
+    <league>NBA</league>
+    <teams>Chicago Bulls vs Miami Heat</teams>
+    <channels>
+      <channel>
+        <channel_name>Canal 24 (HD)</channel_name>
+        <channel_id>7-1</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMjQucGhw</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 25 (HD)</channel_name>
+        <channel_id>7-2</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMjUucGhw</url>
+      </channel>
+    </channels>
+  </event>
+  <event>
+    <datetime>2026-12-24 19:30</datetime>
+    <league>NBA</league>
+    <teams>Utah Jazz vs New York Knicks</teams>
+    <channels>
+      <channel>
+        <channel_name>Canal 26 (HD)</channel_name>
+        <channel_id>8-1</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMjYucGhw</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 27 (HD)</channel_name>
+        <channel_id>8-2</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMjcucGhw</url>
+      </channel>
+    </channels>
+  </event>
+  <event>
+    <datetime>2026-12-24 20:00</datetime>
+    <league>NBA</league>
+    <teams>Toronto Raptors vs Memphis Grizzlies</teams>
+    <channels>
+      <channel>
+        <channel_name>Canal 28 (HD)</channel_name>
+        <channel_id>9-1</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMjgucGhw</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 29 (HD)</channel_name>
+        <channel_id>9-2</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMjkucGhw</url>
+      </channel>
+    </channels>
+  </event>
+  <event>
+    <datetime>2026-12-24 20:00</datetime>
+    <league>NBA</league>
+    <teams>Minnesota Timberwolves vs Milwaukee Bucks</teams>
+    <channels>
+      <channel>
+        <channel_name>Canal 30 (HD)</channel_name>
+        <channel_id>10-1</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMzAucGhw</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 31 (HD)</channel_name>
+        <channel_id>10-2</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMzEucGhw</url>
+      </channel>
+    </channels>
+  </event>
+  <event>
+    <datetime>2026-12-24 20:00</datetime>
+    <league>NBA</league>
+    <teams>Oklahoma City Thunder vs New Orleans Pelicans</teams>
+    <channels>
+      <channel>
+        <channel_name>Canal 32 (HD)</channel_name>
+        <channel_id>11-1</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMzIucGhw</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 33 (HD)</channel_name>
+        <channel_id>11-2</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMzMucGhw</url>
+      </channel>
+    </channels>
+  </event>
+  <event>
+    <datetime>2026-12-24 21:00</datetime>
+    <league>NBA</league>
+    <teams>Indiana Pacers vs Phoenix Suns</teams>
+    <channels>
+      <channel>
+        <channel_name>Canal 34 (HD)</channel_name>
+        <channel_id>12-1</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMzQucGhw</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 35 (HD)</channel_name>
+        <channel_id>12-2</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMzUucGhw</url>
+      </channel>
+    </channels>
+  </event>
+  <event>
+    <datetime>2026-12-24 22:00</datetime>
+    <league>NBA</league>
+    <teams>Denver Nuggets vs Los Ángeles Lakers</teams>
+    <channels>
+      <channel>
+        <channel_name>Capo Deportes 2</channel_name>
+        <channel_id>13-1</channel_id>
+        <url>https://pirlotv.la/capo-deportes-2.php</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 36</channel_name>
+        <channel_id>13-2</channel_id>
+        <url>https://pirlotv.la/eventos.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMzYucGhw</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 37 (HD)</channel_name>
+        <channel_id>13-3</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMzcucGhw</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 38 (HD)</channel_name>
+        <channel_id>13-4</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMzgucGhw</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 39 (HD)</channel_name>
+        <channel_id>13-5</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMzkucGhw</url>
+      </channel>
+    </channels>
+  </event>
+  <event>
+    <datetime>2026-12-24 22:00</datetime>
+    <league>NBA</league>
+    <teams>Dallas Mavericks vs Sacramento Kings</teams>
+    <channels>
+      <channel>
+        <channel_name>Canal 40 (HD)</channel_name>
+        <channel_id>14-1</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsNDAucGhw</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 41 (HD)</channel_name>
+        <channel_id>14-2</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsNDEucGhw</url>
+      </channel>
+    </channels>
+  </event>
+  <event>
+    <datetime>2026-12-24 22:30</datetime>
+    <league>NBA</league>
+    <teams>Golden State Warriors vs Los Ángeles Clippers</teams>
+    <channels>
+      <channel>
+        <channel_name>Canal 42 (HD)</channel_name>
+        <channel_id>15-1</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsNDIucGhw</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 43 (HD)</channel_name>
+        <channel_id>15-2</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsNDMucGhw</url>
       </channel>
     </channels>
   </event>
