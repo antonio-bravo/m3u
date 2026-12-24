@@ -1,6 +1,10 @@
-2026-12-23 23:33:11,349 [INFO] Semillas descubiertas dinamicamente (6): ['https://www.fctv33go.rest', 'https://www.fctv33hd.host', 'https://www.fctv33hd.club', 'http://rbtv77.com', 'http://superabbit77.com', 'https://superabbit77.com']
-2026-12-23 23:33:11,869 [INFO] SITE_BASE resuelto dinamicamente (score 3) desde semilla 'https://www.fctv33hd.host': https://www.fctv33go.rest
-2026-12-23 23:33:12,307 [INFO] Plantilla de ruta de partidos descubierta dinamicamente desde JS: '/football/:leagueLink([^/]+)-match-:matchId/:teamLink([^/]+)-:matchDateMMYYYY([^/]+)/:tabType.html'
-2026-12-23 23:33:12,307 [INFO] DATA_HOSTS extraidos dinamicamente desde JS (2): ['https://apis-data10.tcpwe138stya.ru', 'https://apis-data-defra10.tcpwe138stya.ru']
-2026-12-23 23:33:13,028 [INFO] OK https://apis-data10.tcpwe138stya.ru: 71 partidos recibidos
-2026-12-23 23:33:13,030 [INFO] Generado lista_rbtv_futbol.m3u con 71 partidos de futbol (SITE_BASE: https://www.fctv33go.rest)
+2026-12-24 03:44:18,903 [INFO] Semillas descubiertas dinamicamente (6): ['https://www.fctv33go.rest', 'https://www.fctv33hd.host', 'https://www.fctv33hd.club', 'http://rbtv77.com', 'http://superabbit77.com', 'https://superabbit77.com']
+2026-12-24 03:44:19,170 [WARNING] Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError("HTTPConnection(host='superabbit77.com', port=80): Failed to resolve 'superabbit77.com' ([Errno -5] No address associated with hostname)")': /
+2026-12-24 03:44:19,170 [WARNING] Retrying (Retry(total=1, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError("HTTPSConnection(host='superabbit77.com', port=443): Failed to resolve 'superabbit77.com' ([Errno -5] No address associated with hostname)")': /
+2026-12-24 03:44:20,046 [WARNING] Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError("HTTPConnection(host='superabbit77.com', port=80): Failed to resolve 'superabbit77.com' ([Errno -5] No address associated with hostname)")': /
+2026-12-24 03:44:20,046 [WARNING] Retrying (Retry(total=0, connect=None, read=None, redirect=None, status=None)) after connection broken by 'NameResolutionError("HTTPSConnection(host='superabbit77.com', port=443): Failed to resolve 'superabbit77.com' ([Errno -5] No address associated with hostname)")': /
+2026-12-24 03:44:20,299 [INFO] SITE_BASE resuelto dinamicamente (score 3) desde semilla 'https://www.fctv33go.rest': https://www.fctv33go.beer
+2026-12-24 03:44:20,608 [INFO] Plantilla de ruta de partidos descubierta dinamicamente desde JS: '/football/:leagueLink([^/]+)-match-:matchId/:teamLink([^/]+)-:matchDateMMYYYY([^/]+)/:tabType.html'
+2026-12-24 03:44:20,608 [INFO] DATA_HOSTS extraidos dinamicamente desde JS (2): ['https://apis-data10.tcpwe138stya.ru', 'https://apis-data-defra10.tcpwe138stya.ru']
+2026-12-24 03:44:21,346 [INFO] OK https://apis-data10.tcpwe138stya.ru: 46 partidos recibidos
+2026-12-24 03:44:21,347 [INFO] Generado lista_rbtv_futbol.m3u con 46 partidos de futbol (SITE_BASE: https://www.fctv33go.beer)
