@@ -1,9 +1,9 @@
 <?xml version='1.0' encoding='utf-8'?>
 <events>
   <event>
-    <datetime>2026-12-25 14:30</datetime>
-    <league>Fútbol Americano Universitario</league>
-    <teams>Wyoming vs Tulane</teams>
+    <datetime>2026-12-25 12:00</datetime>
+    <league>NBA</league>
+    <teams>New York Knicks vs San Antonio Spurs</teams>
     <channels>
       <channel>
         <channel_name>Capo Deportes</channel_name>
@@ -25,59 +25,224 @@
         <channel_id>1-4</channel_id>
         <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMy5waHA=</url>
       </channel>
+      <channel>
+        <channel_name>Canal 4 (HD)</channel_name>
+        <channel_id>1-5</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsNC5waHA=</url>
+      </channel>
     </channels>
   </event>
   <event>
-    <datetime>2026-12-25 19:00</datetime>
-    <league>Fútbol Americano Universitario</league>
-    <teams>San Diego State vs UNLV</teams>
+    <datetime>2026-12-25 13:00</datetime>
+    <league>NFL</league>
+    <teams>Chicago Bears vs Green Bay Packers</teams>
+    <channels>
+      <channel>
+        <channel_name>Capo Deportes 2</channel_name>
+        <channel_id>2-1</channel_id>
+        <url>https://pirlotv.la/capo-deportes-2.php</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 5</channel_name>
+        <channel_id>2-2</channel_id>
+        <url>https://pirlotv.la/eventos.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsNS5waHA=</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 6 (HD)</channel_name>
+        <channel_id>2-3</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsNi5waHA=</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 7 (HD)</channel_name>
+        <channel_id>2-4</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsNy5waHA=</url>
+      </channel>
+    </channels>
+  </event>
+  <event>
+    <datetime>2026-12-25 14:30</datetime>
+    <league>NBA</league>
+    <teams>Boston Celtics vs Miami Heat</teams>
     <channels>
       <channel>
         <channel_name>Capo Deportes</channel_name>
-        <channel_id>2-1</channel_id>
+        <channel_id>3-1</channel_id>
         <url>https://pirlotv.la/capo-deportes.php</url>
       </channel>
       <channel>
-        <channel_name>Canal 4</channel_name>
-        <channel_id>2-2</channel_id>
-        <url>https://pirlotv.la/eventos.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsNC5waHA=</url>
+        <channel_name>Canal 8</channel_name>
+        <channel_id>3-2</channel_id>
+        <url>https://pirlotv.la/eventos.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsOC5waHA=</url>
       </channel>
       <channel>
-        <channel_name>Canal 5 (HD)</channel_name>
-        <channel_id>2-3</channel_id>
-        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsNS5waHA=</url>
+        <channel_name>Canal 9 (HD)</channel_name>
+        <channel_id>3-3</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsOS5waHA=</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 10 (HD)</channel_name>
+        <channel_id>3-4</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMTAucGhw</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 11 (HD)</channel_name>
+        <channel_id>3-5</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMTEucGhw</url>
+      </channel>
+    </channels>
+  </event>
+  <event>
+    <datetime>2026-12-25 16:30</datetime>
+    <league>NFL</league>
+    <teams>Denver Broncos vs Buffalo Bills</teams>
+    <channels>
+      <channel>
+        <channel_name>Capo Deportes 2</channel_name>
+        <channel_id>4-1</channel_id>
+        <url>https://pirlotv.la/capo-deportes-2.php</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 12</channel_name>
+        <channel_id>4-2</channel_id>
+        <url>https://pirlotv.la/eventos.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMTIucGhw</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 13 (HD)</channel_name>
+        <channel_id>4-3</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMTMucGhw</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 14 (HD)</channel_name>
+        <channel_id>4-4</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMTQucGhw</url>
+      </channel>
+    </channels>
+  </event>
+  <event>
+    <datetime>2026-12-25 17:00</datetime>
+    <league>NBA</league>
+    <teams>Los Ángeles Lakers vs Philadelphia 76ers</teams>
+    <channels>
+      <channel>
+        <channel_name>Capo Deportes</channel_name>
+        <channel_id>5-1</channel_id>
+        <url>https://pirlotv.la/capo-deportes.php</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 15</channel_name>
+        <channel_id>5-2</channel_id>
+        <url>https://pirlotv.la/eventos.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMTUucGhw</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 16 (HD)</channel_name>
+        <channel_id>5-3</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMTYucGhw</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 17 (HD)</channel_name>
+        <channel_id>5-4</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMTcucGhw</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 18 (HD)</channel_name>
+        <channel_id>5-5</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMTgucGhw</url>
+      </channel>
+    </channels>
+  </event>
+  <event>
+    <datetime>2026-12-25 20:00</datetime>
+    <league>NBA</league>
+    <teams>Minnesota Timberwolves vs Oklahoma City Thunder</teams>
+    <channels>
+      <channel>
+        <channel_name>Capo Deportes</channel_name>
+        <channel_id>6-1</channel_id>
+        <url>https://pirlotv.la/capo-deportes.php</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 19</channel_name>
+        <channel_id>6-2</channel_id>
+        <url>https://pirlotv.la/eventos.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMTkucGhw</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 20 (HD)</channel_name>
+        <channel_id>6-3</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMjAucGhw</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 21 (HD)</channel_name>
+        <channel_id>6-4</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMjEucGhw</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 22 (HD)</channel_name>
+        <channel_id>6-5</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMjIucGhw</url>
       </channel>
     </channels>
   </event>
   <event>
     <datetime>2026-12-25 20:15</datetime>
     <league>NFL</league>
-    <teams>Philadelphia Eagles vs Houston Texans</teams>
+    <teams>Seattle Seahawks vs Los Ángeles Rams</teams>
     <channels>
       <channel>
         <channel_name>Capo Deportes 2</channel_name>
-        <channel_id>3-1</channel_id>
+        <channel_id>7-1</channel_id>
         <url>https://pirlotv.la/capo-deportes-2.php</url>
       </channel>
       <channel>
-        <channel_name>Canal 6</channel_name>
-        <channel_id>3-2</channel_id>
-        <url>https://pirlotv.la/eventos.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsNi5waHA=</url>
+        <channel_name>Canal 23</channel_name>
+        <channel_id>7-2</channel_id>
+        <url>https://pirlotv.la/eventos.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMjMucGhw</url>
       </channel>
       <channel>
-        <channel_name>Canal 7 (HD)</channel_name>
-        <channel_id>3-3</channel_id>
-        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsNy5waHA=</url>
+        <channel_name>Canal 24 (HD)</channel_name>
+        <channel_id>7-3</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMjQucGhw</url>
       </channel>
       <channel>
-        <channel_name>Canal 8 (HD)</channel_name>
-        <channel_id>3-4</channel_id>
-        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsOC5waHA=</url>
+        <channel_name>Canal 25 (HD)</channel_name>
+        <channel_id>7-4</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMjUucGhw</url>
       </channel>
       <channel>
-        <channel_name>Canal 9 (HD)</channel_name>
-        <channel_id>3-5</channel_id>
-        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsOS5waHA=</url>
+        <channel_name>Canal 26 (HD)</channel_name>
+        <channel_id>7-5</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMjYucGhw</url>
+      </channel>
+    </channels>
+  </event>
+  <event>
+    <datetime>2026-12-25 22:30</datetime>
+    <league>NBA</league>
+    <teams>Golden State Warriors de Denver Nuggets</teams>
+    <channels>
+      <channel>
+        <channel_name>Capo Deportes</channel_name>
+        <channel_id>8-1</channel_id>
+        <url>https://pirlotv.la/capo-deportes.php</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 27</channel_name>
+        <channel_id>8-2</channel_id>
+        <url>https://pirlotv.la/eventos.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMjcucGhw</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 28 (HD)</channel_name>
+        <channel_id>8-3</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMjgucGhw</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 29 (HD)</channel_name>
+        <channel_id>8-4</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMjkucGhw</url>
+      </channel>
+      <channel>
+        <channel_name>Canal 30 (HD)</channel_name>
+        <channel_id>8-5</channel_id>
+        <url>https://pirlotv.la/eventoshd.php?r=aHR0cHM6Ly9wbGF5Y2Quc2JzL2NhbmFsMzAucGhw</url>
       </channel>
     </channels>
   </event>
