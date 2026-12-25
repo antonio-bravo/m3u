@@ -1,9 +1,9 @@
-2026-12-24 23:25:47,905 [INFO] 🚀 Iniciando extracción de Arena4Viewer...
-2026-12-24 23:25:47,905 [INFO] 📡 Probando servidor: https://www.arena4viewer.in
-2026-12-24 23:25:48,232 [ERROR] ❌ Error conectando a https://www.arena4viewer.in: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))
-2026-12-24 23:25:48,232 [INFO] 📡 Probando servidor: https://www.arena4viewer.pl
-2026-12-24 23:25:48,644 [ERROR] ❌ Error conectando a https://www.arena4viewer.pl: HTTPSConnectionPool(host='www.arena4viewer.pl', port=443): Max retries exceeded with url: /misguia2.php (Caused by NameResolutionError("HTTPSConnection(host='www.arena4viewer.pl', port=443): Failed to resolve 'www.arena4viewer.pl' ([Errno -2] Name or service not known)"))
-2026-12-24 23:25:48,644 [INFO] 📡 Probando servidor: https://www.arena4viewer.co.in
-2026-12-24 23:25:50,384 [INFO] ✅ ¡Éxito! Encontrados 143 canales en https://www.arena4viewer.co.in
-2026-12-24 23:25:50,384 [INFO] ✨ Archivo 'arena4viewer.m3u' generado correctamente.
-2026-12-24 23:25:50,384 [INFO] 📺 Rango de canales: 1 al 163
+2026-12-25 05:49:20,844 [INFO] 🚀 Iniciando extracción de Arena4Viewer...
+2026-12-25 05:49:20,844 [INFO] 📡 Probando servidor: https://www.arena4viewer.in
+2026-12-25 05:49:21,196 [ERROR] ❌ Error conectando a https://www.arena4viewer.in: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))
+2026-12-25 05:49:21,196 [INFO] 📡 Probando servidor: https://www.arena4viewer.pl
+2026-12-25 05:49:21,692 [ERROR] ❌ Error conectando a https://www.arena4viewer.pl: HTTPSConnectionPool(host='www.arena4viewer.pl', port=443): Max retries exceeded with url: /misguia2.php (Caused by NameResolutionError("HTTPSConnection(host='www.arena4viewer.pl', port=443): Failed to resolve 'www.arena4viewer.pl' ([Errno -2] Name or service not known)"))
+2026-12-25 05:49:21,693 [INFO] 📡 Probando servidor: https://www.arena4viewer.co.in
+2026-12-25 05:49:23,524 [INFO] ✅ ¡Éxito! Encontrados 143 canales en https://www.arena4viewer.co.in
+2026-12-25 05:49:23,524 [INFO] ✨ Archivo 'arena4viewer.m3u' generado correctamente.
+2026-12-25 05:49:23,524 [INFO] 📺 Rango de canales: 1 al 163
