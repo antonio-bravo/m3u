@@ -1,7 +1,7 @@
 #EXTM3U
-# IPFS Acestream Channels - 2026-12-26 02:57:21
-# Total Channels: 15
-# Generated: 2026-12-26T02:30:04Z
+# IPFS Acestream Channels - 2026-12-26 09:50:24
+# Total Channels: 13
+# Generated: 2026-12-26T09:30:03Z
 
 # -------- BALONCESTO --------
 #EXTINF:-1 tvg-id="DAZN Baloncesto" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2025/12/dazn-baloncesto-movistar-plus.png" group-title="BALONCESTO",DAZN Baloncesto 1080p *
@@ -9,9 +9,6 @@ http://127.0.0.1:6878/ace/getstream?id=22943e7a224103e65392c36866f1a82376c81345
 
 #EXTINF:-1 tvg-id="DAZN Baloncesto" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2025/12/dazn-baloncesto-movistar-plus.png" group-title="BALONCESTO",DAZN Baloncesto 1080p **
 http://127.0.0.1:6878/ace/getstream?id=0d3b8b72a2f977a96a12844f37f77813c156b89c
-
-#EXTINF:-1 tvg-id="DAZN Baloncesto" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2025/12/dazn-baloncesto-movistar-plus.png" group-title="BALONCESTO",DAZN Baloncesto 1080p **
-http://127.0.0.1:6878/ace/getstream?id=4018e52a863fd3156e78dc20df71e216cb6f247e
 
 #EXTINF:-1 tvg-id="DAZN Baloncesto 2" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2025/12/dazn-baloncesto-movistar-plus.png" group-title="BALONCESTO",DAZN Baloncesto 2 720p *
 http://127.0.0.1:6878/ace/getstream?id=93524b3f52055763a311b2683632bb48bf1cdd65
@@ -50,7 +47,4 @@ http://127.0.0.1:6878/ace/getstream?id=d1a9a189464dcfe3db3677444e4992397d90dd91
 
 #EXTINF:-1 tvg-id="M+ Vamos HD" tvg-logo="https://i.ibb.co/gWMRpFB/vamos.png" group-title="MOVISTAR DEPORTES",M+ Vamos 1080p *
 http://127.0.0.1:6878/ace/getstream?id=fa27fd3ba40af20d48b85f1c822a5c9f7dbdc7d7
-
-#EXTINF:-1 tvg-id="M+ Vamos HD" tvg-logo="https://i.ibb.co/gWMRpFB/vamos.png" group-title="MOVISTAR DEPORTES",M+ Vamos 1080p **
-http://127.0.0.1:6878/ace/getstream?id=266cd93a10004f8ed2e3d47c1008eb91d62b8d74
 
