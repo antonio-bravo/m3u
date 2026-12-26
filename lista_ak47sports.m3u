@@ -7,6 +7,13 @@
 #KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"{"keys"":"[{"kty":"oct","k":"mgn4bloy1uiy_94gckiha","kid":"ob0wln7tnxcon7ae0jkrzw"}],"type":"temporary"}"}}}
 https://live-d-01-icc-we.akamaized.net/variant/v1blackout/vcg-01-d/DASH_DASH/Live/channel(vcg-01-ch-hd-07)/hdntl=exp=1797865476~acl=*%2fchannel(vcg-01-ch-hd-07)%2f*~id=2ac03f6e-df86-481e-a05f-ec1015c944ac~data=hdntl,QjtJTg%3d%3d~hmac=3a354b56a503b58168d7e901af0fec227bfdd3a57bc687c11695348ee64d81f7/manifest.mpd?vcfilter=e8a2a594-095b-4d70-abb3-08f7b26a0fb4&
 
+#EXTINF:-1 tvg-name="ESPN 2 - ESPN SPORTS2+ FHD" tvg-logo="https://i.ibb.co/xtv7tk7j/images-2.jpg" group-title="AK47Sports - Sports HD",ESPN 2 - ESPN SPORTS2+ FHD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|731a161cdc4d5bf700c2e1fb13ec20ff:bdd7d36590f448c9874e439937a14a56
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"731a161cdc4d5bf700c2e1fb13ec20ff":"bdd7d36590f448c9874e439937a14a56"}}}
+https://vi-cache02.atnicdn.com/live/edsche/viya_espn2_hd/dash/viya_espn2_hd.mpd
+
 #EXTINF:-1 tvg-name="ESPN - ESPN SPORTS+ FHD" tvg-logo="https://i.ibb.co/xtv7tk7j/images-2.jpg" group-title="AK47Sports - Sports HD",ESPN - ESPN SPORTS+ FHD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -96,13 +103,6 @@ https://vi-cache01.atnicdn.com/live/edsche/viya_trutv_hd/dash/viya_trutv_hd.mpd
 
 #EXTINF:-1 tvg-name="ESPN - GEP" tvg-logo="https://i.ibb.co/xtv7tk7j/images-2.jpg" group-title="AK47Sports - Sports HD",ESPN - GEP
 https://spchown.bondsplive.site/437778/logosp.webp?&e=.m3u8
-
-#EXTINF:-1 tvg-name="ESPN 2 - ESPN SPORTS2+ FHD" tvg-logo="https://i.ibb.co/xtv7tk7j/images-2.jpg" group-title="AK47Sports - Sports HD",ESPN 2 - ESPN SPORTS2+ FHD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|731a161cdc4d5bf700c2e1fb13ec20ff:bdd7d36590f448c9874e439937a14a56
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"731a161cdc4d5bf700c2e1fb13ec20ff":"bdd7d36590f448c9874e439937a14a56"}}}
-https://vi-cache02.atnicdn.com/live/edsche/viya_espn2_hd/dash/viya_espn2_hd.mpd
 
 #EXTINF:-1 tvg-name="starzplay sports 1" tvg-logo="https://raw.github.com/ALMehdaly/picon/TV/STARZPLAYSPORTS1.png" group-title="AK47Sports - StarzPlay ©",starzplay sports 1
 #KODIPROP:inputstream=inputstream.adaptive
@@ -2578,47 +2578,19 @@ https://absucn2yeiuaaaaya6gwkqye6jcza.ta.bia-cf.live.pv-cdn.net/gru-nitro/live/c
 #KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"0ad4080cdff8c60b1233b22087f0b340":"285f129c5eca01dd08a5d5a14ad801c8"}}}
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ssdefyhkkr/out/v1/cf01290cb7f64525bdf861580a016ca8/cenc.mpd
 
-#EXTINF:-1 tvg-name="Premiere 1 - PREMIERER1 FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRckB0lJHsLOPvF7-Qu46NHrDpMp6oMTnPYkw&usqp=CAU" group-title="AK47Sports - CANAIS DO BRASIL",Premiere 1 - PREMIERER1 FHD
+#EXTINF:-1 tvg-name="Sportv BR 2 - SPORTV2 BR+ FHD" tvg-logo="https://i.ibb.co/HNg7LDh/reduced-20240201-160930.jpg" group-title="AK47Sports - CANAIS DO BRASIL",Sportv BR 2 - SPORTV2 BR+ FHD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|56b79c1782b30e6b6fc973b0e8fd4104:fa38aaa865a57eda7c77444697ba8ed3
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"56b79c1782b30e6b6fc973b0e8fd4104":"fa38aaa865a57eda7c77444697ba8ed3"}}}
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/nelfyucw9a/out/v1/6ffb2c365ad14f88b154591beb43d1f6/cenc.mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|9009b7189e3e68cc09d17811f2beb55a:dd3f96a94c909da48ff40c92aabf8cf3
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"9009b7189e3e68cc09d17811f2beb55a":"dd3f96a94c909da48ff40c92aabf8cf3"}}}
+https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/4yiko4it8k/out/v1/b77dd424c745443aba2f3f88d418f797/cenc-sd.mpd
 
-#EXTINF:-1 tvg-name="Sportv BR 3 - SPORTV3 BR+ FHD" tvg-logo="https://i.ibb.co/HNg7LDh/reduced-20240201-160930.jpg" group-title="AK47Sports - CANAIS DO BRASIL",Sportv BR 3 - SPORTV3 BR+ FHD
+#EXTINF:-1 tvg-name="Sportv BR 2 - SporTV 2" tvg-logo="https://i.ibb.co/HNg7LDh/reduced-20240201-160930.jpg" group-title="AK47Sports - CANAIS DO BRASIL",Sportv BR 2 - SporTV 2
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|902e5ec0e3d05e665daa32fc23f4f59e:7b2322a273843921a43e2c61dac7cae3
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"902e5ec0e3d05e665daa32fc23f4f59e":"7b2322a273843921a43e2c61dac7cae3"}}}
-https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/6otiglnptp/out/v1/add7499679b0422cb6791f7701f95ecc/cenc.mpd
-
-#EXTINF:-1 tvg-name="Premiere 7 - PREMIERER7 FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRckB0lJHsLOPvF7-Qu46NHrDpMp6oMTnPYkw&usqp=CAU" group-title="AK47Sports - CANAIS DO BRASIL",Premiere 7 - PREMIERER7 FHD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|9ee352aac7ed8ee1cb42cfdf322b1cb0:053d635fc90e175881bef26cd29f371e
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"9ee352aac7ed8ee1cb42cfdf322b1cb0":"053d635fc90e175881bef26cd29f371e"}}}
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash-sd/enc/kqftwsvdgz/out/v1/9f866bc326d241aa9d470c52654a7bf9/cenc-sd.mpd
-
-#EXTINF:-1 tvg-name="Premiere 7 - Premiere 7" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRckB0lJHsLOPvF7-Qu46NHrDpMp6oMTnPYkw&usqp=CAU" group-title="AK47Sports - CANAIS DO BRASIL",Premiere 7 - Premiere 7
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|9ee352aac7ed8ee1cb42cfdf322b1cb0:053d635fc90e175881bef26cd29f371e
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"9ee352aac7ed8ee1cb42cfdf322b1cb0":"053d635fc90e175881bef26cd29f371e"}}}
-https://a151aivottlinear-a.akamaihd.net/OTTB/sin-nitro/live/dash/enc/kqftwsvdgz/out/v1/9f866bc326d241aa9d470c52654a7bf9/cenc-sd.mpd
-
-#EXTINF:-1 tvg-name="Premiere 4 - PREMIERER4 FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRckB0lJHsLOPvF7-Qu46NHrDpMp6oMTnPYkw&usqp=CAU" group-title="AK47Sports - CANAIS DO BRASIL",Premiere 4 - PREMIERER4 FHD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|e23365c2ad97870c871712b73f0d6195:58709c714320bb862dbd07270df81c94
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"e23365c2ad97870c871712b73f0d6195":"58709c714320bb862dbd07270df81c94"}}}
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tirjor64kh/out/v1/fd2ed9916d994f09a3bd62b64141b9cb/cenc.mpd
-
-#EXTINF:-1 tvg-name="Premiere 4 - Premiere FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRckB0lJHsLOPvF7-Qu46NHrDpMp6oMTnPYkw&usqp=CAU" group-title="AK47Sports - CANAIS DO BRASIL",Premiere 4 - Premiere FHD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|e23365c2ad97870c871712b73f0d6195:58709c714320bb862dbd07270df81c94
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"e23365c2ad97870c871712b73f0d6195":"58709c714320bb862dbd07270df81c94"}}}
-https://a151aivottlinear-a.akamaihd.net/OTTB/sin-nitro/live/dash/enc/tirjor64kh/out/v1/fd2ed9916d994f09a3bd62b64141b9cb/cenc.mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|9009b7189e3e68cc09d17811f2beb55a:dd3f96a94c909da48ff40c92aabf8cf3
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"9009b7189e3e68cc09d17811f2beb55a":"dd3f96a94c909da48ff40c92aabf8cf3"}}}
+https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash-sd/enc/4yiko4it8k/out/v1/b77dd424c745443aba2f3f88d418f797/cenc-sd.mpd
 
 #EXTINF:-1 tvg-name="Premiere 3 - PREMIERER3 FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRckB0lJHsLOPvF7-Qu46NHrDpMp6oMTnPYkw&usqp=CAU" group-title="AK47Sports - CANAIS DO BRASIL",Premiere 3 - PREMIERER3 FHD
 #KODIPROP:inputstream=inputstream.adaptive
@@ -2634,19 +2606,33 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/6onrfniyry/out/v1
 #KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"d23f7433798a652a7d4f6791d9e1036c":"4942eebd598b5727c5cc484cc62b52e8"}}}
 https://a151aivottlinear-a.akamaihd.net/OTTB/sin-nitro/live/dash/enc/6onrfniyry/out/v1/f23069c61dbf4e00890a40b705a84079/cenc.mpd
 
-#EXTINF:-1 tvg-name="Premiere 6 - PREMIERER6 FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRckB0lJHsLOPvF7-Qu46NHrDpMp6oMTnPYkw&usqp=CAU" group-title="AK47Sports - CANAIS DO BRASIL",Premiere 6 - PREMIERER6 FHD
+#EXTINF:-1 tvg-name="Premiere 1 - PREMIERER1 FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRckB0lJHsLOPvF7-Qu46NHrDpMp6oMTnPYkw&usqp=CAU" group-title="AK47Sports - CANAIS DO BRASIL",Premiere 1 - PREMIERER1 FHD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|561baa89676c89c1d047e1852ba01c09:a8c157826dfdf1299a329b77e2ab6a1a
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"561baa89676c89c1d047e1852ba01c09":"a8c157826dfdf1299a329b77e2ab6a1a"}}}
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash-sd/enc/k1mql3yg4r/out/v1/898067f362a5444bbe42d7568430ca14/cenc-sd.mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|56b79c1782b30e6b6fc973b0e8fd4104:fa38aaa865a57eda7c77444697ba8ed3
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"56b79c1782b30e6b6fc973b0e8fd4104":"fa38aaa865a57eda7c77444697ba8ed3"}}}
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/nelfyucw9a/out/v1/6ffb2c365ad14f88b154591beb43d1f6/cenc.mpd
 
-#EXTINF:-1 tvg-name="Premiere 6 - Premiere FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRckB0lJHsLOPvF7-Qu46NHrDpMp6oMTnPYkw&usqp=CAU" group-title="AK47Sports - CANAIS DO BRASIL",Premiere 6 - Premiere FHD
+#EXTINF:-1 tvg-name="Premiere 5 - PREMIERER5 FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRckB0lJHsLOPvF7-Qu46NHrDpMp6oMTnPYkw&usqp=CAU" group-title="AK47Sports - CANAIS DO BRASIL",Premiere 5 - PREMIERER5 FHD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|561baa89676c89c1d047e1852ba01c09:a8c157826dfdf1299a329b77e2ab6a1a
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"561baa89676c89c1d047e1852ba01c09":"a8c157826dfdf1299a329b77e2ab6a1a"}}}
-https://a151aivottlinear-a.akamaihd.net/OTTB/sin-nitro/live/dash/enc/k1mql3yg4r/out/v1/898067f362a5444bbe42d7568430ca14/cenc-sd.mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|332f62eb3cae824e98a4124da29a7d31:d1698cda3d040f9051125a61745b596b
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"332f62eb3cae824e98a4124da29a7d31":"d1698cda3d040f9051125a61745b596b"}}}
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1obktrybht/out/v1/08265453c8f64d9fbeb3cf43764403a8/cenc.mpd
+
+#EXTINF:-1 tvg-name="Premiere 5 - Premiere FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRckB0lJHsLOPvF7-Qu46NHrDpMp6oMTnPYkw&usqp=CAU" group-title="AK47Sports - CANAIS DO BRASIL",Premiere 5 - Premiere FHD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|332f62eb3cae824e98a4124da29a7d31:d1698cda3d040f9051125a61745b596b
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"332f62eb3cae824e98a4124da29a7d31":"d1698cda3d040f9051125a61745b596b"}}}
+https://a151aivottlinear-a.akamaihd.net/OTTB/sin-nitro/live/dash/enc/1obktrybht/out/v1/08265453c8f64d9fbeb3cf43764403a8/cenc.mpd
+
+#EXTINF:-1 tvg-name="Sport Tv BR - SPORTV BR+ FHD" tvg-logo="https://i.ibb.co/HNg7LDh/reduced-20240201-160930.jpg" group-title="AK47Sports - CANAIS DO BRASIL",Sport Tv BR - SPORTV BR+ FHD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|51c0ef23b17297e5c01cd7f36dd0a6ce:8823f713ba6fdb9bbe0a2ad82d309a4b
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"51c0ef23b17297e5c01cd7f36dd0a6ce":"8823f713ba6fdb9bbe0a2ad82d309a4b"}}}
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-name="Premiere 2 - PREMIERE2 BR FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRckB0lJHsLOPvF7-Qu46NHrDpMp6oMTnPYkw&usqp=CAU" group-title="AK47Sports - CANAIS DO BRASIL",Premiere 2 - PREMIERE2 BR FHD
 #KODIPROP:inputstream=inputstream.adaptive
@@ -2669,20 +2655,6 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/oy6rp0jwmf/out/v1
 #KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"9dc40460c93087aea84d6315f08ecb64":"f69c8d4624fddff4ca89bd0b31bdc4a7"}}}
 https://a151aivottlinear-a.akamaihd.net/OTTB/sin-nitro/live/dash/enc/oy6rp0jwmf/out/v1/580ecf12bad24979baf8dd993dce053e/cenc.mpd
 
-#EXTINF:-1 tvg-name="Premiere 5 - PREMIERER5 FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRckB0lJHsLOPvF7-Qu46NHrDpMp6oMTnPYkw&usqp=CAU" group-title="AK47Sports - CANAIS DO BRASIL",Premiere 5 - PREMIERER5 FHD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|332f62eb3cae824e98a4124da29a7d31:d1698cda3d040f9051125a61745b596b
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"332f62eb3cae824e98a4124da29a7d31":"d1698cda3d040f9051125a61745b596b"}}}
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1obktrybht/out/v1/08265453c8f64d9fbeb3cf43764403a8/cenc.mpd
-
-#EXTINF:-1 tvg-name="Premiere 5 - Premiere FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRckB0lJHsLOPvF7-Qu46NHrDpMp6oMTnPYkw&usqp=CAU" group-title="AK47Sports - CANAIS DO BRASIL",Premiere 5 - Premiere FHD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|332f62eb3cae824e98a4124da29a7d31:d1698cda3d040f9051125a61745b596b
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"332f62eb3cae824e98a4124da29a7d31":"d1698cda3d040f9051125a61745b596b"}}}
-https://a151aivottlinear-a.akamaihd.net/OTTB/sin-nitro/live/dash/enc/1obktrybht/out/v1/08265453c8f64d9fbeb3cf43764403a8/cenc.mpd
-
 #EXTINF:-1 tvg-name="Premiere 8 - PREMIERE8 FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRckB0lJHsLOPvF7-Qu46NHrDpMp6oMTnPYkw&usqp=CAU" group-title="AK47Sports - CANAIS DO BRASIL",Premiere 8 - PREMIERE8 FHD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -2697,12 +2669,26 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ln7isfb6fz/out/v1
 #KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"19fb8464136594ce0c66fe3589e88ef4":"6a0efc4a82a1e087f093c3e5de3e2a3e"}}}
 https://a151aivottlinear-a.akamaihd.net/OTTB/sin-nitro/live/dash/enc/ln7isfb6fz/out/v1/34c85840b67d46b990cf4e01fb16d24d/cenc-sd.mpd
 
-#EXTINF:-1 tvg-name="CNN NEWS - Link 1" tvg-logo="n" group-title="AK47Sports - CANAIS DO BRASIL",CNN NEWS - Link 1
+#EXTINF:-1 tvg-name="Premiere 4 - PREMIERER4 FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRckB0lJHsLOPvF7-Qu46NHrDpMp6oMTnPYkw&usqp=CAU" group-title="AK47Sports - CANAIS DO BRASIL",Premiere 4 - PREMIERER4 FHD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|7685b7e26da7cdd166f53216783de078:89b8a2d4e233a8831693615fe0d03509
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"7685b7e26da7cdd166f53216783de078":"89b8a2d4e233a8831693615fe0d03509"}}}
-http://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zmpncidiwv/out/v1/56b839863a7642e2a99a8b5144341aea/cenc.mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|e23365c2ad97870c871712b73f0d6195:58709c714320bb862dbd07270df81c94
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"e23365c2ad97870c871712b73f0d6195":"58709c714320bb862dbd07270df81c94"}}}
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tirjor64kh/out/v1/fd2ed9916d994f09a3bd62b64141b9cb/cenc.mpd
+
+#EXTINF:-1 tvg-name="Premiere 4 - Premiere FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRckB0lJHsLOPvF7-Qu46NHrDpMp6oMTnPYkw&usqp=CAU" group-title="AK47Sports - CANAIS DO BRASIL",Premiere 4 - Premiere FHD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|e23365c2ad97870c871712b73f0d6195:58709c714320bb862dbd07270df81c94
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"e23365c2ad97870c871712b73f0d6195":"58709c714320bb862dbd07270df81c94"}}}
+https://a151aivottlinear-a.akamaihd.net/OTTB/sin-nitro/live/dash/enc/tirjor64kh/out/v1/fd2ed9916d994f09a3bd62b64141b9cb/cenc.mpd
+
+#EXTINF:-1 tvg-name="Sportv BR 3 - SPORTV3 BR+ FHD" tvg-logo="https://i.ibb.co/HNg7LDh/reduced-20240201-160930.jpg" group-title="AK47Sports - CANAIS DO BRASIL",Sportv BR 3 - SPORTV3 BR+ FHD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|902e5ec0e3d05e665daa32fc23f4f59e:7b2322a273843921a43e2c61dac7cae3
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"902e5ec0e3d05e665daa32fc23f4f59e":"7b2322a273843921a43e2c61dac7cae3"}}}
+https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/6otiglnptp/out/v1/add7499679b0422cb6791f7701f95ecc/cenc.mpd
 
 #EXTINF:-1 tvg-name="Sportdigital - Sportsdigital Fussball2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvif36jvE44jRcu3-jlnltDmcoJQqRo9Jm4D3CbpJuDyWIjQg4V-eVOGE&s=10" group-title="AK47Sports - CANAIS DO BRASIL",Sportdigital - Sportsdigital Fussball2
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/77693/77693_264_live.m3u8
@@ -2710,33 +2696,40 @@ https://sdn-global-live-streaming-packager-cache.3qsdn.com/77693/77693_264_live.
 #EXTINF:-1 tvg-name="Sportdigital - SPORTDIGITAL+ 1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvif36jvE44jRcu3-jlnltDmcoJQqRo9Jm4D3CbpJuDyWIjQg4V-eVOGE&s=10" group-title="AK47Sports - CANAIS DO BRASIL",Sportdigital - SPORTDIGITAL+ 1
 https://sdn-global-live-streaming-packager-cache.3qsdn.com/102539/102539_264_live.m3u8
 
-#EXTINF:-1 tvg-name="Sport Tv BR - SPORTV BR+ FHD" tvg-logo="https://i.ibb.co/HNg7LDh/reduced-20240201-160930.jpg" group-title="AK47Sports - CANAIS DO BRASIL",Sport Tv BR - SPORTV BR+ FHD
+#EXTINF:-1 tvg-name="Premiere 7 - PREMIERER7 FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRckB0lJHsLOPvF7-Qu46NHrDpMp6oMTnPYkw&usqp=CAU" group-title="AK47Sports - CANAIS DO BRASIL",Premiere 7 - PREMIERER7 FHD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|51c0ef23b17297e5c01cd7f36dd0a6ce:8823f713ba6fdb9bbe0a2ad82d309a4b
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"51c0ef23b17297e5c01cd7f36dd0a6ce":"8823f713ba6fdb9bbe0a2ad82d309a4b"}}}
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|9ee352aac7ed8ee1cb42cfdf322b1cb0:053d635fc90e175881bef26cd29f371e
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"9ee352aac7ed8ee1cb42cfdf322b1cb0":"053d635fc90e175881bef26cd29f371e"}}}
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash-sd/enc/kqftwsvdgz/out/v1/9f866bc326d241aa9d470c52654a7bf9/cenc-sd.mpd
 
-#EXTINF:-1 tvg-name="Sportv BR 2 - SPORTV2 BR+ FHD" tvg-logo="https://i.ibb.co/HNg7LDh/reduced-20240201-160930.jpg" group-title="AK47Sports - CANAIS DO BRASIL",Sportv BR 2 - SPORTV2 BR+ FHD
+#EXTINF:-1 tvg-name="Premiere 7 - Premiere 7" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRckB0lJHsLOPvF7-Qu46NHrDpMp6oMTnPYkw&usqp=CAU" group-title="AK47Sports - CANAIS DO BRASIL",Premiere 7 - Premiere 7
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|9009b7189e3e68cc09d17811f2beb55a:dd3f96a94c909da48ff40c92aabf8cf3
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"9009b7189e3e68cc09d17811f2beb55a":"dd3f96a94c909da48ff40c92aabf8cf3"}}}
-https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/4yiko4it8k/out/v1/b77dd424c745443aba2f3f88d418f797/cenc-sd.mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|9ee352aac7ed8ee1cb42cfdf322b1cb0:053d635fc90e175881bef26cd29f371e
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"9ee352aac7ed8ee1cb42cfdf322b1cb0":"053d635fc90e175881bef26cd29f371e"}}}
+https://a151aivottlinear-a.akamaihd.net/OTTB/sin-nitro/live/dash/enc/kqftwsvdgz/out/v1/9f866bc326d241aa9d470c52654a7bf9/cenc-sd.mpd
 
-#EXTINF:-1 tvg-name="Sportv BR 2 - SporTV 2" tvg-logo="https://i.ibb.co/HNg7LDh/reduced-20240201-160930.jpg" group-title="AK47Sports - CANAIS DO BRASIL",Sportv BR 2 - SporTV 2
+#EXTINF:-1 tvg-name="Premiere 6 - PREMIERER6 FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRckB0lJHsLOPvF7-Qu46NHrDpMp6oMTnPYkw&usqp=CAU" group-title="AK47Sports - CANAIS DO BRASIL",Premiere 6 - PREMIERER6 FHD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|9009b7189e3e68cc09d17811f2beb55a:dd3f96a94c909da48ff40c92aabf8cf3
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"9009b7189e3e68cc09d17811f2beb55a":"dd3f96a94c909da48ff40c92aabf8cf3"}}}
-https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash-sd/enc/4yiko4it8k/out/v1/b77dd424c745443aba2f3f88d418f797/cenc-sd.mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|561baa89676c89c1d047e1852ba01c09:a8c157826dfdf1299a329b77e2ab6a1a
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"561baa89676c89c1d047e1852ba01c09":"a8c157826dfdf1299a329b77e2ab6a1a"}}}
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash-sd/enc/k1mql3yg4r/out/v1/898067f362a5444bbe42d7568430ca14/cenc-sd.mpd
 
-#EXTINF:-1 tvg-name="TV HD - PRIME VIDEO FHD" tvg-logo="b" group-title="AK47Sports - CANAIS DO BRASIL",TV HD - PRIME VIDEO FHD
+#EXTINF:-1 tvg-name="Premiere 6 - Premiere FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRckB0lJHsLOPvF7-Qu46NHrDpMp6oMTnPYkw&usqp=CAU" group-title="AK47Sports - CANAIS DO BRASIL",Premiere 6 - Premiere FHD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|a49085f8da5e65af1efff0edac830b1f:4659bc58a85c062e3fe0c039a446fe47
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"a49085f8da5e65af1efff0edac830b1f":"4659bc58a85c062e3fe0c039a446fe47"}}}
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/9v8cttmhcw/out/v1/df4c5196e3d74e7d8f484fc25d9034f1/cenc.mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|561baa89676c89c1d047e1852ba01c09:a8c157826dfdf1299a329b77e2ab6a1a
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"561baa89676c89c1d047e1852ba01c09":"a8c157826dfdf1299a329b77e2ab6a1a"}}}
+https://a151aivottlinear-a.akamaihd.net/OTTB/sin-nitro/live/dash/enc/k1mql3yg4r/out/v1/898067f362a5444bbe42d7568430ca14/cenc-sd.mpd
+
+#EXTINF:-1 tvg-name="CNN NEWS - Link 1" tvg-logo="n" group-title="AK47Sports - CANAIS DO BRASIL",CNN NEWS - Link 1
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|7685b7e26da7cdd166f53216783de078:89b8a2d4e233a8831693615fe0d03509
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"7685b7e26da7cdd166f53216783de078":"89b8a2d4e233a8831693615fe0d03509"}}}
+http://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zmpncidiwv/out/v1/56b839863a7642e2a99a8b5144341aea/cenc.mpd
 
 #EXTINF:-1 tvg-name="LIFE TIME - Link 1" tvg-logo="h" group-title="AK47Sports - CANAIS DO BRASIL",LIFE TIME - Link 1
 #KODIPROP:inputstream=inputstream.adaptive
@@ -2745,24 +2738,21 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/9v8cttmhcw/out/v1
 #KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"684e2e2fd4abfc813baab5436edebb4b":"24afc24da42cdf0d617ce2aecd7180db"}}}
 https://a120live-pv-ta-amazon.akamaized.net/gru-nitro/playback/m/jrurmdieyb/jrurmdieyb/cenc.mpd
 
+#EXTINF:-1 tvg-name="TV HD - PRIME VIDEO FHD" tvg-logo="b" group-title="AK47Sports - CANAIS DO BRASIL",TV HD - PRIME VIDEO FHD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|a49085f8da5e65af1efff0edac830b1f:4659bc58a85c062e3fe0c039a446fe47
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"a49085f8da5e65af1efff0edac830b1f":"4659bc58a85c062e3fe0c039a446fe47"}}}
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/9v8cttmhcw/out/v1/df4c5196e3d74e7d8f484fc25d9034f1/cenc.mpd
+
+#EXTINF:-1 tvg-name="KTV Sport - KTV SPORT" tvg-logo="https://i.ibb.co/chX9bYVW/reduced-1000196187.jpg" group-title="AK47Sports - ARAB SPORTS",KTV Sport - KTV SPORT
+https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist.m3u8
+
 #EXTINF:-1 tvg-name="Bahrain Sports 2 - Bahrain Sports2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdUYBbU3UIoRjZ7-GoSsQMLGKQ-c893M2LJhKXPdwJ14OATVf_h1ps5lxq&s=10" group-title="AK47Sports - ARAB SPORTS",Bahrain Sports 2 - Bahrain Sports2
 https://5c7b683162943.streamlock.net/live/ngrp:bahrainsportstwo_all/playlist.m3u8
 
 #EXTINF:-1 tvg-name="KTV SPORT PLUS - Link 1" tvg-logo="https://i.ibb.co/chX9bYVW/reduced-1000196187.jpg" group-title="AK47Sports - ARAB SPORTS",KTV SPORT PLUS - Link 1
 https://kwtsplta.cdn.mangomolo.com/spl/smil:spl.stream.smil/chunklist.m3u8
-
-#EXTINF:-1 tvg-name="Oman Sports - OMAN SPORTS HD" tvg-logo="https://i.ibb.co/fYFtgMwW/reduced-1000196140.jpg" group-title="AK47Sports - ARAB SPORTS",Oman Sports - OMAN SPORTS HD
-https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8
-
-#EXTINF:-1 tvg-name="KTV Sport - KTV SPORT" tvg-logo="https://i.ibb.co/chX9bYVW/reduced-1000196187.jpg" group-title="AK47Sports - ARAB SPORTS",KTV Sport - KTV SPORT
-https://kwtspta.cdn.mangomolo.com/sp/smil:sp.stream.smil/chunklist.m3u8
-
-#EXTINF:-1 tvg-name="Sky News Saudi - Link 1" tvg-logo="c" group-title="AK47Sports - ARAB SPORTS",Sky News Saudi - Link 1
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|f439b860e7009236e78cb4b22709b790:a39492494643ff79eff74edf1e4c4e44
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"f439b860e7009236e78cb4b22709b790":"a39492494643ff79eff74edf1e4c4e44"}}}
-https://neacdnpop3-edge02.aws.playco.com/live/eds/Sky_News_Arabia_HD/DASH/Sky_News_Arabia_HD.mpd
 
 #EXTINF:-1 tvg-name="Shoof Tv - Link 1" tvg-logo="c" group-title="AK47Sports - ARAB SPORTS",Shoof Tv - Link 1
 https://liveeu-gcp.alkassdigital.net/shooflive/main.m3u8
@@ -2773,20 +2763,21 @@ https://liveeu-gcp.alkassdigital.net/shooflive/20260317T133317Z/mux_video_1080p_
 #EXTINF:-1 tvg-name="Shoof Tv - SOFA 2 FHD" tvg-logo="c" group-title="AK47Sports - ARAB SPORTS",Shoof Tv - SOFA 2 FHD
 https://liveeu-gcp.alkassdigital.net/shooflive2/main.m3u8
 
+#EXTINF:-1 tvg-name="Sky News Saudi - Link 1" tvg-logo="c" group-title="AK47Sports - ARAB SPORTS",Sky News Saudi - Link 1
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|f439b860e7009236e78cb4b22709b790:a39492494643ff79eff74edf1e4c4e44
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"f439b860e7009236e78cb4b22709b790":"a39492494643ff79eff74edf1e4c4e44"}}}
+https://neacdnpop3-edge02.aws.playco.com/live/eds/Sky_News_Arabia_HD/DASH/Sky_News_Arabia_HD.mpd
+
+#EXTINF:-1 tvg-name="Oman Sports - OMAN SPORTS HD" tvg-logo="https://i.ibb.co/fYFtgMwW/reduced-1000196140.jpg" group-title="AK47Sports - ARAB SPORTS",Oman Sports - OMAN SPORTS HD
+https://partneta.cdn.mgmlcdn.com/omsport/smil:omsport.stream.smil/chunklist.m3u8
+
+#EXTINF:-1 tvg-name="Bahrain Sports 1 - BAHRAIN SPORTS" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdUYBbU3UIoRjZ7-GoSsQMLGKQ-c893M2LJhKXPdwJ14OATVf_h1ps5lxq&s=10" group-title="AK47Sports - ARAB SPORTS",Bahrain Sports 1 - BAHRAIN SPORTS
+https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
+
 #EXTINF:-1 tvg-name="Starz Play 3 - Link 1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQxDry2zMcGo3jNe5mpGlSnvIRB1pKwge82rHtOiTEwog&s=10" group-title="AK47Sports - ARAB SPORTS",Starz Play 3 - Link 1
 https://spxt.nullsignal.site/livedhfh25/993329.m3u8
-
-#EXTINF:-1 tvg-name="AFGHANISTAN - AFGHANISTAN LIVE" tvg-logo="v" group-title="AK47Sports - ARAB SPORTS",AFGHANISTAN - AFGHANISTAN LIVE
-https://hls.afintl.com/hls/stream.m3u8
-
-#EXTINF:-1 tvg-name="AFGHANISTAN - TOLO LIVE" tvg-logo="v" group-title="AK47Sports - ARAB SPORTS",AFGHANISTAN - TOLO LIVE
-https://kbl-stream.movie.af/live/smil:tolotv.smil/playlist.m3u8
-
-#EXTINF:-1 tvg-name="AFGHANISTAN - AMU TV" tvg-logo="v" group-title="AK47Sports - ARAB SPORTS",AFGHANISTAN - AMU TV
-https://jmc-live.ercdn.net/amutv/amutv.m3u8
-
-#EXTINF:-1 tvg-name="AFGHANISTAN - LEMAR TV" tvg-logo="v" group-title="AK47Sports - ARAB SPORTS",AFGHANISTAN - LEMAR TV
-https://kbl-stream.movie.af/live/smil:lemartv.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-name="IRAN SPORTS - PERSIANA SPORTS" tvg-logo="https://img.sofascore.com/api/v1/team/4766/image" group-title="AK47Sports - ARAB SPORTS",IRAN SPORTS - PERSIANA SPORTS
 https://gg.hls2.xyz/live/Persiana Sports/playlist.m3u8?|referer=https://www.aparatchi.com/
@@ -2840,8 +2831,17 @@ https://gg.hls2.xyz/live/Persiana Sports4/playlist.m3u8?|referer=https://www.apa
 #KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"74dd62fc5ce03f2abe12cb7817b584f9":"889d187120fcd053a6bf514fc42720e5"}}}
 https://alraqi-api.com/samadubai.mpd
 
-#EXTINF:-1 tvg-name="Bahrain Sports 1 - BAHRAIN SPORTS" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTdUYBbU3UIoRjZ7-GoSsQMLGKQ-c893M2LJhKXPdwJ14OATVf_h1ps5lxq&s=10" group-title="AK47Sports - ARAB SPORTS",Bahrain Sports 1 - BAHRAIN SPORTS
-https://5c7b683162943.streamlock.net/live/ngrp:sportsone_all/playlist.m3u8
+#EXTINF:-1 tvg-name="AFGHANISTAN - AFGHANISTAN LIVE" tvg-logo="v" group-title="AK47Sports - ARAB SPORTS",AFGHANISTAN - AFGHANISTAN LIVE
+https://hls.afintl.com/hls/stream.m3u8
+
+#EXTINF:-1 tvg-name="AFGHANISTAN - TOLO LIVE" tvg-logo="v" group-title="AK47Sports - ARAB SPORTS",AFGHANISTAN - TOLO LIVE
+https://kbl-stream.movie.af/live/smil:tolotv.smil/playlist.m3u8
+
+#EXTINF:-1 tvg-name="AFGHANISTAN - AMU TV" tvg-logo="v" group-title="AK47Sports - ARAB SPORTS",AFGHANISTAN - AMU TV
+https://jmc-live.ercdn.net/amutv/amutv.m3u8
+
+#EXTINF:-1 tvg-name="AFGHANISTAN - LEMAR TV" tvg-logo="v" group-title="AK47Sports - ARAB SPORTS",AFGHANISTAN - LEMAR TV
+https://kbl-stream.movie.af/live/smil:lemartv.smil/playlist.m3u8
 
 #EXTINF:-1 tvg-name="Cazétv TV - Caze TV FHD" tvg-logo="https://raw.githubusercontent.com/iprtl/p1/master/logo/cazetv.webp" group-title="AK47Sports - Cazétv TV",Cazétv TV - Caze TV FHD
 #KODIPROP:inputstream=inputstream.adaptive
@@ -2952,41 +2952,6 @@ https://tmaxapp.site/8wirwjs76erftg/itv3.m3u8
 #EXTINF:-1 tvg-name="ITV UK 1 - ITV SPORTS HD 4" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSS--haOkgHSS5KJS2DSQ4PZurHNxKIz0syRA&s" group-title="AK47Sports - ITV UK",ITV UK 1 - ITV SPORTS HD 4
 https://tmaxapp.site/8wirwjs76erftg/itv4.m3u8
 
-#EXTINF:-1 tvg-name="Premier Ireland 2 - PREMIER2 SPORTS FHD" tvg-logo="https://i.ibb.co/nw0Nsp5/reduced-20240209-112214.jpg" group-title="AK47Sports - Premier Sports Ireland",Premier Ireland 2 - PREMIER2 SPORTS FHD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"1a5df53609ebc9857898c490f4724918":"77f62980d582ec541280796acf8b2d19"}}}
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd|Origin=https://amazon.com&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
-
-#EXTINF:-1 tvg-name="Premier Ireland 2 - Premier Sports FHD" tvg-logo="https://i.ibb.co/nw0Nsp5/reduced-20240209-112214.jpg" group-title="AK47Sports - Premier Sports Ireland",Premier Ireland 2 - Premier Sports FHD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"1a5df53609ebc9857898c490f4724918":"77f62980d582ec541280796acf8b2d19"}}}
-https://a151aivottlinear-a.akamaihd.net/OTTB/sin-nitro/live/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
-
-#EXTINF:-1 tvg-name="Premier Ireland 2 - Premier Sports FHD" tvg-logo="https://i.ibb.co/nw0Nsp5/reduced-20240209-112214.jpg" group-title="AK47Sports - Premier Sports Ireland",Premier Ireland 2 - Premier Sports FHD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"1a5df53609ebc9857898c490f4724918":"77f62980d582ec541280796acf8b2d19"}}}
-https://ottb.live.cf.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
-
-#EXTINF:-1 tvg-name="Premier Rugby - Premier Sports Rugby" tvg-logo="https://i.ibb.co/nw0Nsp5/reduced-20240209-112214.jpg" group-title="AK47Sports - Premier Sports Ireland",Premier Rugby - Premier Sports Rugby
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|4751472d3ac45e95e44b5e75480e53de:5f989e3de354630ec7973980f129ed01
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"4751472d3ac45e95e44b5e75480e53de":"5f989e3de354630ec7973980f129ed01"}}}
-https://a151aivottlinear-a.akamaihd.net/OTTB/sin-nitro/live/dash/enc/fapyi0fj1o/out/v1/6fe7ef7bb5de4033a2b202d9ca62151a/cenc.mpd
-
-#EXTINF:-1 tvg-name="Premier Rugby - Link 1" tvg-logo="https://i.ibb.co/nw0Nsp5/reduced-20240209-112214.jpg" group-title="AK47Sports - Premier Sports Ireland",Premier Rugby - Link 1
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|4751472d3ac45e95e44b5e75480e53de:5f989e3de354630ec7973980f129ed01
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"4751472d3ac45e95e44b5e75480e53de":"5f989e3de354630ec7973980f129ed01"}}}
-https://ottb.live.cf.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/fapyi0fj1o/out/v1/6fe7ef7bb5de4033a2b202d9ca62151a/cenc.mpd
-
 #EXTINF:-1 tvg-name="Premier Ireland 1 - PREMIER1 SPORTS FHD" tvg-logo="https://i.ibb.co/nw0Nsp5/reduced-20240209-112214.jpg" group-title="AK47Sports - Premier Sports Ireland",Premier Ireland 1 - PREMIER1 SPORTS FHD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -3028,6 +2993,41 @@ https://ottb.live.cf.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/m6sqanvm2m/o
 #KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"1444f4235529f183f0a5a486befe9cdb":"e5e3fec67a1bb3472a2089c8a0a2557f"}}}
 https://a166aivottlinear-a.akamaihd.net/OTTB/iad-nitro/live/clients/dash/enc/vwq77hfgzw/out/v1/b858e0b845c64cec953887bd4269e4ea/cenc.mpd
 
+#EXTINF:-1 tvg-name="Premier Ireland 2 - PREMIER2 SPORTS FHD" tvg-logo="https://i.ibb.co/nw0Nsp5/reduced-20240209-112214.jpg" group-title="AK47Sports - Premier Sports Ireland",Premier Ireland 2 - PREMIER2 SPORTS FHD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"1a5df53609ebc9857898c490f4724918":"77f62980d582ec541280796acf8b2d19"}}}
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd|Origin=https://amazon.com&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
+
+#EXTINF:-1 tvg-name="Premier Ireland 2 - Premier Sports FHD" tvg-logo="https://i.ibb.co/nw0Nsp5/reduced-20240209-112214.jpg" group-title="AK47Sports - Premier Sports Ireland",Premier Ireland 2 - Premier Sports FHD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"1a5df53609ebc9857898c490f4724918":"77f62980d582ec541280796acf8b2d19"}}}
+https://a151aivottlinear-a.akamaihd.net/OTTB/sin-nitro/live/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
+
+#EXTINF:-1 tvg-name="Premier Ireland 2 - Premier Sports FHD" tvg-logo="https://i.ibb.co/nw0Nsp5/reduced-20240209-112214.jpg" group-title="AK47Sports - Premier Sports Ireland",Premier Ireland 2 - Premier Sports FHD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|1a5df53609ebc9857898c490f4724918:77f62980d582ec541280796acf8b2d19
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"1a5df53609ebc9857898c490f4724918":"77f62980d582ec541280796acf8b2d19"}}}
+https://ottb.live.cf.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/bcj3iscpd6/out/v1/fcd137b391214f7cb99dd4d7be90ca87/cenc.mpd
+
+#EXTINF:-1 tvg-name="Premier Rugby - Premier Sports Rugby" tvg-logo="https://i.ibb.co/nw0Nsp5/reduced-20240209-112214.jpg" group-title="AK47Sports - Premier Sports Ireland",Premier Rugby - Premier Sports Rugby
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|4751472d3ac45e95e44b5e75480e53de:5f989e3de354630ec7973980f129ed01
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"4751472d3ac45e95e44b5e75480e53de":"5f989e3de354630ec7973980f129ed01"}}}
+https://a151aivottlinear-a.akamaihd.net/OTTB/sin-nitro/live/dash/enc/fapyi0fj1o/out/v1/6fe7ef7bb5de4033a2b202d9ca62151a/cenc.mpd
+
+#EXTINF:-1 tvg-name="Premier Rugby - Link 1" tvg-logo="https://i.ibb.co/nw0Nsp5/reduced-20240209-112214.jpg" group-title="AK47Sports - Premier Sports Ireland",Premier Rugby - Link 1
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|4751472d3ac45e95e44b5e75480e53de:5f989e3de354630ec7973980f129ed01
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"4751472d3ac45e95e44b5e75480e53de":"5f989e3de354630ec7973980f129ed01"}}}
+https://ottb.live.cf.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/fapyi0fj1o/out/v1/6fe7ef7bb5de4033a2b202d9ca62151a/cenc.mpd
+
 #EXTINF:-1 tvg-name="NOVA SPORTS - NOVA1 SPORTS FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlBGN37wG612iHr_ldfzpGkurQFpFBIoa236S4StBKMlZ5j8ffCNCDKHVS&s=10" group-title="AK47Sports - NOVA SPORTS",NOVA SPORTS - NOVA1 SPORTS FHD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -3044,13 +3044,6 @@ https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 
 #EXTINF:-1 tvg-name="NOVA SPORTS - STREAM" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlBGN37wG612iHr_ldfzpGkurQFpFBIoa236S4StBKMlZ5j8ffCNCDKHVS&s=10" group-title="AK47Sports - NOVA SPORTS",NOVA SPORTS - STREAM
 NOVA2 SPORTS FHD1022
-
-#EXTINF:-1 tvg-name="TSN 4 - TSN⁴ SPORTS FHD" tvg-logo="https://i.ibb.co/p0jRsyX/reduced-20240205-151202.jpg" group-title="AK47Sports - TSN SPORTS",TSN 4 - TSN⁴ SPORTS FHD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"abc5b2883121012850ebda05b528c5ec":"e5250924f4b738905f7163a0134587a7"}}}
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-name="TSN  1 - TSN1 SPORTS FHD" tvg-logo="https://i.ibb.co/p0jRsyX/reduced-20240205-151202.jpg" group-title="AK47Sports - TSN SPORTS",TSN  1 - TSN1 SPORTS FHD
 #KODIPROP:inputstream=inputstream.adaptive
@@ -3072,6 +3065,13 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1
 #KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
 #KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"d3250252765347a0c2603c6cb4869f8c":"0c19319460da7e9ed816db46ce839b37"}}}
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="TSN  1 - TSN4 SPORTS FHD" tvg-logo="https://i.ibb.co/p0jRsyX/reduced-20240205-151202.jpg" group-title="AK47Sports - TSN SPORTS",TSN  1 - TSN4 SPORTS FHD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|abc5b2883121012850ebda05b528c5ec:e5250924f4b738905f7163a0134587a7
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"abc5b2883121012850ebda05b528c5ec":"e5250924f4b738905f7163a0134587a7"}}}
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1/fde190f369484bc6b6117cc16cd82a9f/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-name="TSN  1 - TSN5 SPORTS FHD" tvg-logo="https://i.ibb.co/p0jRsyX/reduced-20240205-151202.jpg" group-title="AK47Sports - TSN SPORTS",TSN  1 - TSN5 SPORTS FHD
 #KODIPROP:inputstream=inputstream.adaptive
@@ -3115,6 +3115,44 @@ https://live-pv-ta.amazon.fastly-edge.com/sin-nitro/live/clients/dash/enc/h9urpo
 #KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"e853333da2c9196ea11374634231bc45":"de2e2dbe818d78dfad07d6cd9a4c63d4"}}}
 https://live-pv-ta.amazon.fastly-edge.com/sin-nitro/live/clients/dash/enc/jkcljgqbx8/out/v1/63bfa701559340f3a2a2cb1fccd24807/cenc.mpd|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/144.0.0.0 Safari/537.36
 
+#EXTINF:-1 tvg-name="Fox Sports USA - Link 1" tvg-logo="https://i.ibb.co/hJHcc8vn/images-4.png" group-title="AK47Sports - Fox Sports",Fox Sports USA - Link 1
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|482d41282412c2a36faae9c15d42b462:88e6ef62e9cfb3dd7f28686844b7cee2
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"482d41282412c2a36faae9c15d42b462":"88e6ef62e9cfb3dd7f28686844b7cee2"}}}
+https://a73aivottepl-a.akamaihd.net/gru-nitro/live/clients/dash/enc/xr97sgrflz/out/v1/e4a043f7cbcf4d308e7c5439c320c8aa/cenc.mpd|User-Agent=Mozilla/5.0 (Linux; Android 13; M2012K11AI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.7103.125 Mobile Safari/537.36
+
+#EXTINF:-1 tvg-name="Fox Sports USA - Link 3" tvg-logo="https://i.ibb.co/hJHcc8vn/images-4.png" group-title="AK47Sports - Fox Sports",Fox Sports USA - Link 3
+http://38.96.178.201/live/FS1/index.m3u8
+
+#EXTINF:-1 tvg-name="Fox Sports 2 - Fox Sports 2 FHD" tvg-logo="https://i.ibb.co/hJHcc8vn/images-4.png" group-title="AK47Sports - Fox Sports",Fox Sports 2 - Fox Sports 2 FHD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"09453ce820d65fbc675de3185f9e454c":"98cff9600995fa381c76fdacf3c7edae"}}}
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd
+
+#EXTINF:-1 tvg-name="Fox Deportes - Link 2" tvg-logo="https://i.ibb.co/hJHcc8vn/images-4.png" group-title="AK47Sports - Fox Sports",Fox Deportes - Link 2
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"d1a163914db8ffad2c3e94f979896a0d":"9728800a3959aafdd5b0bcfbf3768811"}}}
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd
+
+#EXTINF:-1 tvg-name="FOX MX - FOX MX ONE+ FHD" tvg-logo="https://i.ibb.co/hJHcc8vn/images-4.png" group-title="AK47Sports - Fox Sports",FOX MX - FOX MX ONE+ FHD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|8ec2e6248abe2e10e16e439c9b85ffd8:f121b015c2a5197828355fb6a874c297
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"8ec2e6248abe2e10e16e439c9b85ffd8":"f121b015c2a5197828355fb6a874c297"}}}
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/worucjnctz/out/v1/20ac5ecdc9b848dc92e7f1188bdf6ff6/cenc.mpd
+
+#EXTINF:-1 tvg-name="Fox Sports 1 - FOX1 SPORTS FHD" tvg-logo="https://i.ibb.co/hJHcc8vn/images-4.png" group-title="AK47Sports - Fox Sports",Fox Sports 1 - FOX1 SPORTS FHD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|5466ebd70704bdeb657f0abf3c5ca4ef:bdd79b72d8e48ed483aa623cc38a8a16
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"5466ebd70704bdeb657f0abf3c5ca4ef":"bdd79b72d8e48ed483aa623cc38a8a16"}}}
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fsu3wl2rwb/out/v1/be61206c04e643349d53fb22301f3b50/cenc.mpd
+
 #EXTINF:-1 tvg-name="MEXICO - FOX1 (Mexico-VPN)" tvg-logo="https://i.ibb.co/hJHcc8vn/images-4.png" group-title="AK47Sports - Fox Sports",MEXICO - FOX1 (Mexico-VPN)
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -3143,26 +3181,12 @@ https://a151aivottlinear-a.akamaihd.net/OTTB/sin-nitro/live/dash/enc/wybgz0orr8/
 #KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"9f327d24c66fbd84e15ab5c9ead7c7a4":"83837185529c0c4048f81386c2d36426"}}}
 https://a151aivottlinear-a.akamaihd.net/OTTB/sin-nitro/live/dash/enc/fdx74zqzhu/out/v1/7d7a8c6981a842b98a683e9fbfe51d17/cenc.mpd
 
-#EXTINF:-1 tvg-name="FOX ALL - FOX1 SPORTS FHD" tvg-logo="https://i.ibb.co/hJHcc8vn/images-4.png" group-title="AK47Sports - Fox Sports",FOX ALL - FOX1 SPORTS FHD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|5466ebd70704bdeb657f0abf3c5ca4ef:bdd79b72d8e48ed483aa623cc38a8a16
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"5466ebd70704bdeb657f0abf3c5ca4ef":"bdd79b72d8e48ed483aa623cc38a8a16"}}}
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fsu3wl2rwb/out/v1/be61206c04e643349d53fb22301f3b50/cenc.mpd
-
 #EXTINF:-1 tvg-name="FOX ALL - FOX2 SPORTS FHD" tvg-logo="https://i.ibb.co/hJHcc8vn/images-4.png" group-title="AK47Sports - Fox Sports",FOX ALL - FOX2 SPORTS FHD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae
 #KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"09453ce820d65fbc675de3185f9e454c":"98cff9600995fa381c76fdacf3c7edae"}}}
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd
-
-#EXTINF:-1 tvg-name="FOX ALL - FOX DEPORTES FHD" tvg-logo="https://i.ibb.co/hJHcc8vn/images-4.png" group-title="AK47Sports - Fox Sports",FOX ALL - FOX DEPORTES FHD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"d1a163914db8ffad2c3e94f979896a0d":"9728800a3959aafdd5b0bcfbf3768811"}}}
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd
 
 #EXTINF:-1 tvg-name="FOX ALL - FOX SOCCER+ HD" tvg-logo="https://i.ibb.co/hJHcc8vn/images-4.png" group-title="AK47Sports - Fox Sports",FOX ALL - FOX SOCCER+ HD
 #KODIPROP:inputstream=inputstream.adaptive
@@ -3185,23 +3209,6 @@ https://a151aivottlinear-a.akamaihd.net/OTTB/sin-nitro/live/dash/enc/xr97sgrflz/
 #KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"482d41282412c2a36faae9c15d42b462":"88e6ef62e9cfb3dd7f28686844b7cee2"}}}
 https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/xr97sgrflz/out/v1/e4a043f7cbcf4d308e7c5439c320c8aa/cenc.mpd
 
-#EXTINF:-1 tvg-name="FOX MX - FOX MX ONE+ FHD" tvg-logo="https://i.ibb.co/hJHcc8vn/images-4.png" group-title="AK47Sports - Fox Sports",FOX MX - FOX MX ONE+ FHD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|8ec2e6248abe2e10e16e439c9b85ffd8:f121b015c2a5197828355fb6a874c297
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"8ec2e6248abe2e10e16e439c9b85ffd8":"f121b015c2a5197828355fb6a874c297"}}}
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/worucjnctz/out/v1/20ac5ecdc9b848dc92e7f1188bdf6ff6/cenc.mpd
-
-#EXTINF:-1 tvg-name="Fox Sports USA - Link 1" tvg-logo="https://i.ibb.co/hJHcc8vn/images-4.png" group-title="AK47Sports - Fox Sports",Fox Sports USA - Link 1
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|482d41282412c2a36faae9c15d42b462:88e6ef62e9cfb3dd7f28686844b7cee2
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"482d41282412c2a36faae9c15d42b462":"88e6ef62e9cfb3dd7f28686844b7cee2"}}}
-https://a73aivottepl-a.akamaihd.net/gru-nitro/live/clients/dash/enc/xr97sgrflz/out/v1/e4a043f7cbcf4d308e7c5439c320c8aa/cenc.mpd|User-Agent=Mozilla/5.0 (Linux; Android 13; M2012K11AI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.7103.125 Mobile Safari/537.36
-
-#EXTINF:-1 tvg-name="Fox Sports USA - Link 3" tvg-logo="https://i.ibb.co/hJHcc8vn/images-4.png" group-title="AK47Sports - Fox Sports",Fox Sports USA - Link 3
-http://38.96.178.201/live/FS1/index.m3u8
-
 #EXTINF:-1 tvg-name="Fox One Mexico - FOX ONE FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGof3L3EnJK2CWssSXwKzWk9PFei-SUOdlC88CyDBWcw&s=10" group-title="AK47Sports - Fox Sports",Fox One Mexico - FOX ONE FHD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -3209,18 +3216,48 @@ http://38.96.178.201/live/FS1/index.m3u8
 #KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"f6564ec2aee819046328a0e153be574d":"ff46a8a1031eb27ef22576a077c98ab7"}}}
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ajfoeddkbz/out/v1/b78800b9b2304879b15843f455836829/cenc.mpd|Origin=https://amazon.com&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
 
-#EXTINF:-1 tvg-name="Fox Sports 2 - Fox Sports 2 FHD" tvg-logo="https://i.ibb.co/hJHcc8vn/images-4.png" group-title="AK47Sports - Fox Sports",Fox Sports 2 - Fox Sports 2 FHD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"09453ce820d65fbc675de3185f9e454c":"98cff9600995fa381c76fdacf3c7edae"}}}
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd
-
 #EXTINF:-1 tvg-name="ESPANOL - beiN ESPANOL HD" tvg-logo="https://i.ibb.co/TWFK1xM/reduced-20240206-122950.jpg" group-title="AK47Sports - Bein Sports",ESPANOL - beiN ESPANOL HD
 https://bein-esp-xumo.amagi.tv/playlistR720P.m3u8
 
 #EXTINF:-1 tvg-name="ESPANOL - beiN SPORTS FHD Ñ" tvg-logo="https://i.ibb.co/TWFK1xM/reduced-20240206-122950.jpg" group-title="AK47Sports - Bein Sports",ESPANOL - beiN SPORTS FHD Ñ
 https://bein-esp-xumo.amagi.tv/playlist.m3u8|Referer=https://roxiestreams.info/
+
+#EXTINF:-1 tvg-name="Bein Sports 3 - BEIN3 SPORTS FHD" tvg-logo="https://i.ibb.co/TWFK1xM/reduced-20240206-122950.jpg" group-title="AK47Sports - Bein Sports",Bein Sports 3 - BEIN3 SPORTS FHD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"7995c724a13748ed970840a8ab5bb9b3":"67bdaf1e2175b9ff682fcdf0e2354b1e"}}}
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="BEIN SPORTS - beIN SPORTS US FHD" tvg-logo="https://i.ibb.co/TWFK1xM/reduced-20240206-122950.jpg" group-title="AK47Sports - Bein Sports",BEIN SPORTS - beIN SPORTS US FHD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"27759a440e8ad821b800b3de00cd5851":"1b8743adee559f27845f55e8b4d639fe"}}}
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="BEIN SPORTS - beIN ESPNAOL FHD" tvg-logo="https://i.ibb.co/TWFK1xM/reduced-20240206-122950.jpg" group-title="AK47Sports - Bein Sports",BEIN SPORTS - beIN ESPNAOL FHD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"74cbe15488783fab07ff8c702fabafcd":"bb607803a49c2d6104f845e7886c971c"}}}
+https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="BEIN SPORTS - BeIN SPORTS3 -- FHD" tvg-logo="https://i.ibb.co/TWFK1xM/reduced-20240206-122950.jpg" group-title="AK47Sports - Bein Sports",BEIN SPORTS - BeIN SPORTS3 -- FHD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|4fce30c060b7b0464ab765e24fee5ecc:65d612238736eec3794c7e75a6fd362c
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"4fce30c060b7b0464ab765e24fee5ecc":"65d612238736eec3794c7e75a6fd362c"}}}
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/out/v1/be5403be4a674a7da8b3c81b1fe79692/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+
+#EXTINF:-1 tvg-name="BEIN SPORTS - beIN SPORTS HD" tvg-logo="https://i.ibb.co/TWFK1xM/reduced-20240206-122950.jpg" group-title="AK47Sports - Bein Sports",BEIN SPORTS - beIN SPORTS HD
+https://bl.rutube.ru/livestream/05550e441b09aeec53e60de66b6c47bf/index.m3u8?s=jJ8GHzeJIzYZUoWBKmzdFw&e=2094509894&scheme=https|user-agent=Mozilla
+
+#EXTINF:-1 tvg-name="BEIN SPORTS - beIN XTRA FHD" tvg-logo="https://i.ibb.co/TWFK1xM/reduced-20240206-122950.jpg" group-title="AK47Sports - Bein Sports",BEIN SPORTS - beIN XTRA FHD
+https://bl.rutube.ru/livestream/05550e441b09aeec53e60de66b6c47bf/index.m3u8?s=hwQ5xTdvvKa3RjqhBJbFQQ&e=2095137026&scheme=https|user-agent=Mozilla
+
+#EXTINF:-1 tvg-name="beIN XtrA - beIN SPORTS Xtra¹⁰⁰" tvg-logo="https://i.ibb.co/TWFK1xM/reduced-20240206-122950.jpg" group-title="AK47Sports - Bein Sports",beIN XtrA - beIN SPORTS Xtra¹⁰⁰
+https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlist.m3u8
 
 #EXTINF:-1 tvg-name="Bein Sports - BEIN1 SPORTS FHD" tvg-logo="https://i.ibb.co/TWFK1xM/reduced-20240206-122950.jpg" group-title="AK47Sports - Bein Sports",Bein Sports - BEIN1 SPORTS FHD
 #KODIPROP:inputstream=inputstream.adaptive
@@ -3235,20 +3272,6 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ghwcl6hv68/out/v1
 #KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|0b42be2664d7e811d04f3e504e0924c5:ae24090123b8c72ac5404dc152847cb8
 #KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"0b42be2664d7e811d04f3e504e0924c5":"ae24090123b8c72ac5404dc152847cb8"}}}
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/8m8cd46i1t/out/v1/83985c68e4174e90a58a1f2c024be4c9/cenc.mpd
-
-#EXTINF:-1 tvg-name="Bein Sports - BEIN3 SPORTS FHD" tvg-logo="https://i.ibb.co/TWFK1xM/reduced-20240206-122950.jpg" group-title="AK47Sports - Bein Sports",Bein Sports - BEIN3 SPORTS FHD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|7995c724a13748ed970840a8ab5bb9b3:67bdaf1e2175b9ff682fcdf0e2354b1e
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"7995c724a13748ed970840a8ab5bb9b3":"67bdaf1e2175b9ff682fcdf0e2354b1e"}}}
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/q4u5nwaogz/out/v1/18de6d3e65934f3a8de4358e69eab86c/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="Bein Sports - beIN ENGLISH FR FHD" tvg-logo="https://i.ibb.co/TWFK1xM/reduced-20240206-122950.jpg" group-title="AK47Sports - Bein Sports",Bein Sports - beIN ENGLISH FR FHD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|4fce30c060b7b0464ab765e24fee5ecc:65d612238736eec3794c7e75a6fd362c
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"4fce30c060b7b0464ab765e24fee5ecc":"65d612238736eec3794c7e75a6fd362c"}}}
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/n7hbpksb18/out/v1/be5403be4a674a7da8b3c81b1fe79692/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-name="Bein Sports - beIN SPORTS FHD 1" tvg-logo="https://i.ibb.co/TWFK1xM/reduced-20240206-122950.jpg" group-title="AK47Sports - Bein Sports",Bein Sports - beIN SPORTS FHD 1
 #KODIPROP:inputstream=inputstream.adaptive
@@ -3285,42 +3308,12 @@ https://apac-live.akamaized.net/ehyrzisobs/bein_sports_vflow07/index.mpd?hdntl=e
 #KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"d9623774ac5c8c351aafe97c5fe70267":"5164e6d05164a2d65fa8fcc962aa4861"}}}
 https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/5qz8wmdome/out/v1/b9323e853dce427eac214b77bd48a204/cenc.mpd|Origin=https://amazon.com&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
 
-#EXTINF:-1 tvg-name="beIN XtrA - beIN SPORTS Xtra¹⁰⁰" tvg-logo="https://i.ibb.co/TWFK1xM/reduced-20240206-122950.jpg" group-title="AK47Sports - Bein Sports",beIN XtrA - beIN SPORTS Xtra¹⁰⁰
-https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlist.m3u8
-
-#EXTINF:-1 tvg-name="BEIN SPORTS - beIN SPORTS US FHD" tvg-logo="https://i.ibb.co/TWFK1xM/reduced-20240206-122950.jpg" group-title="AK47Sports - Bein Sports",BEIN SPORTS - beIN SPORTS US FHD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|27759a440e8ad821b800b3de00cd5851:1b8743adee559f27845f55e8b4d639fe
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"27759a440e8ad821b800b3de00cd5851":"1b8743adee559f27845f55e8b4d639fe"}}}
-https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/katdnhkzqv/out/v1/2469724fa7754a4da6861d8ba80de958/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="BEIN SPORTS - beIN ESPNAOL FHD" tvg-logo="https://i.ibb.co/TWFK1xM/reduced-20240206-122950.jpg" group-title="AK47Sports - Bein Sports",BEIN SPORTS - beIN ESPNAOL FHD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|74cbe15488783fab07ff8c702fabafcd:bb607803a49c2d6104f845e7886c971c
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"74cbe15488783fab07ff8c702fabafcd":"bb607803a49c2d6104f845e7886c971c"}}}
-https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/e3ozww2yny/out/v1/3a16d07c2cc0444bb8ea10d0483d1ced/cenc.mpd?|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="BEIN SPORTS - beIN SPORTS HD" tvg-logo="https://i.ibb.co/TWFK1xM/reduced-20240206-122950.jpg" group-title="AK47Sports - Bein Sports",BEIN SPORTS - beIN SPORTS HD
-https://bl.rutube.ru/livestream/05550e441b09aeec53e60de66b6c47bf/index.m3u8?s=jJ8GHzeJIzYZUoWBKmzdFw&e=2094509894&scheme=https|user-agent=Mozilla
-
-#EXTINF:-1 tvg-name="BEIN SPORTS - beIN XTRA FHD" tvg-logo="https://i.ibb.co/TWFK1xM/reduced-20240206-122950.jpg" group-title="AK47Sports - Bein Sports",BEIN SPORTS - beIN XTRA FHD
-https://bl.rutube.ru/livestream/05550e441b09aeec53e60de66b6c47bf/index.m3u8?s=hwQ5xTdvvKa3RjqhBJbFQQ&e=2095137026&scheme=https|user-agent=Mozilla
-
 #EXTINF:-1 tvg-name="CBS Station Broadcasting - Link 1" tvg-logo="https://i.ibb.co/zVW6rwxg/images-6.png" group-title="AK47Sports - CBS Sports",CBS Station Broadcasting - Link 1
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|780cb0938d1399fa631bd6c0b868e560:f8529525ed53f542de966ad548c59f9c
 #KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"780cb0938d1399fa631bd6c0b868e560":"f8529525ed53f542de966ad548c59f9c"}}}
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/p04avr57rr/out/v1/25ec3c73680045ce86858d701763a70c/cenc.mpd
-
-#EXTINF:-1 tvg-name="CBS SPORTS - Link 1" tvg-logo="https://i.ibb.co/zVW6rwxg/images-6.png" group-title="AK47Sports - CBS Sports",CBS SPORTS - Link 1
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|00f9f3c0783536b8ce4a30a01a52e082:e926f7d45af4f7d154c990eae6a2d937
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"00f9f3c0783536b8ce4a30a01a52e082":"e926f7d45af4f7d154c990eae6a2d937"}}}
-https://live03p-seg.msf.cdn.mediaset.net/live/ch-c5/c5-dash-widevine.isml/manifest.mpd
 
 #EXTINF:-1 tvg-name="CBS Sports Golazo - CBS NETWORK FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUC40u3agRm6hq2MsANfPjSCQbvhuVC3_FuIMO4s7fMrUDvuucMxmnSC8&s=10" group-title="AK47Sports - CBS Sports",CBS Sports Golazo - CBS NETWORK FHD
 #KODIPROP:inputstream=inputstream.adaptive
@@ -3331,6 +3324,13 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/y8csztrnlv/out/v1
 
 #EXTINF:-1 tvg-name="CBS Sports Golazo - CBS NETWORK HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUC40u3agRm6hq2MsANfPjSCQbvhuVC3_FuIMO4s7fMrUDvuucMxmnSC8&s=10" group-title="AK47Sports - CBS Sports",CBS Sports Golazo - CBS NETWORK HD
 https://tmaxapp.site/8wirwjs76erftg/cbsnet.m3u8
+
+#EXTINF:-1 tvg-name="CBS SPORTS - Link 1" tvg-logo="https://i.ibb.co/zVW6rwxg/images-6.png" group-title="AK47Sports - CBS Sports",CBS SPORTS - Link 1
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|00f9f3c0783536b8ce4a30a01a52e082:e926f7d45af4f7d154c990eae6a2d937
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"00f9f3c0783536b8ce4a30a01a52e082":"e926f7d45af4f7d154c990eae6a2d937"}}}
+https://live03p-seg.msf.cdn.mediaset.net/live/ch-c5/c5-dash-widevine.isml/manifest.mpd
 
 #EXTINF:-1 tvg-name="D SPORTS FHD - DSPORTS + FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRADHtMGtbV6SrPh8yLOlm3DBZhnJEP3nuOMw&s" group-title="AK47Sports - D SPORTS",D SPORTS FHD - DSPORTS + FHD
 #KODIPROP:inputstream=inputstream.adaptive
@@ -3367,12 +3367,12 @@ https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/rgilyeubta/
 #KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"7d88a44bc0255fdc402a1a7c7151545e":"a9968e19c6324e12d285836961421755"}}}
 https://live-pv-ta.amazon.fastly-edge.com/gru-nitro/live/clients/dash/enc/ndgbhivgbd/out/v1/39e5ea4eae884fc2bf8def73527add6a/cenc.mpd
 
-#EXTINF:-1 tvg-name="MOTO GP - Link 1" tvg-logo="https://brandlogos.net/wp-content/uploads/2021/11/sportv-logo.png" group-title="AK47Sports - Sport Tv",MOTO GP - Link 1
+#EXTINF:-1 tvg-name="Sport Tv 1 - Link 1" tvg-logo="https://brandlogos.net/wp-content/uploads/2021/11/sportv-logo.png" group-title="AK47Sports - Sport Tv",Sport Tv 1 - Link 1
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|ec7ee27d83764e4b845c48cca31c8eef:9c0e4191203fccb0fde34ee29999129e
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"ec7ee27d83764e4b845c48cca31c8eef":"9c0e4191203fccb0fde34ee29999129e"}}}
-https://qp-pldt-live-grp-11-prod.akamaized.net/out/u/dr_spotvhd.mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|4bbcff3289d457b4dd5dbdd21221de9a:c4906b9a9f8dda3c0725bddb8c497733
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"4bbcff3289d457b4dd5dbdd21221de9a":"c4906b9a9f8dda3c0725bddb8c497733"}}}
+https://ottb.live.cf.ww.aiv-cdn.net/lhr-nitro/live/dash/enc/m7duvnk2bu/out/v1/d1ad69118b5647309b1eb7213affdb3d/cenc.mpd
 
 #EXTINF:-1 tvg-name="Sport Tv 2 - Link 1" tvg-logo="https://brandlogos.net/wp-content/uploads/2021/11/sportv-logo.png" group-title="AK47Sports - Sport Tv",Sport Tv 2 - Link 1
 #KODIPROP:inputstream=inputstream.adaptive
@@ -3381,19 +3381,19 @@ https://qp-pldt-live-grp-11-prod.akamaized.net/out/u/dr_spotvhd.mpd
 #KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"3de028eafb3b2caffec03be1c1c818b3":"8fbdd8a9ae6748696bb13e547bb093fc"}}}
 https://ablhv3zaaaaaaaammndourvrl7ioa.otte.live.cf.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/dsa3hwuhd1/out/v1/631b48c8d9ea437e8309d1a4b55acef5/cenc.mpd
 
-#EXTINF:-1 tvg-name="Sport Tv 1 - Link 1" tvg-logo="https://brandlogos.net/wp-content/uploads/2021/11/sportv-logo.png" group-title="AK47Sports - Sport Tv",Sport Tv 1 - Link 1
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|4bbcff3289d457b4dd5dbdd21221de9a:c4906b9a9f8dda3c0725bddb8c497733
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"4bbcff3289d457b4dd5dbdd21221de9a":"c4906b9a9f8dda3c0725bddb8c497733"}}}
-https://ottb.live.cf.ww.aiv-cdn.net/lhr-nitro/live/dash/enc/m7duvnk2bu/out/v1/d1ad69118b5647309b1eb7213affdb3d/cenc.mpd
-
 #EXTINF:-1 tvg-name="Sport Tv 3 - Link 1" tvg-logo="https://brandlogos.net/wp-content/uploads/2021/11/sportv-logo.png" group-title="AK47Sports - Sport Tv",Sport Tv 3 - Link 1
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|902e5ec0e3d05e665daa32fc23f4f59e:7b2322a273843921a43e2c61dac7cae3
 #KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"902e5ec0e3d05e665daa32fc23f4f59e":"7b2322a273843921a43e2c61dac7cae3"}}}
 https://otte.live.cf.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/6otiglnptp/out/v1/add7499679b0422cb6791f7701f95ecc/cenc.mpd
+
+#EXTINF:-1 tvg-name="MOTO GP - Link 1" tvg-logo="https://brandlogos.net/wp-content/uploads/2021/11/sportv-logo.png" group-title="AK47Sports - Sport Tv",MOTO GP - Link 1
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|ec7ee27d83764e4b845c48cca31c8eef:9c0e4191203fccb0fde34ee29999129e
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"ec7ee27d83764e4b845c48cca31c8eef":"9c0e4191203fccb0fde34ee29999129e"}}}
+https://qp-pldt-live-grp-11-prod.akamaized.net/out/u/dr_spotvhd.mpd
 
 #EXTINF:-1 tvg-name="RYZ SPORTS - Link 1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfcmUrTLn-MZpfBcUtlRRn2HaFJelS8Z2UJ97VgD7RLA&s=10" group-title="AK47Sports - RYZ SPORTS",RYZ SPORTS - Link 1
 #KODIPROP:inputstream=inputstream.adaptive
@@ -3429,12 +3429,12 @@ https://live03p-seg.msf.cdn.mediaset.net/live/ch-i1/i1-dash-widevine.isml/manife
 #KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"00f9f3c0783536b8ee91704e23b78016":"bfd04d6f544c9cc4d35cb13ab6778587"}}}
 https://live03p-seg.msf.cdn.mediaset.net/live/ch-i1/i1-dash-widevine.isml/manifest_hr.mpd
 
-#EXTINF:-1 tvg-name="Shahid 5 - Link 1" tvg-logo="https://iili.io/fUOoEIs.jpg" group-title="AK47Sports - MBC Shahid",Shahid 5 - Link 1
+#EXTINF:-1 tvg-name="Shahid 2 - AR SP FHD" tvg-logo="https://iili.io/fUOoEIs.jpg" group-title="AK47Sports - MBC Shahid",Shahid 2 - AR SP FHD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|e2df3c205b674360bc6f364ba1090e70:93da2c77bc812bc05a6e20ad8d35ea78
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"e2df3c205b674360bc6f364ba1090e70":"93da2c77bc812bc05a6e20ad8d35ea78"}}}
-https://shahid-sports-5-enc.edgenextcdn.net/out/v1/ae00715d1c2c4432852b44a254c04a3d/index.mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|50a7f3afc00a40b38face4db639d0e4c:ad7000691326064706281a700b7d6714
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"50a7f3afc00a40b38face4db639d0e4c":"ad7000691326064706281a700b7d6714"}}}
+https://shahid-sports-2-enc.edgenextcdn.net/out/v1/589aa6b16ce942388695b5b214f4ae93/index.mpd
 
 #EXTINF:-1 tvg-name="Shahid 3 - Link 1" tvg-logo="https://iili.io/fUOoEIs.jpg" group-title="AK47Sports - MBC Shahid",Shahid 3 - Link 1
 #KODIPROP:inputstream=inputstream.adaptive
@@ -3443,26 +3443,26 @@ https://shahid-sports-5-enc.edgenextcdn.net/out/v1/ae00715d1c2c4432852b44a254c04
 #KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"2b6f6b340aa8467785e4e82f9320fb5a":"8889701d704078c4d910ed1409413d9b"}}}
 https://shahid-sports-3-enc.edgenextcdn.net/out/v1/2658c96bbfa54f339e357fe36361587e/index.mpd
 
+#EXTINF:-1 tvg-name="Shahid 4 - Link 1" tvg-logo="https://iili.io/fUOoEIs.jpg" group-title="AK47Sports - MBC Shahid",Shahid 4 - Link 1
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|6477160076644679af1028534f03f67e:1267f99705113a62c7782c4d5281a7eb
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"6477160076644679af1028534f03f67e":"1267f99705113a62c7782c4d5281a7eb"}}}
+https://shahid-sports-4-enc.edgenextcdn.net/out/v1/f813ab47644d4c41a99285513f6c7409/index.mpd
+
+#EXTINF:-1 tvg-name="Shahid 5 - Link 1" tvg-logo="https://iili.io/fUOoEIs.jpg" group-title="AK47Sports - MBC Shahid",Shahid 5 - Link 1
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|e2df3c205b674360bc6f364ba1090e70:93da2c77bc812bc05a6e20ad8d35ea78
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"e2df3c205b674360bc6f364ba1090e70":"93da2c77bc812bc05a6e20ad8d35ea78"}}}
+https://shahid-sports-5-enc.edgenextcdn.net/out/v1/ae00715d1c2c4432852b44a254c04a3d/index.mpd
+
 #EXTINF:-1 tvg-name="Shahid Sports 1 - MBC FHD" tvg-logo="https://iili.io/fUOoEIs.jpg" group-title="AK47Sports - MBC Shahid",Shahid Sports 1 - MBC FHD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|ab081a704aad41829b1123b09b6ecafd:dd51609092fff15e68b91debf5d591f9
 #KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"ab081a704aad41829b1123b09b6ecafd":"dd51609092fff15e68b91debf5d591f9"}}}
 https://shahid-sports-1-enc.edgenextcdn.net/out/v1/0169cfa282614ebe97ef0201da87bb04/index.mpd
-
-#EXTINF:-1 tvg-name="Shahid Sports 1 - MBC FHD++" tvg-logo="https://iili.io/fUOoEIs.jpg" group-title="AK47Sports - MBC Shahid",Shahid Sports 1 - MBC FHD++
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|50a7f3afc00a40b38face4db639d0e4c:ad7000691326064706281a700b7d6714
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"50a7f3afc00a40b38face4db639d0e4c":"ad7000691326064706281a700b7d6714"}}}
-https://shahid-sports-2-enc.edgenextcdn.net/out/v1/589aa6b16ce942388695b5b214f4ae93/index.mpd
-
-#EXTINF:-1 tvg-name="Shahid Sports 1 - MBC FHD++++" tvg-logo="https://iili.io/fUOoEIs.jpg" group-title="AK47Sports - MBC Shahid",Shahid Sports 1 - MBC FHD++++
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|6477160076644679af1028534f03f67e:1267f99705113a62c7782c4d5281a7eb
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"6477160076644679af1028534f03f67e":"1267f99705113a62c7782c4d5281a7eb"}}}
-https://shahid-sports-4-enc.edgenextcdn.net/out/v1/f813ab47644d4c41a99285513f6c7409/index.mpd
 
 #EXTINF:-1 tvg-name="Laliga Hypermotion ES - LaLiga Hypermotion" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvFBMwrNo2-OsEdH9_rqdXyf3vRu-5AgyWdOA12KlP_B05qt_ckPbV7ws&s=10" group-title="AK47Sports - LALIGA",Laliga Hypermotion ES - LaLiga Hypermotion
 #KODIPROP:inputstream=inputstream.adaptive
@@ -3515,13 +3515,6 @@ https://italiansport-solocalcio-samsung.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="Si Solo Calcio - Sportitalia Plus" tvg-logo="https://iili.io/fgB2691.png" group-title="AK47Sports - Si Solo Calcio",Si Solo Calcio - Sportitalia Plus
 https://amg01370-italiansportcom-sportitalia-rakuten-3hmdb.amagi.tv/amRdirect/ads_pod_type=playerpage_midroll&ads_env=prod&ads_ppid=&ads_rtvid=271861&ads_streaming_id=4f185419-74f6-4564-8ea9-4cdc60746e2f&ads_amagi_channel=781&ads_device_type=web&ads_device_model=&ads_device_year=&ads_player_width=&ads_rtv_content_language=ita&ads_market=it&ads_rtv_content_id=3741&ads_device_make=&ads_user_type=visitor&ads_content_classification=6&ads_gdpr_consent=&ads_device_lmt=1&ads_player_height=&uid=1gnmqg5gu-qsvc-bfo-gaq3-3dgjgexshpe/hls/amagi_hls_data_rakutenAA-sportitalia-rakuten/CDN/master.m3u8
 
-#EXTINF:-1 tvg-name="SPORT 2 - Sport CZ FHD" tvg-logo="https://7sport.sk/wp-content/uploads/2023/02/sport1.png" group-title="AK47Sports - Sport CZ",SPORT 2 - Sport CZ FHD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"11223344556677889900112233445566":"4b80724d0ef86bcb2c21f7999d67739d"}}}
-https://dash2.antik.sk/stream/nvidia_sport2/playlist_cenc.mpd
-
 #EXTINF:-1 tvg-name="SPORT 1 - SPORT1 CZ FHD" tvg-logo="https://7sport.sk/wp-content/uploads/2023/02/sport1.png" group-title="AK47Sports - Sport CZ",SPORT 1 - SPORT1 CZ FHD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -3529,20 +3522,15 @@ https://dash2.antik.sk/stream/nvidia_sport2/playlist_cenc.mpd
 #KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"11223344556677889900112233445566":"4b80724d0ef86bcb2c21f7999d67739d"}}}
 https://dash2.antik.sk/stream/nvidia_sport_1/playlist_cenc.mpd
 
+#EXTINF:-1 tvg-name="SPORT 1 - SPORT2 TV CZ FHD" tvg-logo="https://7sport.sk/wp-content/uploads/2023/02/sport1.png" group-title="AK47Sports - Sport CZ",SPORT 1 - SPORT2 TV CZ FHD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|11223344556677889900112233445566:4b80724d0ef86bcb2c21f7999d67739d
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"11223344556677889900112233445566":"4b80724d0ef86bcb2c21f7999d67739d"}}}
+https://dash2.antik.sk/stream/nvidia_sport2/playlist_cenc.mpd
+
 #EXTINF:-1 tvg-name="SPORT 1 - SPORT TV 1 HD" tvg-logo="https://7sport.sk/wp-content/uploads/2023/02/sport1.png" group-title="AK47Sports - Sport CZ",SPORT 1 - SPORT TV 1 HD
 http://88.212.15.19/live/test_sport1_25p/playlist.m3u8
-
-#EXTINF:-1 tvg-name="Fight Network - xx" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREzlm7yDXqRJUlldVziSnSHDz9AnLsuvl0MGu1YCO28xzt6rrAqX0XI9oO&s=10" group-title="AK47Sports - BOXING",Fight Network - xx
-https://dbrb49pjoymg4.cloudfront.net/10001/99951132/hls/master.m3u8?ads.xumo_channelId=99951132
-
-#EXTINF:-1 tvg-name="UFC - Link 1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToDR9k47Qbgvnr5-X6_MFRp68YQ-coKFv7UPdZz8PkoeYQsKiHAMC5qzhS&s=10" group-title="AK47Sports - BOXING",UFC - Link 1
-https://dbrb49pjoymg4.cloudfront.net/10001/99951134/hls/playlist.m3u8?ads.xumo_channelId=99951134
-
-#EXTINF:-1 tvg-name="WWE - Link 1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQomhW6tNyiYUap3zvSZxeSUlk4qdxii4zeOg5Rf_3QYdlgM9nH4r-SKx7v&s=10" group-title="AK47Sports - BOXING",WWE - Link 1
-https://dpv6ceilvhyrw.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-7ufe851j0vqbg/playlist.m3u8
-
-#EXTINF:-1 tvg-name="PFL - Link 1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDPj3whL7pK-3yOyrbGH-OlC2ciYu_suuh6w&s" group-title="AK47Sports - BOXING",PFL - Link 1
-https://d2irko5f9gt1c5.cloudfront.net/10008/99951203/hls/playlist.m3u8?ads.xumo_channelId=99951203
 
 #EXTINF:-1 tvg-name="UFC - Link 1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTB7xdDPlKJ6ElEGSTjEYAMEaBkYO2MF82GcJooRDV84rBiZt7CZXQuWKc&s=10" group-title="AK47Sports - BOXING",UFC - Link 1
 #KODIPROP:inputstream=inputstream.adaptive
@@ -3551,25 +3539,27 @@ https://d2irko5f9gt1c5.cloudfront.net/10008/99951203/hls/playlist.m3u8?ads.xumo_
 #KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"{n    "keys"":"[n        {n            "kty": "oct",n            "k": "mnw1ezztgishxsuakdiicq",n            "kid": "ynwiquuvtauaao5d8kosya"n        }n    ],n    "type": "temporary"n}"}}}
 https://tglmp02.akamaized.net/out/v1/3170252e3fb0453085f2f4b0f8401a6b/manifest.mpd
 
+#EXTINF:-1 tvg-name="Swerve Combat - Link 1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9r8QK_JyKeIOBAJtamOFiV6dRe11oxD5Jpw&s" group-title="AK47Sports - BOXING",Swerve Combat - Link 1
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|1918ddf008413696077e06138983c5f9:2d66e0d80ca9ac6ad8b8c230a97f74b4
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"1918ddf008413696077e06138983c5f9":"2d66e0d80ca9ac6ad8b8c230a97f74b4"}}}
+https://ottb.live.cf.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/lbgomzfdel/out/v1/99687c04728943498f884d9bf6a0c837/cenc.mpd
+
+#EXTINF:-1 tvg-name="Swerve Combat - Link 2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9r8QK_JyKeIOBAJtamOFiV6dRe11oxD5Jpw&s" group-title="AK47Sports - BOXING",Swerve Combat - Link 2
+https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/swerve-combat/playlist.m3u8
+
+#EXTINF:-1 tvg-name="UFC - Link 1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcToDR9k47Qbgvnr5-X6_MFRp68YQ-coKFv7UPdZz8PkoeYQsKiHAMC5qzhS&s=10" group-title="AK47Sports - BOXING",UFC - Link 1
+https://dbrb49pjoymg4.cloudfront.net/10001/99951134/hls/playlist.m3u8?ads.xumo_channelId=99951134
+
 #EXTINF:-1 tvg-name="UNBEATEN - HD STREAM" tvg-logo="https://i.ibb.co/n3sjJ1d/unbeaten.png" group-title="AK47Sports - BOXING",UNBEATEN - HD STREAM
 https://cdn-uw2-prod.tsv2.amagi.tv/linear/amg00721-inverleigh-unbeaten-lges/playlist.m3u8
 
-#EXTINF:-1 tvg-name="COMBATE GLOBAL - Link 1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR0RE6SoPasVYTVfOGbKsrFlP9mmyj_IMvkjBBflQpa4tDg2S9UwvJ8wGsf&s=10" group-title="AK47Sports - BOXING",COMBATE GLOBAL - Link 1
+#EXTINF:-1 tvg-name="Combate Global - Link 1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQm4g28NQ3nDoy2xD1FTl1NHrmFQI6Dr7JiBF9Dl21vRG3-ZIikAsTRLGA&s=10" group-title="AK47Sports - BOXING",Combate Global - Link 1
 https://d1u6wgaa8xb3mk.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-9fazlfu4at6aj/server/distrib/QDLoJT9yeWXS4WJP6/zuvPJYoOOdEMDNF2j2mvmg.u11pIHHxg4zn_J5_7NMwCvbxoAihWCJsSeWRKxhEKeoFgynWSWKVB3Jj4tTtIZWWcoaFPXDCjGvkNCD5r3qc8iuea_TCCOedUj2PegrO6kozyyjPsrlkz2DJ_dCfvxqdTxvlzkjhMHtTFaBoYlyZQf7MVggFEv4XSUNSJIBMujHhn5guG50Cdd9mIqIzFjbAxl4RiWCqeweKVNSQFxI-PA/manifest.m3u8
 
-#EXTINF:-1 tvg-name="HBO Boxing - Link 1" tvg-logo="h" group-title="AK47Sports - BOXING",HBO Boxing - Link 1
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|a4b2fe10c9d62d32220e8ea2dceda6f9:e6e1173c892f7fbd60a37a76a78935cb
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"a4b2fe10c9d62d32220e8ea2dceda6f9":"e6e1173c892f7fbd60a37a76a78935cb"}}}
-https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/9a6uh9e0rz/out/v1/4ca8071b437142ffb1bea21340b0ba05/cenc.mpd
-
-#EXTINF:-1 tvg-name="TNA Impect - Link 1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdixVMsKZ520KGdUdpp8_Na_a0JefL8R-7LQ&s" group-title="AK47Sports - BOXING",TNA Impect - Link 1
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|0b3078f110af847bcbd17f0055ebdfe3:7a508691533bb75e71ec2e2cd694459d
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"0b3078f110af847bcbd17f0055ebdfe3":"7a508691533bb75e71ec2e2cd694459d"}}}
-https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/wgd1hgui8j/out/v1/5a8f361959cc446c8d0f419884351dc0/cenc.mpd
+#EXTINF:-1 tvg-name="DKN - Link 1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXLG5EnnAzPXO4IohV4yqT3e0oBTcby56eFB_M8F1Vag&s=10" group-title="AK47Sports - BOXING",DKN - Link 1
+https://d2irko5f9gt1c5.cloudfront.net/10008/99951265/hls/playlist.m3u8?ads.xumo_channelId=99951265
 
 #EXTINF:-1 tvg-name="One Friday Fights - One Fight FHD" tvg-logo="https://i.ibb.co/qfjhxpT/20260313-084834.png" group-title="AK47Sports - BOXING",One Friday Fights - One Fight FHD
 #KODIPROP:inputstream=inputstream.adaptive
@@ -3588,18 +3578,27 @@ https://v4-pan-n79-cdn-01.live.cdn.cgates.lt/live/dash/561402/index.mpd
 #EXTINF:-1 tvg-name="One Friday Fights - HD QUALITY" tvg-logo="https://i.ibb.co/qfjhxpT/20260313-084834.png" group-title="AK47Sports - BOXING",One Friday Fights - HD QUALITY
 https://fastly.live.brightcove.com/1850722103624061910/ap-southeast-1/6195549636001/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJob3N0IjoiaTE3dzIxLmVncmVzcy5zYjBmOGsiLCJhY2NvdW50X2lkIjoiNjE5NTU0OTYzNjAwMSIsImVobiI6ImZhc3RseS5saXZlLmJyaWdodGNvdmUuY29tIiwiaXNzIjoiYmxpdmUtcGxheWJhY2stc291cmNlLWFwaSIsInN1YiI6InBhdGhtYXB0b2tlbiIsImF1ZCI6WyI2MTk1NTQ5NjM2MDAxIl0sImp0aSI6IjE4NTA3MjIxMDM2MjQwNjE5MTAifQ.MQrZwY5puqZGRgWL843gOZ-Y7i2jUGB5McfZKwoOB1I/playlist-hls.m3u8
 
-#EXTINF:-1 tvg-name="DKN - Link 1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTXLG5EnnAzPXO4IohV4yqT3e0oBTcby56eFB_M8F1Vag&s=10" group-title="AK47Sports - BOXING",DKN - Link 1
-https://d2irko5f9gt1c5.cloudfront.net/10008/99951265/hls/playlist.m3u8?ads.xumo_channelId=99951265
-
-#EXTINF:-1 tvg-name="Swerve Combat - Link 1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9r8QK_JyKeIOBAJtamOFiV6dRe11oxD5Jpw&s" group-title="AK47Sports - BOXING",Swerve Combat - Link 1
+#EXTINF:-1 tvg-name="TNA Impect - Link 1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRdixVMsKZ520KGdUdpp8_Na_a0JefL8R-7LQ&s" group-title="AK47Sports - BOXING",TNA Impect - Link 1
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|1918ddf008413696077e06138983c5f9:2d66e0d80ca9ac6ad8b8c230a97f74b4
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"1918ddf008413696077e06138983c5f9":"2d66e0d80ca9ac6ad8b8c230a97f74b4"}}}
-https://ottb.live.cf.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/lbgomzfdel/out/v1/99687c04728943498f884d9bf6a0c837/cenc.mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|0b3078f110af847bcbd17f0055ebdfe3:7a508691533bb75e71ec2e2cd694459d
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"0b3078f110af847bcbd17f0055ebdfe3":"7a508691533bb75e71ec2e2cd694459d"}}}
+https://otte.cache.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/wgd1hgui8j/out/v1/5a8f361959cc446c8d0f419884351dc0/cenc.mpd
 
-#EXTINF:-1 tvg-name="Swerve Combat - Link 2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR9r8QK_JyKeIOBAJtamOFiV6dRe11oxD5Jpw&s" group-title="AK47Sports - BOXING",Swerve Combat - Link 2
-https://d35j504z0x2vu2.cloudfront.net/v1/master/0bc8e8376bd8417a1b6761138aa41c26c7309312/swerve-combat/playlist.m3u8
+#EXTINF:-1 tvg-name="Fight Network - xx" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcREzlm7yDXqRJUlldVziSnSHDz9AnLsuvl0MGu1YCO28xzt6rrAqX0XI9oO&s=10" group-title="AK47Sports - BOXING",Fight Network - xx
+https://dbrb49pjoymg4.cloudfront.net/10001/99951132/hls/master.m3u8?ads.xumo_channelId=99951132
+
+#EXTINF:-1 tvg-name="WWE - Link 1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQomhW6tNyiYUap3zvSZxeSUlk4qdxii4zeOg5Rf_3QYdlgM9nH4r-SKx7v&s=10" group-title="AK47Sports - BOXING",WWE - Link 1
+https://dpv6ceilvhyrw.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-7ufe851j0vqbg/playlist.m3u8
+
+#EXTINF:-1 tvg-name="WWE NXT - WWE5 TV LIVE" tvg-logo="https://i.ibb.co/jPMHTs55/20260310-202452.png" group-title="AK47Sports - BOXING",WWE NXT - WWE5 TV LIVE
+https://jellyfin.fromthyheart.site/dailymotion/live/playlist/5.m3u8
+
+#EXTINF:-1 tvg-name="WWE NXT - HD4 QUALITY" tvg-logo="https://i.ibb.co/jPMHTs55/20260310-202452.png" group-title="AK47Sports - BOXING",WWE NXT - HD4 QUALITY
+https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8
+
+#EXTINF:-1 tvg-name="PFL - Link 1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSDPj3whL7pK-3yOyrbGH-OlC2ciYu_suuh6w&s" group-title="AK47Sports - BOXING",PFL - Link 1
+https://d2irko5f9gt1c5.cloudfront.net/10008/99951203/hls/playlist.m3u8?ads.xumo_channelId=99951203
 
 #EXTINF:-1 tvg-name="Monday Night RAW - HD5 QUALITY WWE" tvg-logo="https://i.ibb.co/4R6j8XK0/WWE-Logo-svg.png" group-title="AK47Sports - BOXING",Monday Night RAW - HD5 QUALITY WWE
 https://jellyfin.fromthyheart.site/dailymotion/live/playlist/5.m3u8https://jellyfin.fromthyheart.site/dailymotion/live/playlist/5.m3u8
@@ -3619,11 +3618,28 @@ https://ubuntu.fromthyheart.site/dailymotion/live/playlist/6.m3u8
 #EXTINF:-1 tvg-name="Monday Night RAW - RAW 2" tvg-logo="https://i.ibb.co/4R6j8XK0/WWE-Logo-svg.png" group-title="AK47Sports - BOXING",Monday Night RAW - RAW 2
 https://ubuntu.fromthyheart.site/dailymotion/live/playlist/5.m3u8
 
-#EXTINF:-1 tvg-name="Monday Night RAW - RAW 3" tvg-logo="https://i.ibb.co/4R6j8XK0/WWE-Logo-svg.png" group-title="AK47Sports - BOXING",Monday Night RAW - RAW 3
-https://ubuntu.fromthyheart.site/dailymotion/live/playlist/4.m3u8
+#EXTINF:-1 tvg-name="AEW DYNAMIC - FOX SPORTS FHD" tvg-logo="https://i.ibb.co/jPLdK3bM/aewlogo24b.png" group-title="AK47Sports - BOXING",AEW DYNAMIC - FOX SPORTS FHD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|9f327d24c66fbd84e15ab5c9ead7c7a4:83837185529c0c4048f81386c2d36426
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"9f327d24c66fbd84e15ab5c9ead7c7a4":"83837185529c0c4048f81386c2d36426"}}}
+https://otte.cache.aiv-cdn.net/bom-nitro/live/dash/enc/fdx74zqzhu/out/v1/7d7a8c6981a842b98a683e9fbfe51d17/cenc.mpd
 
-#EXTINF:-1 tvg-name="WWE NXT - WWE5 TV LIVE" tvg-logo="https://i.ibb.co/jPMHTs55/20260310-202452.png" group-title="AK47Sports - BOXING",WWE NXT - WWE5 TV LIVE
-https://jellyfin.fromthyheart.site/dailymotion/live/playlist/5.m3u8
+#EXTINF:-1 tvg-name="AEW DYNAMIC - HD QUALITY 2" tvg-logo="https://i.ibb.co/jPLdK3bM/aewlogo24b.png" group-title="AK47Sports - BOXING",AEW DYNAMIC - HD QUALITY 2
+https://serendipity.loreofeldenring.site/dailymotion/live/playlist/14.m3u8
+
+#EXTINF:-1 tvg-name="AEW DYNAMIC - TV LIVE WWE" tvg-logo="https://i.ibb.co/jPLdK3bM/aewlogo24b.png" group-title="AK47Sports - BOXING",AEW DYNAMIC - TV LIVE WWE
+https://sauce.loreofeldenring.site/dailymotion/live/playlist/11.m3u8
+
+#EXTINF:-1 tvg-name="HBO Boxing - Link 1" tvg-logo="h" group-title="AK47Sports - BOXING",HBO Boxing - Link 1
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|a4b2fe10c9d62d32220e8ea2dceda6f9:e6e1173c892f7fbd60a37a76a78935cb
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"a4b2fe10c9d62d32220e8ea2dceda6f9":"e6e1173c892f7fbd60a37a76a78935cb"}}}
+https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/9a6uh9e0rz/out/v1/4ca8071b437142ffb1bea21340b0ba05/cenc.mpd
+
+#EXTINF:-1 tvg-name="StrongMan CL - Link 1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSceP5vkfjvZcJ4M7N49z2raGzcLgvMjrjvMGPxOz_41apLha0hv4GrnBRJ&s=10" group-title="AK47Sports - BOXING",StrongMan CL - Link 1
+https://d2irko5f9gt1c5.cloudfront.net/10008/99951180/hls/playlist.m3u8?ads.xumo_channelId=99951180
 
 #EXTINF:-1 tvg-name="Friday Night SmackDown - SPORT CAST FHD5" tvg-logo="https://www.wwe.com/f/styles/wwe_show_logo_l/public/all/2024/09/Smackdown_LOGO--c8e0b09904cb1356d309a8ea2acb0422.png" group-title="AK47Sports - BOXING",Friday Night SmackDown - SPORT CAST FHD5
 https://melancholy.fromthyheart.site/dailymotion/live/playlist/5.m3u8
@@ -3648,22 +3664,6 @@ https://edgestream1.pro/hls/zeuryuegn48.m3u8|User-Agent=Mozilla/5.0 (Windows NT 
 
 #EXTINF:-1 tvg-name="Friday Night SmackDown - SmackDown HD" tvg-logo="https://www.wwe.com/f/styles/wwe_show_logo_l/public/all/2024/09/Smackdown_LOGO--c8e0b09904cb1356d309a8ea2acb0422.png" group-title="AK47Sports - BOXING",Friday Night SmackDown - SmackDown HD
 https://raw.githubusercontent.com/athenapanda26/hls/refs/heads/main/smack.m3u8
-
-#EXTINF:-1 tvg-name="StrongMan CL - Link 1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSceP5vkfjvZcJ4M7N49z2raGzcLgvMjrjvMGPxOz_41apLha0hv4GrnBRJ&s=10" group-title="AK47Sports - BOXING",StrongMan CL - Link 1
-https://d2irko5f9gt1c5.cloudfront.net/10008/99951180/hls/playlist.m3u8?ads.xumo_channelId=99951180
-
-#EXTINF:-1 tvg-name="AEW DYNAMIC - FOX SPORTS FHD" tvg-logo="https://i.ibb.co/jPLdK3bM/aewlogo24b.png" group-title="AK47Sports - BOXING",AEW DYNAMIC - FOX SPORTS FHD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|9f327d24c66fbd84e15ab5c9ead7c7a4:83837185529c0c4048f81386c2d36426
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"9f327d24c66fbd84e15ab5c9ead7c7a4":"83837185529c0c4048f81386c2d36426"}}}
-https://otte.cache.aiv-cdn.net/bom-nitro/live/dash/enc/fdx74zqzhu/out/v1/7d7a8c6981a842b98a683e9fbfe51d17/cenc.mpd
-
-#EXTINF:-1 tvg-name="AEW DYNAMIC - HD QUALITY 2" tvg-logo="https://i.ibb.co/jPLdK3bM/aewlogo24b.png" group-title="AK47Sports - BOXING",AEW DYNAMIC - HD QUALITY 2
-https://serendipity.loreofeldenring.site/dailymotion/live/playlist/14.m3u8
-
-#EXTINF:-1 tvg-name="AEW DYNAMIC - TV LIVE WWE" tvg-logo="https://i.ibb.co/jPLdK3bM/aewlogo24b.png" group-title="AK47Sports - BOXING",AEW DYNAMIC - TV LIVE WWE
-https://sauce.loreofeldenring.site/dailymotion/live/playlist/11.m3u8
 
 #EXTINF:-1 tvg-name="Show 1 - SPORTS1 FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcReAQVfHidgW19PIP6MKtf25zy171RyvMR-yTfsmVbwj1kvwM4wbLS13sGm&s=10" group-title="AK47Sports - Sport Germany",Show 1 - SPORTS1 FHD
 #KODIPROP:inputstream=inputstream.adaptive
@@ -22678,24 +22678,8 @@ http://edge02.cdn.omxx.net/live/nl/nl/unit/ziggo_sport_1/index.m3u8
 #EXTINF:-1 tvg-name="Zona DAZN (1080p)" tvg-logo="https://i.imgur.com/Jop3Vip.png" group-title="AK47Sports - Sports",Zona DAZN (1080p)
 http://edge02.cdn.omxx.net/live/it/it/dazn/dazn-1/index.m3u8
 
-#EXTINF:-1 tvg-name="UNICABLE - Link 1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKIS4fKvnnyXpF-fzOatiFhIfC1I0q_CsS5aNsdTlgBw&s" group-title="AK47Sports - AK TV",UNICABLE - Link 1
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|127c86bdc5eb6ef9065f265048870ce0:3b99e182e1e700aad17b57c0ff6faebb
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"127c86bdc5eb6ef9065f265048870ce0":"3b99e182e1e700aad17b57c0ff6faebb"}}}
-https://live-pv-ta.amazon.fastly-edge.com/iad-nitro/live/clients/dash/enc/rgx3cl4qyp/out/v1/11445a00c6cb4ddabf440068396cd2f0/cenc.mpd
-
-#EXTINF:-1 tvg-name="LUCAS - Link 1" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/30b5156f5206356ea7e928eedcbc7667.webp" group-title="AK47Sports - AK TV",LUCAS - Link 1
-https://stmv1.srvif.com/lucastv/lucastv/playlist.m3u8
-
-#EXTINF:-1 tvg-name="Spacetoon Arabic - Link 1" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/8a425964feb986fdaf10f60b574f49e9.webp" group-title="AK47Sports - AK TV",Spacetoon Arabic - Link 1
-https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u8
-
 #EXTINF:-1 tvg-name="Solo Musica - Link 1" tvg-logo="https://img.sofascore.com/api/v1/team/4891/image" group-title="AK47Sports - AK TV",Solo Musica - Link 1
 https://d2glyu450vvghm.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-21u4g5cjglv02/sm.m3u8
-
-#EXTINF:-1 tvg-name="KIKA TV - Link 1" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/c8d37040cad3ba8721c9f5a809e16c6f.webp" group-title="AK47Sports - AK TV",KIKA TV - Link 1
-https://dash4.antik.sk/live/test_kika_tizen/playlist.m3u8
 
 #EXTINF:-1 tvg-name="AMC TV - Link 1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKIS4fKvnnyXpF-fzOatiFhIfC1I0q_CsS5aNsdTlgBw&s" group-title="AK47Sports - AK TV",AMC TV - Link 1
 #KODIPROP:inputstream=inputstream.adaptive
@@ -22704,8 +22688,18 @@ https://dash4.antik.sk/live/test_kika_tizen/playlist.m3u8
 #KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"3290efe4c5cf67165e846a0742c22cd9":"ddb94463c46af6037432fc026339c09d"}}}
 https://otte.live.fly.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/fgrjsgdqg3/out/v1/4a69574b0c0e4db394a55968f3d5b445/cenc.mpd
 
+#EXTINF:-1 tvg-name="LU CAST TV - Link 1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKIS4fKvnnyXpF-fzOatiFhIfC1I0q_CsS5aNsdTlgBw&s" group-title="AK47Sports - AK TV",LU CAST TV - Link 1
+https://stmv1.srvif.com/lucastv/lucastv/playlist.m3u8
+
 #EXTINF:-1 tvg-name="Duck - Link 1" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/85a3d13340aa5339f8eeec292f31e55f.webp" group-title="AK47Sports - AK TV",Duck - Link 1
 https://mmm-dk.otteravision.com/DexaYJdJXkLqFxTK_DuckTVHDSAMS/DuckTVHDSAMS.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-name="UNICABLE - Link 1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQKIS4fKvnnyXpF-fzOatiFhIfC1I0q_CsS5aNsdTlgBw&s" group-title="AK47Sports - AK TV",UNICABLE - Link 1
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|127c86bdc5eb6ef9065f265048870ce0:3b99e182e1e700aad17b57c0ff6faebb
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"127c86bdc5eb6ef9065f265048870ce0":"3b99e182e1e700aad17b57c0ff6faebb"}}}
+https://live-pv-ta.amazon.fastly-edge.com/iad-nitro/live/clients/dash/enc/rgx3cl4qyp/out/v1/11445a00c6cb4ddabf440068396cd2f0/cenc.mpd
 
 #EXTINF:-1 tvg-name="RIC TV - Link 1" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/de73b34a7570bc26d3dee3b33fb7ce3b.webp" group-title="AK47Sports - AK TV",RIC TV - Link 1
 https://rictv.iptv-playoutcenter.de/rictv/rictv-web/playlist.m3u8
@@ -22719,6 +22713,12 @@ https://d3b73b34o7cvkq.cloudfront.net/v1/master/3722c60a815c199d9c0ef36c5b73da68
 #KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|b895f8398b3b44518d8621a398955f92:52de81ee55dffe8d0dd1a25d9ebf4460
 #KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"b895f8398b3b44518d8621a398955f92":"52de81ee55dffe8d0dd1a25d9ebf4460"}}}
 https://cache07.zapitv.com/live/eds_c2/cocina_hd/dash_live_ez/cocina_hd.mpd
+
+#EXTINF:-1 tvg-name="Spacetoon Arabic - Link 1" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/8a425964feb986fdaf10f60b574f49e9.webp" group-title="AK47Sports - AK TV",Spacetoon Arabic - Link 1
+https://live-uae-next.spacetoongo.com/ST_MENA_NEXT/hls/r9p2hjipmw2kl.m3u8
+
+#EXTINF:-1 tvg-name="KIKA TV - Link 1" tvg-logo="https://www.cxtv.com.br/img/Tvs/Logo/webp-m/c8d37040cad3ba8721c9f5a809e16c6f.webp" group-title="AK47Sports - AK TV",KIKA TV - Link 1
+https://dash4.antik.sk/live/test_kika_tizen/playlist.m3u8
 
 #EXTINF:-1 tvg-name="Canal 5" tvg-logo="https://i.ibb.co/V310Z0q/canal5.png" group-title="AK47Sports - Ziggo",Canal 5
 #KODIPROP:inputstream=inputstream.adaptive
@@ -53622,9 +53622,6 @@ https://tvsen6.aynaott.com/AbcNews/index.m3u8?e=1784102541&u=ee5437a7-c16b-4700-
 #EXTINF:-1 tvg-name="Sky News" tvg-logo="https://s3.aynaott.com/storage/69d8281f965475f3293a3e30de8c0ccb" group-title="AK47Sports - News",Sky News
 https://tvsen5.aynaott.com/skynews/index.m3u8?e=1784102543&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=adcd9273f21cb19a982ad314a5367a29
 
-#EXTINF:-1 tvg-name="NHK World" tvg-logo="https://s3.aynaott.com/storage/d969a37a7e1bbd49449ae092d34f0549" group-title="AK47Sports - News",NHK World
-https://tvsen6.aynaott.com/xfJ3PuYS/index.m3u8?e=1784102545&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=dbc117649b51bf27bb2048647c01a038
-
 #EXTINF:-1 tvg-name="Wion" tvg-logo="https://s3.aynaott.com/storage/671cfb22f8d0362ae01403b6e748f2e2" group-title="AK47Sports - News",Wion
 https://d7x8z4yuq42qn.cloudfront.net/index_7.m3u8
 
@@ -53639,6 +53636,9 @@ https://tvsen6.aynaott.com/faGd3tuq/index.m3u8?e=1784102553&u=ee5437a7-c16b-4700
 
 #EXTINF:-1 tvg-name="India Today" tvg-logo="https://s3.aynaott.com/storage/49b496bca6d7c67d53431e9238f83397" group-title="AK47Sports - News",India Today
 https://feeds.intoday.in/hltapps/api/master.m3u8
+
+#EXTINF:-1 tvg-name="News 1 India" tvg-logo="https://s3.aynaott.com/storage/c643b3f7d7f79ad3913b5d2037f13a88" group-title="AK47Sports - News",News 1 India
+https://tvsen6.aynaott.com/TaVfw58T/index.m3u8?e=1784102555&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=48799eef4dce6bc5c63337d0e5a2312c
 
 #EXTINF:-1 tvg-name="Sadhna Prime News" tvg-logo="https://s3.aynaott.com/storage/80e4113d034ad20bcbea341dcb4ae27e" group-title="AK47Sports - News",Sadhna Prime News
 https://tvsen6.aynaott.com/WZUs6gAU/index.m3u8?e=1784102556&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=49ac20f3ecb8e9577b16afd7195615fa
@@ -53664,35 +53664,17 @@ https://tvsen6.aynaott.com/3abnkids/index.m3u8?e=1784102588&u=ee5437a7-c16b-4700
 #EXTINF:-1 tvg-name="Rongeen TV" tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="AK47Sports - Kids",Rongeen TV
 https://server.thelegitpro.in/rongeentv/rongeentv/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 tvg-name="9x Jalwa" tvg-logo="https://s3.aynaott.com/storage/d2d8f00a60dc64dad6c0181cd86f7869" group-title="AK47Sports - Hindi",9x Jalwa
-https://tvsen6.aynaott.com/CiPT1VTG8bVekeAZiibd/index.m3u8?e=1784102591&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=6ff3e5a92d4d71f3fc281780d3831c05
-
-#EXTINF:-1 tvg-name="Goldmines" tvg-logo="https://s3.aynaott.com/storage/9d0cda929d2a459842a85cce47442776" group-title="AK47Sports - Hindi",Goldmines
-https://tvsen6.aynaott.com/hKrngve2/index.m3u8?e=1784102592&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=c2995b4981869497cd8659e3a739f2d1
-
-#EXTINF:-1 tvg-name="Goldmines Movies" tvg-logo="https://s3.aynaott.com/storage/f8d9220406fa9ae79006914639f52e9b" group-title="AK47Sports - Hindi",Goldmines Movies
-https://tvsen6.aynaott.com/FsD43fcG/index.m3u8?e=1784102593&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=5da1770fba3540984206a834fafb382a
-
-#EXTINF:-1 tvg-name="Goldmines Bollywood" tvg-logo="https://s3.aynaott.com/storage/e92e9e2fb70909f3dd30a8d89e644119" group-title="AK47Sports - Hindi",Goldmines Bollywood
-https://tvsen6.aynaott.com/55xNrLdf/index.m3u8?e=1784102593&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=bdf9e0d52656d2f220337254a719a208
-
-#EXTINF:-1 tvg-name="Dangal 2" tvg-logo="https://s3.aynaott.com/storage/67b12df982bbb07b6a5af35d691dbb54" group-title="AK47Sports - Hindi",Dangal 2
-https://tvsen6.aynaott.com/U8SSRsqP/index.m3u8?e=1784102594&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=e51e1a1419a8e13a78b319b915184125
-
-#EXTINF:-1 tvg-name="Dangal" tvg-logo="https://s3.aynaott.com/storage/cb1c3e153b951760fb0396cd27b8a715" group-title="AK47Sports - Hindi",Dangal
-https://tvsen6.aynaott.com/uS9QwrbB/index.m3u8?e=1784102594&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=1f2a210560b673b66b0d398f2d6fc2fd
-
 #EXTINF:-1 tvg-name="Shemaroo TV" tvg-logo="https://s3.aynaott.com/storage/c63628e7301ba1eded68c0f75ab8d903" group-title="AK47Sports - Hindi",Shemaroo TV
 https://tvsen6.aynaott.com/D3NDt6gn/index.m3u8?e=1784102595&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=2347b8a1b6f0ba558b12440528ea38a5
+
+#EXTINF:-1 tvg-name="The Q" tvg-logo="https://s3.aynaott.com/storage/5e07d993dda4763f4c35125fb9734e72" group-title="AK47Sports - Hindi",The Q
+https://tvsen6.aynaott.com/3PjZZahm/index.m3u8?e=1784102596&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=92ddc6a5821e135aef133dbd8b8b6fc7
 
 #EXTINF:-1 tvg-name="Dhinchaak" tvg-logo="https://s3.aynaott.com/storage/f4edcca7247bbb4a263a51d7ebb82282" group-title="AK47Sports - Hindi",Dhinchaak
 https://tvsen6.aynaott.com/a2cKGQtB/index.m3u8?e=1784102597&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=18f202477e23fba0f1d6d5e94ac5c4f3
 
 #EXTINF:-1 tvg-name="Hindi Movie Classic 24" tvg-logo="https://s3.aynaott.com/storage/3132515182ec50091b496fe515564084" group-title="AK47Sports - Hindi",Hindi Movie Classic 24
 https://vods2.aynaott.com/hindimovies/index.m3u8
-
-#EXTINF:-1 tvg-name="Manoranjan TV" tvg-logo="https://s3.aynaott.com/storage/1a62a70103bac9999411a72b8a8b7ccc" group-title="AK47Sports - Hindi",Manoranjan TV
-https://tvsen6.aynaott.com/vhu6qz5Nsd/index.m3u8?e=1784102598&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=a7992b8a768b673dd9befef8df89c6e8
 
 #EXTINF:-1 tvg-name="Adventure Earth" tvg-logo="https://s3.aynaott.com/storage/13c04e44967d653c70eac9670b47fa5d" group-title="AK47Sports - English",Adventure Earth
 https://autentic-adventure-earth-1-eu.rakuten.wurl.tv/playlist.m3u8
@@ -53733,9 +53715,6 @@ https://tvsen6.aynaott.com/RDSSocialTV/index.m3u8?e=1784102624&u=ee5437a7-c16b-4
 #EXTINF:-1 tvg-name="Discover Pikstan" tvg-logo="https://s3.aynaott.com/storage/1b9208802bbf0cc01f1e8319b0ec633d" group-title="AK47Sports - Weather",Discover Pikstan
 https://livecdn.live247stream.com/discoverpakistan/web/playlist.m3u8
 
-#EXTINF:-1 tvg-name="Sangeet Bangla" tvg-logo="https://s3.aynaott.com/storage/80424ce0682e14e7d51e28de33d5f380" group-title="AK47Sports - Music",Sangeet Bangla
-https://tvsen6.aynaott.com/hT5jHczt/index.m3u8?e=1784102630&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=36c90e8e5a1cee8374378d93fb7c4971
-
 #EXTINF:-1 tvg-name="Hindi Hits HD" tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="AK47Sports - Music",Hindi Hits HD
 http://146.59.253.52:8080/hindihitshd/index.m3u8
 
@@ -53745,14 +53724,14 @@ http://bitcdn-kronehit.bitmovin.com/v2/hls/chunklist_b3128000.m3u8
 #EXTINF:-1 tvg-name="TNT Music" tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="AK47Sports - Music",TNT Music
 https://tntm.mediacdn.ru/cdn/tntmusic/playlist.m3u8
 
-#EXTINF:-1 tvg-name="Khushboo" tvg-logo="https://s3.aynaott.com/storage/d90eb718a6674494d2dac28e1d96bf44" group-title="AK47Sports - Indian Bangla",Khushboo
-https://tvsen6.aynaott.com/mzwbzfZ4/index.m3u8?e=1784102631&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=98108f8c82a0dc91e30e52fe77713a09
-
 #EXTINF:-1 tvg-name="TV9 Bangla" tvg-logo="https://s3.aynaott.com/storage/7b93f6be496c9fd25769b09970180c4c" group-title="AK47Sports - Indian Bangla",TV9 Bangla
 https://dyjmyiv3bp2ez.cloudfront.net/pub-iotv9banaen8yq/liveabr/playlist.m3u8
 
 #EXTINF:-1 tvg-name="kolkata TV" tvg-logo="https://s3.aynaott.com/storage/c355110e9cbebd89649a95f0f0fd77da" group-title="AK47Sports - Indian Bangla",kolkata TV
 https://tvsen6.aynaott.com/kolkatatv/index.m3u8?e=1784102634&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=7dd61eff112afc871fa5ff030faacde9
+
+#EXTINF:-1 tvg-name="R Plus" tvg-logo="https://s3.aynaott.com/storage/9531f970bb7abf30ac2a48f40838c3a1" group-title="AK47Sports - Indian Bangla",R Plus
+https://thelegitpro.in/pntv/rplusnews24x7/index.m3u8
 
 #EXTINF:-1 tvg-name="Rongeen TV" tvg-logo="https://s3.aynaott.com/storage/296b530024a470f52313692636810e04" group-title="AK47Sports - Indian Bangla",Rongeen TV
 https://server.thelegitpro.in/rongeentv/rongeentv/index.m3u8
@@ -54120,6 +54099,9 @@ https://fta.ektv.in/live/706/master.m3u8
 #EXTINF:-1 tvg-name="Om Shanti" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Om_Shanti.png" group-title="AK47Sports - Religious",Om Shanti
 https://webcastcdnbkwsu.b-cdn.net/live/godlywood_1/index.m3u8
 
+#EXTINF:-1 tvg-name="OM TV (576p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/OM_TV.png" group-title="AK47Sports - Religious",OM TV (576p)
+https://mumt01.tangotv.in/O5aw8Zn3OMTV/index.m3u8
+
 #EXTINF:-1 tvg-name="Padharo SA (720p)" tvg-logo="https://papaji.freetvindia.com/media/padharosa.png" group-title="AK47Sports - Religious",Padharo SA (720p)
 https://samitaorigin.tangotv.in/PADHAROSA/SAMITAORIGIN/index.m3u8
 
@@ -54419,6 +54401,9 @@ https://live.skystream.in/live/newmedia2924/index.m3u8
 
 #EXTINF:-1 tvg-name="NTC TV (720p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ntvtamil.png" group-title="AK47Sports - Entertainment",NTC TV (720p)
 https://galaxyott.live/hls/ntv.m3u8
+
+#EXTINF:-1 tvg-name="Oli TV (India) (1080p)" tvg-logo="https://i.ibb.co/XfvTQyJn/main-removebg-preview.png" group-title="AK47Sports - Entertainment",Oli TV (India) (1080p)
+https://hlslive.olidigital.in/olitv/olitv/index.m3u8
 
 #EXTINF:-1 tvg-name="One Paschima (400p)" tvg-logo="https://jiotv.catchup.cdn.jio.com/dare_images/images/One_Paschima.png" group-title="AK47Sports - Entertainment",One Paschima (400p)
 https://live.ekamraott.com/onepaschima/onepaschima/index.m3u8
@@ -55043,9 +55028,6 @@ https://online.godstands.tv:5443/WebRTCApp/streams/PunjabiStreaming.m3u8
 
 #EXTINF:-1 tvg-name="God Stands TV Tagalog" tvg-logo="https://i.imgur.com/EO6cYUI.png" group-title="AK47Sports - Religious",God Stands TV Tagalog
 https://online.godstands.tv:5443/WebRTCApp/streams/Tagalog.m3u8
-
-#EXTINF:-1 tvg-name="God Stands TV Urdu" tvg-logo="https://i.imgur.com/EO6cYUI.png" group-title="AK47Sports - Religious",God Stands TV Urdu
-https://online.godstands.tv:5443/WebRTCApp/streams/UrduStreaming.m3u8
 
 #EXTINF:-1 tvg-name="Madani Channel Urdu (720p)" tvg-logo="https://i.imgur.com/MitLeCJ.png" group-title="AK47Sports - Religious",Madani Channel Urdu (720p)
 https://streaming.madanichannel.tv/static/streaming-playlists/hls/b9790f10-cb0d-4e30-82bf-84a756234e58/master.m3u8
@@ -59169,6 +59151,9 @@ https://tvsen3.aynaott.com/z24qLsqV/index.m3u8
 #EXTINF:-1 tvg-name="Quran TV" tvg-logo="https://i.postimg.cc/T3f1NQyV/20260524-024937.png" group-title="AK47Sports - 🌻SOHATV🌻",Quran TV
 https://live.kwikmotion.com/sharjahtvquranlive/shqurantv.smil/sharjahtvquranpublish/shqurantv_source/chunks.m3u8
 
+#EXTINF:-1 tvg-name="ABC" tvg-logo="https://dtil.tmsimg.com/assets/s10003_ll_h15_ab.png?w=360&h=270" group-title="AK47Sports - TV",ABC
+http://23.237.104.27:8080/USA_ABC/index.m3u8
+
 #EXTINF:-1 tvg-name="ABC News Live" tvg-logo="https://dtil.tmsimg.com/assets/s113380_ll_h15_ab.png?w=360&h=270" group-title="AK47Sports - TV",ABC News Live
 https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/cadba7ae-a1d3-4bce-b8c6-1fc919bee09b/5.m3u8
 
@@ -59217,49 +59202,40 @@ https://cache0.wonvt.st/live/1ht5wwv045ffdr1yt1h5m/master.m3u8
 #EXTINF:-1 tvg-name="CMT" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/cmt-us.png" group-title="AK47Sports - TV",CMT
 http://23.237.104.106:8080/USA_CMT/index.m3u8
 
-#EXTINF:-1 tvg-name="CNN" tvg-logo="http://dtil.tmsimg.com/assets/s58646_ll_h15_ac.png?w=360&amp;h=270" group-title="AK47Sports - TV",CNN
+#EXTINF:-1 tvg-name="CNN" tvg-logo="http://dtil.tmsimg.com/assets/s58646_ll_h15_ac.png?w=360&h=270" group-title="AK47Sports - TV",CNN
 https://p9.usnlive.com/stream/cnn.m3u8
 
 #EXTINF:-1 tvg-name="CNN Headlines" tvg-logo="https://images.open-epg.com/6001770.png" group-title="AK47Sports - TV",CNN Headlines
 https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/90541a38-680a-49bd-b338-b360726f0422/3.m3u8
 
-#EXTINF:-1 tvg-name="CNN International" tvg-logo="http://dtil.tmsimg.com/assets/s10146_ll_h15_ac.png?w=360&amp;h=270" group-title="AK47Sports - TV",CNN International
+#EXTINF:-1 tvg-name="CNN International" tvg-logo="http://dtil.tmsimg.com/assets/s10146_ll_h15_ac.png?w=360&h=270" group-title="AK47Sports - TV",CNN International
 https://vid.hls.protv.ro/liveibu8/liveibu8_highw/index.m3u8?1
 
-#EXTINF:-1 tvg-name="COZI TV" tvg-logo="http://dtil.tmsimg.com/assets/s78851_ll_h15_ab.png?w=360&amp;h=270" group-title="AK47Sports - TV",COZI TV
+#EXTINF:-1 tvg-name="COZI TV" tvg-logo="http://dtil.tmsimg.com/assets/s78851_ll_h15_ab.png?w=360&h=270" group-title="AK47Sports - TV",COZI TV
 http://173.225.32.123/Cozi-2358/index.m3u8
 
-#EXTINF:-1 tvg-name="CW" tvg-logo="http://dtil.tmsimg.com/assets/s51306_ll_h15_ac.png?w=360&amp;h=270" group-title="AK47Sports - TV",CW
+#EXTINF:-1 tvg-name="CW" tvg-logo="http://dtil.tmsimg.com/assets/s51306_ll_h15_ac.png?w=360&h=270" group-title="AK47Sports - TV",CW
 http://23.237.104.106:8080/USA_WGN/index.m3u8
 
-#EXTINF:-1 tvg-name="Discovery Channel" tvg-logo="http://dtil.tmsimg.com/assets/s56905_ll_h15_ad.png?w=360&amp;h=270" group-title="AK47Sports - TV",Discovery Channel
+#EXTINF:-1 tvg-name="Discovery Channel" tvg-logo="http://dtil.tmsimg.com/assets/s56905_ll_h15_ad.png?w=360&h=270" group-title="AK47Sports - TV",Discovery Channel
 http://212.5.144.156:8080/discovery/index.m3u8
 
-#EXTINF:-1 tvg-name="Discovery Family Channel" tvg-logo="http://dtil.tmsimg.com/assets/s67749_ll_h15_ab.png?w=360&amp;h=270" group-title="AK47Sports - TV",Discovery Family Channel
+#EXTINF:-1 tvg-name="Discovery Family Channel" tvg-logo="http://dtil.tmsimg.com/assets/s67749_ll_h15_ab.png?w=360&h=270" group-title="AK47Sports - TV",Discovery Family Channel
 https://tvsen5.aynaott.com/discoveryfamilyASfra/index.m3u8
 
-#EXTINF:-1 tvg-name="Disney Channel" tvg-logo="http://dtil.tmsimg.com/assets/s59684_ll_h15_ae.png?w=360&amp;h=270" group-title="AK47Sports - TV",Disney Channel
-http://212.5.144.156:8080/disney/index.m3u8
-
-#EXTINF:-1 tvg-name="Disney Junior" tvg-logo="http://dtil.tmsimg.com/assets/s74885_ll_h15_ac.png?w=360&amp;h=270" group-title="AK47Sports - TV",Disney Junior
+#EXTINF:-1 tvg-name="Disney Junior" tvg-logo="http://dtil.tmsimg.com/assets/s74885_ll_h15_ac.png?w=360&h=270" group-title="AK47Sports - TV",Disney Junior
 https://tvsen5.aynaott.com/disney/index.m3u8
 
-#EXTINF:-1 tvg-name="ESPN" tvg-logo="http://dtil.tmsimg.com/assets/s32645_ll_h15_ab.png?w=360&amp;h=270" group-title="AK47Sports - TV",ESPN
-https://cache0.wonvt.st/live/0xq7oyj0dzt67w1immdya/master.m3u8
-
-#EXTINF:-1 tvg-name="ESPN Deportes" tvg-logo="http://dtil.tmsimg.com/assets/s71914_ll_h15_aa.png?w=360&amp;h=270" group-title="AK47Sports - TV",ESPN Deportes
+#EXTINF:-1 tvg-name="ESPN Deportes" tvg-logo="http://dtil.tmsimg.com/assets/s71914_ll_h15_aa.png?w=360&h=270" group-title="AK47Sports - TV",ESPN Deportes
 http://154.12.107.98:8000/play/a08s
-
-#EXTINF:-1 tvg-name="ESPNEWS" tvg-logo="http://dtil.tmsimg.com/assets/s59976_ll_h15_aa.png?w=360&amp;h=270" group-title="AK47Sports - TV",ESPNEWS
-https://cache0.wonvt.st/live/1dsqkhk11imr810f285zy/master.m3u8
 
 #EXTINF:-1 tvg-name="Euronews" tvg-logo="https://dtil.tmsimg.com/assets/s59421_ll_h15_ab.png?w=360&h=270" group-title="AK47Sports - TV",Euronews
 https://cdn-euronews.akamaized.net/live/eds/euronews-en/25002/index.m3u8
 
-#EXTINF:-1 tvg-name="Fox" tvg-logo="http://dtil.tmsimg.com/assets/s28719_ll_h15_ac.png?w=360&amp;h=270" group-title="AK47Sports - TV",Fox
+#EXTINF:-1 tvg-name="Fox" tvg-logo="http://dtil.tmsimg.com/assets/s28719_ll_h15_ac.png?w=360&h=270" group-title="AK47Sports - TV",Fox
 https://tvsen6.aynaott.com/fox5dfjusdAFadefg/index.m3u8
 
-#EXTINF:-1 tvg-name="Fox Business" tvg-logo="http://dtil.tmsimg.com/assets/s58718_ll_h15_ac.png?w=360&amp;h=270" group-title="AK47Sports - TV",Fox Business
+#EXTINF:-1 tvg-name="Fox Business" tvg-logo="http://dtil.tmsimg.com/assets/s58718_ll_h15_ac.png?w=360&h=270" group-title="AK47Sports - TV",Fox Business
 https://tvsen6.aynaott.com/foxbusinesszdhhdhd/index.m3u8
 
 #EXTINF:-1 tvg-name="Fox News" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/fox-news-us.png" group-title="AK47Sports - TV",Fox News
@@ -59268,7 +59244,7 @@ https://p9.usnlive.com/stream/foxnews.m3u8
 #EXTINF:-1 tvg-name="France 24" tvg-logo="https://images.open-epg.com/x64.png" group-title="AK47Sports - TV",France 24
 https://live.france24.com/hls/live/2037218-b/F24_EN_HI_HLS/master_5000.m3u8
 
-#EXTINF:-1 tvg-name="FX Movie Channel" tvg-logo="http://dtil.tmsimg.com/assets/s70253_ll_h15_aa.png?w=360&amp;h=270" group-title="AK47Sports - TV",FX Movie Channel
+#EXTINF:-1 tvg-name="FX Movie Channel" tvg-logo="http://dtil.tmsimg.com/assets/s70253_ll_h15_aa.png?w=360&h=270" group-title="AK47Sports - TV",FX Movie Channel
 https://tv.topmediatv.net:25463/live/TopMediaV2/MuwpDJdMm1/270.ts
 
 #EXTINF:-1 tvg-name="Game Show Central" tvg-logo="https://images.open-epg.com/43025.png" group-title="AK47Sports - TV",Game Show Central
@@ -59280,43 +59256,46 @@ https://tvsen6.aynaott.com/golfchanAFvgsgADf/index.m3u8
 #EXTINF:-1 tvg-name="Hallmark Movies & More" tvg-logo="https://images.vizio.com/api/imageid/1648021508/600/130?quality=80" group-title="AK47Sports - TV",Hallmark Movies & More
 https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/bf3f1b07-6a0a-4e5b-8eb9-9ba0de5b9e45/5.m3u8
 
-#EXTINF:-1 tvg-name="HGTV" tvg-logo="http://dtil.tmsimg.com/assets/s49788_ll_h15_ab.png?w=360&amp;h=270" group-title="AK47Sports - TV",HGTV
+#EXTINF:-1 tvg-name="HGTV" tvg-logo="http://dtil.tmsimg.com/assets/s49788_ll_h15_ab.png?w=360&h=270" group-title="AK47Sports - TV",HGTV
 https://tvsen3.aynaott.com/Ge23xfY5/index.m3u8
 
-#EXTINF:-1 tvg-name="INSP" tvg-logo="http://dtil.tmsimg.com/assets/s82773_ll_h15_ac.png?w=360&amp;h=270" group-title="AK47Sports - TV",INSP
+#EXTINF:-1 tvg-name="History Channel" tvg-logo="http://dtil.tmsimg.com/assets/s57708_ll_h15_ad.png?w=360&h=270" group-title="AK47Sports - TV",History Channel
+https://cache0.wonvt.st/live/00l9cyk0hoy9rx0kp05s0/master.m3u8
+
+#EXTINF:-1 tvg-name="INSP" tvg-logo="http://dtil.tmsimg.com/assets/s82773_ll_h15_ac.png?w=360&h=270" group-title="AK47Sports - TV",INSP
 https://tv.topmediatv.net:25463/live/TopMediaV2/MuwpDJdMm1/394.ts
 
 #EXTINF:-1 tvg-name="ION TV" tvg-logo="https://dtil.tmsimg.com/assets/s18633_ll_h15_ab.png?w=360&h=270" group-title="AK47Sports - TV",ION TV
 https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/2cafedb5-9ec8-4103-a8d1-3c3a4aaf4ea3/1.m3u8
 
-#EXTINF:-1 tvg-name="MeTV" tvg-logo="http://dtil.tmsimg.com/assets/s70436_ll_h15_ac.png?w=360&amp;h=270" group-title="AK47Sports - TV",MeTV
-http://12.186.20.98:5004/auto/v30.3
-
-#EXTINF:-1 tvg-name="MGM+" tvg-logo="http://dtil.tmsimg.com/assets/s65687_ll_h15_ag.png?w=360&amp;h=270" group-title="AK47Sports - TV",MGM+
+#EXTINF:-1 tvg-name="MGM+" tvg-logo="http://dtil.tmsimg.com/assets/s65687_ll_h15_ag.png?w=360&h=270" group-title="AK47Sports - TV",MGM+
 https://tvsen3.aynaott.com/Ah3tLAfA/index.m3u8
 
-#EXTINF:-1 tvg-name="MS NOW" tvg-logo="http://dtil.tmsimg.com/assets/GNLZZGG002H5PTL.png?w=360&amp;h=270" group-title="AK47Sports - TV",MS NOW
+#EXTINF:-1 tvg-name="MS NOW" tvg-logo="http://dtil.tmsimg.com/assets/GNLZZGG002H5PTL.png?w=360&h=270" group-title="AK47Sports - TV",MS NOW
 https://p9.usnlive.com/stream/msnbc.m3u8
 
-#EXTINF:-1 tvg-name="NBC" tvg-logo="http://dtil.tmsimg.com/assets/s28717_ll_h15_ad.png?w=360&amp;h=270" group-title="AK47Sports - TV",NBC
+#EXTINF:-1 tvg-name="Nat Geo" tvg-logo="http://dtil.tmsimg.com/assets/s49438_ll_h15_ab.png?w=360&h=270" group-title="AK47Sports - TV",Nat Geo
+http://23.237.104.106:8080/USA_NAT_GEO/index.m3u8
+
+#EXTINF:-1 tvg-name="NBC" tvg-logo="http://dtil.tmsimg.com/assets/s28717_ll_h15_ad.png?w=360&h=270" group-title="AK47Sports - TV",NBC
 https://cache0.wonvt.st/live/0vbsvzw1x1ldxx1921sbe/master.m3u8
 
-#EXTINF:-1 tvg-name="NBC Sports Philadelphia" tvg-logo="http://dtil.tmsimg.com/assets/s32571_ll_h15_ac.png?w=360&amp;h=270" group-title="AK47Sports - TV",NBC Sports Philadelphia
+#EXTINF:-1 tvg-name="NBC Sports Philadelphia" tvg-logo="http://dtil.tmsimg.com/assets/s32571_ll_h15_ac.png?w=360&h=270" group-title="AK47Sports - TV",NBC Sports Philadelphia
 http://85.237.89.160:9590/usa-s/NBC-HD/index.m3u8
 
-#EXTINF:-1 tvg-name="NewsNation" tvg-logo="http://dtil.tmsimg.com/assets/s91096_ll_h15_af.png?w=360&amp;h=270" group-title="AK47Sports - TV",NewsNation
+#EXTINF:-1 tvg-name="NewsNation" tvg-logo="http://dtil.tmsimg.com/assets/s91096_ll_h15_af.png?w=360&h=270" group-title="AK47Sports - TV",NewsNation
 http://doubleclicktv.live:80/natashahawkins/1784295306/995
 
 #EXTINF:-1 tvg-name="NHK World Japan" tvg-logo="https://images.open-epg.com/x1028.png" group-title="AK47Sports - TV",NHK World Japan
 https://masterpl.hls.nhkworld.jp/hls/w/live/smarttv.m3u8
 
-#EXTINF:-1 tvg-name="Nick Jr" tvg-logo="http://dtil.tmsimg.com/assets/s82649_ll_h15_ad.png?w=360&amp;h=270" group-title="AK47Sports - TV",Nick Jr
+#EXTINF:-1 tvg-name="Nick Jr" tvg-logo="http://dtil.tmsimg.com/assets/s82649_ll_h15_ad.png?w=360&h=270" group-title="AK47Sports - TV",Nick Jr
 http://212.5.144.156:8080/nickjr/index.m3u8
 
-#EXTINF:-1 tvg-name="Nickelodeon" tvg-logo="http://dtil.tmsimg.com/assets/s59432_ll_h15_ac.png?w=360&amp;h=270" group-title="AK47Sports - TV",Nickelodeon
+#EXTINF:-1 tvg-name="Nickelodeon" tvg-logo="http://dtil.tmsimg.com/assets/s59432_ll_h15_ac.png?w=360&h=270" group-title="AK47Sports - TV",Nickelodeon
 http://23.237.104.27:8080/USA_NICKELODEON/tracks-v1a1/mono.m3u8
 
-#EXTINF:-1 tvg-name="One America News" tvg-logo="http://dtil.tmsimg.com/assets/s83953_ll_h9_aa.png?w=360&amp;h=270" group-title="AK47Sports - TV",One America News
+#EXTINF:-1 tvg-name="One America News" tvg-logo="http://dtil.tmsimg.com/assets/s83953_ll_h9_aa.png?w=360&h=270" group-title="AK47Sports - TV",One America News
 https://a-cdn.klowdtv.com/live1/oan_720p/chunks.m3u8
 
 #EXTINF:-1 tvg-name="Reelz Channel" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/reelz-us.png" group-title="AK47Sports - TV",Reelz Channel
@@ -59328,58 +59307,64 @@ https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043
 #EXTINF:-1 tvg-name="Russia 24" tvg-logo="https://images.open-epg.com/12316.png" group-title="AK47Sports - TV",Russia 24
 https://live.smotrim.ru/vgtrk/0/russia24-hd/1080p.m3u8
 
-#EXTINF:-1 tvg-name="Science Channel" tvg-logo="http://dtil.tmsimg.com/assets/s57390_ll_h15_ac.png?w=360&amp;h=270" group-title="AK47Sports - TV",Science Channel
+#EXTINF:-1 tvg-name="Science Channel" tvg-logo="http://dtil.tmsimg.com/assets/s57390_ll_h15_ac.png?w=360&h=270" group-title="AK47Sports - TV",Science Channel
 https://tvsen6.aynaott.com/discovery_scienceAFF/index.m3u8
 
 #EXTINF:-1 tvg-name="Sky News" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-kingdom/sky-news-icon-uk.png" group-title="AK47Sports - TV",Sky News
 https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/843b9d8c-6622-4872-a404-87fbbf02c829/4.m3u8
 
-#EXTINF:-1 tvg-name="Spectrum News+" tvg-logo="http://dtil.tmsimg.com/assets/s133897_ll_h15_aa.png?w=360&amp;h=270" group-title="AK47Sports - TV",Spectrum News+
+#EXTINF:-1 tvg-name="Spectrum News+" tvg-logo="http://dtil.tmsimg.com/assets/s133897_ll_h15_aa.png?w=360&h=270" group-title="AK47Sports - TV",Spectrum News+
 https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/589e9668-62d2-4ace-b695-14ea749d4ec0/2.m3u8
 
-#EXTINF:-1 tvg-name="Syfy" tvg-logo="http://dtil.tmsimg.com/assets/s58623_ll_h15_ae.png?w=360&amp;h=270" group-title="AK47Sports - TV",Syfy
+#EXTINF:-1 tvg-name="SportsNet New York" tvg-logo="https://dtil.tmsimg.com/assets/s50038_ll_h9_aa.png?w=360&h=270" group-title="AK47Sports - TV",SportsNet New York
+https://cache0.wonvt.st/live/0hiq6c61a1o18r1kmwr4v/master.m3u8
+
+#EXTINF:-1 tvg-name="Syfy" tvg-logo="http://dtil.tmsimg.com/assets/s58623_ll_h15_ae.png?w=360&h=270" group-title="AK47Sports - TV",Syfy
 http://23.237.104.106:8080/USA_SYFY/index.m3u8
 
-#EXTINF:-1 tvg-name="Telemundo" tvg-logo="http://dtil.tmsimg.com/assets/s73245_ll_h15_ac.png?w=360&amp;h=270" group-title="AK47Sports - TV",Telemundo
-https://streamer1.nexgen.bz/TELEMUNDO/index.m3u8
+#EXTINF:-1 tvg-name="Telemundo" tvg-logo="http://dtil.tmsimg.com/assets/s73245_ll_h15_ac.png?w=360&h=270" group-title="AK47Sports - TV",Telemundo
+http://45.70.168.162:483/play/a01k/index.m3u8
 
 #EXTINF:-1 tvg-name="Telemundo Internacional" tvg-logo="https://dtil.tmsimg.com/assets/s64835_ll_h15_ac.png?w=360&h=270" group-title="AK47Sports - TV",Telemundo Internacional
 http://45.70.168.162:80/play/a01k/index.m3u8
 
-#EXTINF:-1 tvg-name="Tennis Channel" tvg-logo="http://dtil.tmsimg.com/assets/s60316_ll_h15_ab.png?w=360&amp;h=270" group-title="AK47Sports - TV",Tennis Channel
+#EXTINF:-1 tvg-name="Tennis Channel" tvg-logo="http://dtil.tmsimg.com/assets/s60316_ll_h15_ab.png?w=360&h=270" group-title="AK47Sports - TV",Tennis Channel
 http://23.237.104.106:8080/USA_TENNIS/index.m3u8
 
 #EXTINF:-1 tvg-name="Tennis Channel 2" tvg-logo="https://image.xumo.com/v1/channels/channel/99951389/500x500.webp?type=color_onBlack" group-title="AK47Sports - TV",Tennis Channel 2
 https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043dc17d4/prod_default_xumo-ams-aws/c7dbf944-ca35-4a39-a52a-5ecfbcc83dda/4.m3u8
 
-#EXTINF:-1 tvg-name="The Travel Channel" tvg-logo="http://dtil.tmsimg.com/assets/s59303_ll_h15_ac.png?w=360&amp;h=270" group-title="AK47Sports - TV",The Travel Channel
+#EXTINF:-1 tvg-name="The Travel Channel" tvg-logo="http://dtil.tmsimg.com/assets/s59303_ll_h15_ac.png?w=360&h=270" group-title="AK47Sports - TV",The Travel Channel
 https://tvsen6.aynaott.com/travelxpe5hsrt6/index.m3u8
 
 #EXTINF:-1 tvg-name="The Weather Channel" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/weather-channel-us.png" group-title="AK47Sports - TV",The Weather Channel
 https://db691j6te7mt4.cloudfront.net/out/v1/f65bdb9d5ac1498ba700027b5ca8a383/index.m3u8
 
-#EXTINF:-1 tvg-name="TLC" tvg-logo="http://dtil.tmsimg.com/assets/s57391_ll_h15_ad.png?w=360&amp;h=270" group-title="AK47Sports - TV",TLC
+#EXTINF:-1 tvg-name="TLC" tvg-logo="http://dtil.tmsimg.com/assets/s57391_ll_h15_ad.png?w=360&h=270" group-title="AK47Sports - TV",TLC
 https://tvsen6.aynaott.com/tlc_hdASETfbseht/index.m3u8
 
-#EXTINF:-1 tvg-name="TNT" tvg-logo="http://dtil.tmsimg.com/assets/s42642_ll_h15_ac.png?w=360&amp;h=270" group-title="AK47Sports - TV",TNT
+#EXTINF:-1 tvg-name="TNT" tvg-logo="http://dtil.tmsimg.com/assets/s42642_ll_h15_ac.png?w=360&h=270" group-title="AK47Sports - TV",TNT
 https://turnerlive.warnermediacdn.com/hls/live/2023168/tnteast/slate/VIDEO_0_3564000.m3u8
 
-#EXTINF:-1 tvg-name="truTV" tvg-logo="http://dtil.tmsimg.com/assets/s64490_ll_h15_ac.png?w=360&amp;h=270" group-title="AK47Sports - TV",truTV
+#EXTINF:-1 tvg-name="truTV" tvg-logo="http://dtil.tmsimg.com/assets/s64490_ll_h15_ac.png?w=360&h=270" group-title="AK47Sports - TV",truTV
 https://turnerlive.warnermediacdn.com/hls/live/2023176/trueast/slate/VIDEO_0_3564000.m3u8
+
+#EXTINF:-1 tvg-name="TSN 3" tvg-logo="https://dtil.tmsimg.com/assets/s90118_ll_h15_aa.png?w=360&h=270" group-title="AK47Sports - TV",TSN 3
+https://cache0.wonvt.st/live/165ku6e0bww1fs0ol7svn/master.m3u8
 
 #EXTINF:-1 tvg-name="TSN 5" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/canada/tsn-5-ca.png" group-title="AK47Sports - TV",TSN 5
 https://cache0.wonvt.st/live/0in1i4q11fbx250cx88k4/master.m3u8
 
-#EXTINF:-1 tvg-name="Turner Classic Movies" tvg-logo="http://dtil.tmsimg.com/assets/s64312_ll_h15_ab.png?w=360&amp;h=270" group-title="AK47Sports - TV",Turner Classic Movies
+#EXTINF:-1 tvg-name="Turner Classic Movies" tvg-logo="http://dtil.tmsimg.com/assets/s64312_ll_h15_ab.png?w=360&h=270" group-title="AK47Sports - TV",Turner Classic Movies
 https://turnerlive.warnermediacdn.com/hls/live/2023186/tcmeast/noslate/VIDEO_1_5128000.m3u8
 
-#EXTINF:-1 tvg-name="Universal Action" tvg-logo="http://dtil.tmsimg.com/assets/s138446_ll_h15_aa.png?w=360&amp;h=270" group-title="AK47Sports - TV",Universal Action
+#EXTINF:-1 tvg-name="Universal Action" tvg-logo="http://dtil.tmsimg.com/assets/s138446_ll_h15_aa.png?w=360&h=270" group-title="AK47Sports - TV",Universal Action
 https://xumo-xumoent-ch828-w6val.fast.nbcuni.com/live/master.m3u8
 
 #EXTINF:-1 tvg-name="Univisión" tvg-logo="https://images.open-epg.com/4736.png" group-title="AK47Sports - TV",Univisión
 http://201.216.147.90:8729/play/a0pa
 
-#EXTINF:-1 tvg-name="USA Network" tvg-logo="http://dtil.tmsimg.com/assets/s58452_ll_h15_af.png?w=360&amp;h=270" group-title="AK47Sports - TV",USA Network
+#EXTINF:-1 tvg-name="USA Network" tvg-logo="http://dtil.tmsimg.com/assets/s58452_ll_h15_af.png?w=360&h=270" group-title="AK47Sports - TV",USA Network
 https://tvsen7.aynaott.com/USA/index.m3u8
 
 #EXTINF:-1 tvg-name="Vatican Media Channel" tvg-logo="https://files.catbox.moe/usjj0m.png" group-title="AK47Sports - TV",Vatican Media Channel
