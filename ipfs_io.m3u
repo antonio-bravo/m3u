@@ -1,7 +1,7 @@
 #EXTM3U
-# IPFS Acestream Channels - 2026-12-26 20:50:29
-# Total Channels: 26
-# Generated: 2026-12-26T20:40:19Z
+# IPFS Acestream Channels - 2026-12-27 00:41:17
+# Total Channels: 25
+# Generated: 2026-12-27T00:30:04Z
 
 # -------- BALONCESTO --------
 #EXTINF:-1 tvg-id="DAZN Baloncesto" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2025/12/dazn-baloncesto-movistar-plus.png" group-title="BALONCESTO",DAZN Baloncesto 1080p *
@@ -54,9 +54,6 @@ http://127.0.0.1:6878/ace/getstream?id=2f2454fb1f0c70807683d6c6dc28d766a4f1f2ea
 #EXTINF:-1 tvg-id="DAZN 3 HD" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DAZN",DAZN 3 1080p **
 http://127.0.0.1:6878/ace/getstream?id=d5e95b6c9ca37d3691a06c845b77d4f2e8b78b67
 
-#EXTINF:-1 tvg-id="DAZN 4 HD" tvg-logo="https://i.ibb.co/FVzKq1y/dazn1.png" group-title="DAZN",DAZN 4 1080p *
-http://127.0.0.1:6878/ace/getstream?id=84d4a97e05e2bd5885eb9b0bc07aa95e8f4f079d
-
 # -------- DEPORTES --------
 #EXTINF:-1 tvg-id="" tvg-logo="https://spng.pngfind.com/pngs/s/104-1042921_detroit-lions-vs-new-york-jets-sky-sports.png" group-title="DEPORTES",SKY SPORTS MAIN EVENT 1080p *
 http://127.0.0.1:6878/ace/getstream?id=658fd7ddaffbcf2985cd25028c0f755e88583c21
@@ -77,10 +74,10 @@ http://127.0.0.1:6878/ace/getstream?id=e21fad511c4de5bbb07f0e16fda7d3841f5d9c63
 http://127.0.0.1:6878/ace/getstream?id=18acfc86dc9b66d3dff8062ccd42be4dd3a650ad
 
 #EXTINF:-1 tvg-id="M+ Liga de Campeones HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 1080p **
-http://127.0.0.1:6878/ace/getstream?id=1fd4a3eb4f466ff7d75553cb717953f89a7660f4
+http://127.0.0.1:6878/ace/getstream?id=7f64c3b4a2ac7368f7733225f489f88541a36be1
 
 #EXTINF:-1 tvg-id="M+ Liga de Campeones HD" tvg-logo="https://raw.githubusercontent.com/davidmuma/picons_dobleM/master/icon/M%2B%20Liga%20de%20Campeones.png" group-title="LIGA DE CAMPEONES",M+ Liga de Campeones 1080p **
-http://127.0.0.1:6878/ace/getstream?id=7f64c3b4a2ac7368f7733225f489f88541a36be1
+http://127.0.0.1:6878/ace/getstream?id=1fd4a3eb4f466ff7d75553cb717953f89a7660f4
 
 # -------- MOVISTAR DEPORTES --------
 #EXTINF:-1 tvg-id="M+ Vamos HD" tvg-logo="https://i.ibb.co/gWMRpFB/vamos.png" group-title="MOVISTAR DEPORTES",M+ Vamos 720p *
