@@ -2548,13 +2548,6 @@ https://tv.mahar.live/mahar/website.stream/playlist.m3u8
 #EXTINF:-1 tvg-name="SPORT CZ - STMRM" tvg-logo="https://7sport.sk/wp-content/uploads/2023/02/sport1.png" group-title="AK47Sports - SPORT CZ",SPORT CZ - STMRM
 https://mainstreams.pro/hls/.m3u8|User-Agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/134.0.0.0 Safari/537.36 Edg/134.0.0.0&Referer=https://streamcenter.xyz&Origin=https://streamcenter.xyz
 
-#EXTINF:-1 tvg-name="Sport Tv BR - SPORTV BR+ FHD" tvg-logo="https://i.ibb.co/HNg7LDh/reduced-20240201-160930.jpg" group-title="AK47Sports - CANAIS DO BRASIL",Sport Tv BR - SPORTV BR+ FHD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|51c0ef23b17297e5c01cd7f36dd0a6ce:8823f713ba6fdb9bbe0a2ad82d309a4b
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"51c0ef23b17297e5c01cd7f36dd0a6ce":"8823f713ba6fdb9bbe0a2ad82d309a4b"}}}
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-
 #EXTINF:-1 tvg-name="Sportv BR 2 - SPORTV2 BR+ FHD" tvg-logo="https://i.ibb.co/HNg7LDh/reduced-20240201-160930.jpg" group-title="AK47Sports - CANAIS DO BRASIL",Sportv BR 2 - SPORTV2 BR+ FHD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -2576,19 +2569,12 @@ https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash-sd/enc/4yiko4it
 #KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"902e5ec0e3d05e665daa32fc23f4f59e":"7b2322a273843921a43e2c61dac7cae3"}}}
 https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/6otiglnptp/out/v1/add7499679b0422cb6791f7701f95ecc/cenc.mpd
 
-#EXTINF:-1 tvg-name="Premiere 5 - PREMIERER5 FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRckB0lJHsLOPvF7-Qu46NHrDpMp6oMTnPYkw&usqp=CAU" group-title="AK47Sports - CANAIS DO BRASIL",Premiere 5 - PREMIERER5 FHD
+#EXTINF:-1 tvg-name="Sport Tv BR - SPORTV BR+ FHD" tvg-logo="https://i.ibb.co/HNg7LDh/reduced-20240201-160930.jpg" group-title="AK47Sports - CANAIS DO BRASIL",Sport Tv BR - SPORTV BR+ FHD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|332f62eb3cae824e98a4124da29a7d31:d1698cda3d040f9051125a61745b596b
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"332f62eb3cae824e98a4124da29a7d31":"d1698cda3d040f9051125a61745b596b"}}}
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1obktrybht/out/v1/08265453c8f64d9fbeb3cf43764403a8/cenc.mpd
-
-#EXTINF:-1 tvg-name="Premiere 5 - Premiere FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRckB0lJHsLOPvF7-Qu46NHrDpMp6oMTnPYkw&usqp=CAU" group-title="AK47Sports - CANAIS DO BRASIL",Premiere 5 - Premiere FHD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|332f62eb3cae824e98a4124da29a7d31:d1698cda3d040f9051125a61745b596b
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"332f62eb3cae824e98a4124da29a7d31":"d1698cda3d040f9051125a61745b596b"}}}
-https://a151aivottlinear-a.akamaihd.net/OTTB/sin-nitro/live/dash/enc/1obktrybht/out/v1/08265453c8f64d9fbeb3cf43764403a8/cenc.mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|51c0ef23b17297e5c01cd7f36dd0a6ce:8823f713ba6fdb9bbe0a2ad82d309a4b
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"51c0ef23b17297e5c01cd7f36dd0a6ce":"8823f713ba6fdb9bbe0a2ad82d309a4b"}}}
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w8kwdfmlgs/out/v1/3aa321e477504937a439b602e078eb18/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-name="Premiere 4 - PREMIERER4 FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRckB0lJHsLOPvF7-Qu46NHrDpMp6oMTnPYkw&usqp=CAU" group-title="AK47Sports - CANAIS DO BRASIL",Premiere 4 - PREMIERER4 FHD
 #KODIPROP:inputstream=inputstream.adaptive
@@ -2604,6 +2590,20 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tirjor64kh/out/v1
 #KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"e23365c2ad97870c871712b73f0d6195":"58709c714320bb862dbd07270df81c94"}}}
 https://a151aivottlinear-a.akamaihd.net/OTTB/sin-nitro/live/dash/enc/tirjor64kh/out/v1/fd2ed9916d994f09a3bd62b64141b9cb/cenc.mpd
 
+#EXTINF:-1 tvg-name="Premiere 5 - PREMIERER5 FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRckB0lJHsLOPvF7-Qu46NHrDpMp6oMTnPYkw&usqp=CAU" group-title="AK47Sports - CANAIS DO BRASIL",Premiere 5 - PREMIERER5 FHD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|332f62eb3cae824e98a4124da29a7d31:d1698cda3d040f9051125a61745b596b
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"332f62eb3cae824e98a4124da29a7d31":"d1698cda3d040f9051125a61745b596b"}}}
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/1obktrybht/out/v1/08265453c8f64d9fbeb3cf43764403a8/cenc.mpd
+
+#EXTINF:-1 tvg-name="Premiere 5 - Premiere FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRckB0lJHsLOPvF7-Qu46NHrDpMp6oMTnPYkw&usqp=CAU" group-title="AK47Sports - CANAIS DO BRASIL",Premiere 5 - Premiere FHD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|332f62eb3cae824e98a4124da29a7d31:d1698cda3d040f9051125a61745b596b
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"332f62eb3cae824e98a4124da29a7d31":"d1698cda3d040f9051125a61745b596b"}}}
+https://a151aivottlinear-a.akamaihd.net/OTTB/sin-nitro/live/dash/enc/1obktrybht/out/v1/08265453c8f64d9fbeb3cf43764403a8/cenc.mpd
+
 #EXTINF:-1 tvg-name="Premiere 7 - PREMIERER7 FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRckB0lJHsLOPvF7-Qu46NHrDpMp6oMTnPYkw&usqp=CAU" group-title="AK47Sports - CANAIS DO BRASIL",Premiere 7 - PREMIERER7 FHD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -2617,6 +2617,20 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash-sd/enc/kqftwsvdgz/out
 #KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|9ee352aac7ed8ee1cb42cfdf322b1cb0:053d635fc90e175881bef26cd29f371e
 #KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"9ee352aac7ed8ee1cb42cfdf322b1cb0":"053d635fc90e175881bef26cd29f371e"}}}
 https://a151aivottlinear-a.akamaihd.net/OTTB/sin-nitro/live/dash/enc/kqftwsvdgz/out/v1/9f866bc326d241aa9d470c52654a7bf9/cenc-sd.mpd
+
+#EXTINF:-1 tvg-name="Premiere 3 - PREMIERER3 FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRckB0lJHsLOPvF7-Qu46NHrDpMp6oMTnPYkw&usqp=CAU" group-title="AK47Sports - CANAIS DO BRASIL",Premiere 3 - PREMIERER3 FHD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|d23f7433798a652a7d4f6791d9e1036c:4942eebd598b5727c5cc484cc62b52e8
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"d23f7433798a652a7d4f6791d9e1036c":"4942eebd598b5727c5cc484cc62b52e8"}}}
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/6onrfniyry/out/v1/f23069c61dbf4e00890a40b705a84079/cenc.mpd
+
+#EXTINF:-1 tvg-name="Premiere 3 - Premiere FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRckB0lJHsLOPvF7-Qu46NHrDpMp6oMTnPYkw&usqp=CAU" group-title="AK47Sports - CANAIS DO BRASIL",Premiere 3 - Premiere FHD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|d23f7433798a652a7d4f6791d9e1036c:4942eebd598b5727c5cc484cc62b52e8
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"d23f7433798a652a7d4f6791d9e1036c":"4942eebd598b5727c5cc484cc62b52e8"}}}
+https://a151aivottlinear-a.akamaihd.net/OTTB/sin-nitro/live/dash/enc/6onrfniyry/out/v1/f23069c61dbf4e00890a40b705a84079/cenc.mpd
 
 #EXTINF:-1 tvg-name="Premiere 2 - PREMIERE2 BR FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRckB0lJHsLOPvF7-Qu46NHrDpMp6oMTnPYkw&usqp=CAU" group-title="AK47Sports - CANAIS DO BRASIL",Premiere 2 - PREMIERE2 BR FHD
 #KODIPROP:inputstream=inputstream.adaptive
@@ -2639,20 +2653,6 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/oy6rp0jwmf/out/v1
 #KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"9dc40460c93087aea84d6315f08ecb64":"f69c8d4624fddff4ca89bd0b31bdc4a7"}}}
 https://a151aivottlinear-a.akamaihd.net/OTTB/sin-nitro/live/dash/enc/oy6rp0jwmf/out/v1/580ecf12bad24979baf8dd993dce053e/cenc.mpd
 
-#EXTINF:-1 tvg-name="Premiere 3 - PREMIERER3 FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRckB0lJHsLOPvF7-Qu46NHrDpMp6oMTnPYkw&usqp=CAU" group-title="AK47Sports - CANAIS DO BRASIL",Premiere 3 - PREMIERER3 FHD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|d23f7433798a652a7d4f6791d9e1036c:4942eebd598b5727c5cc484cc62b52e8
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"d23f7433798a652a7d4f6791d9e1036c":"4942eebd598b5727c5cc484cc62b52e8"}}}
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/6onrfniyry/out/v1/f23069c61dbf4e00890a40b705a84079/cenc.mpd
-
-#EXTINF:-1 tvg-name="Premiere 3 - Premiere FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRckB0lJHsLOPvF7-Qu46NHrDpMp6oMTnPYkw&usqp=CAU" group-title="AK47Sports - CANAIS DO BRASIL",Premiere 3 - Premiere FHD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|d23f7433798a652a7d4f6791d9e1036c:4942eebd598b5727c5cc484cc62b52e8
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"d23f7433798a652a7d4f6791d9e1036c":"4942eebd598b5727c5cc484cc62b52e8"}}}
-https://a151aivottlinear-a.akamaihd.net/OTTB/sin-nitro/live/dash/enc/6onrfniyry/out/v1/f23069c61dbf4e00890a40b705a84079/cenc.mpd
-
 #EXTINF:-1 tvg-name="Premiere 6 - PREMIERER6 FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRckB0lJHsLOPvF7-Qu46NHrDpMp6oMTnPYkw&usqp=CAU" group-title="AK47Sports - CANAIS DO BRASIL",Premiere 6 - PREMIERER6 FHD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -2667,25 +2667,12 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash-sd/enc/k1mql3yg4r/out
 #KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"561baa89676c89c1d047e1852ba01c09":"a8c157826dfdf1299a329b77e2ab6a1a"}}}
 https://a151aivottlinear-a.akamaihd.net/OTTB/sin-nitro/live/dash/enc/k1mql3yg4r/out/v1/898067f362a5444bbe42d7568430ca14/cenc-sd.mpd
 
-#EXTINF:-1 tvg-name="TV HD - PRIME VIDEO FHD" tvg-logo="b" group-title="AK47Sports - CANAIS DO BRASIL",TV HD - PRIME VIDEO FHD
+#EXTINF:-1 tvg-name="Premiere 1 - PREMIERER1 FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRckB0lJHsLOPvF7-Qu46NHrDpMp6oMTnPYkw&usqp=CAU" group-title="AK47Sports - CANAIS DO BRASIL",Premiere 1 - PREMIERER1 FHD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|a49085f8da5e65af1efff0edac830b1f:4659bc58a85c062e3fe0c039a446fe47
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"a49085f8da5e65af1efff0edac830b1f":"4659bc58a85c062e3fe0c039a446fe47"}}}
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/9v8cttmhcw/out/v1/df4c5196e3d74e7d8f484fc25d9034f1/cenc.mpd
-
-#EXTINF:-1 tvg-name="LIFE TIME - Link 1" tvg-logo="h" group-title="AK47Sports - CANAIS DO BRASIL",LIFE TIME - Link 1
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|684e2e2fd4abfc813baab5436edebb4b:24afc24da42cdf0d617ce2aecd7180db
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"684e2e2fd4abfc813baab5436edebb4b":"24afc24da42cdf0d617ce2aecd7180db"}}}
-https://a120live-pv-ta-amazon.akamaized.net/gru-nitro/playback/m/jrurmdieyb/jrurmdieyb/cenc.mpd
-
-#EXTINF:-1 tvg-name="Sportdigital - Sportsdigital Fussball2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvif36jvE44jRcu3-jlnltDmcoJQqRo9Jm4D3CbpJuDyWIjQg4V-eVOGE&s=10" group-title="AK47Sports - CANAIS DO BRASIL",Sportdigital - Sportsdigital Fussball2
-https://sdn-global-live-streaming-packager-cache.3qsdn.com/77693/77693_264_live.m3u8
-
-#EXTINF:-1 tvg-name="Sportdigital - SPORTDIGITAL+ 1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvif36jvE44jRcu3-jlnltDmcoJQqRo9Jm4D3CbpJuDyWIjQg4V-eVOGE&s=10" group-title="AK47Sports - CANAIS DO BRASIL",Sportdigital - SPORTDIGITAL+ 1
-https://sdn-global-live-streaming-packager-cache.3qsdn.com/102539/102539_264_live.m3u8
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|56b79c1782b30e6b6fc973b0e8fd4104:fa38aaa865a57eda7c77444697ba8ed3
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"56b79c1782b30e6b6fc973b0e8fd4104":"fa38aaa865a57eda7c77444697ba8ed3"}}}
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/nelfyucw9a/out/v1/6ffb2c365ad14f88b154591beb43d1f6/cenc.mpd
 
 #EXTINF:-1 tvg-name="Premiere 8 - PREMIERE8 FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRckB0lJHsLOPvF7-Qu46NHrDpMp6oMTnPYkw&usqp=CAU" group-title="AK47Sports - CANAIS DO BRASIL",Premiere 8 - PREMIERE8 FHD
 #KODIPROP:inputstream=inputstream.adaptive
@@ -2701,6 +2688,19 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ln7isfb6fz/out/v1
 #KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"19fb8464136594ce0c66fe3589e88ef4":"6a0efc4a82a1e087f093c3e5de3e2a3e"}}}
 https://a151aivottlinear-a.akamaihd.net/OTTB/sin-nitro/live/dash/enc/ln7isfb6fz/out/v1/34c85840b67d46b990cf4e01fb16d24d/cenc-sd.mpd
 
+#EXTINF:-1 tvg-name="Sportdigital - Sportsdigital Fussball2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvif36jvE44jRcu3-jlnltDmcoJQqRo9Jm4D3CbpJuDyWIjQg4V-eVOGE&s=10" group-title="AK47Sports - CANAIS DO BRASIL",Sportdigital - Sportsdigital Fussball2
+https://sdn-global-live-streaming-packager-cache.3qsdn.com/77693/77693_264_live.m3u8
+
+#EXTINF:-1 tvg-name="Sportdigital - SPORTDIGITAL+ 1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQvif36jvE44jRcu3-jlnltDmcoJQqRo9Jm4D3CbpJuDyWIjQg4V-eVOGE&s=10" group-title="AK47Sports - CANAIS DO BRASIL",Sportdigital - SPORTDIGITAL+ 1
+https://sdn-global-live-streaming-packager-cache.3qsdn.com/102539/102539_264_live.m3u8
+
+#EXTINF:-1 tvg-name="TV HD - PRIME VIDEO FHD" tvg-logo="b" group-title="AK47Sports - CANAIS DO BRASIL",TV HD - PRIME VIDEO FHD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|a49085f8da5e65af1efff0edac830b1f:4659bc58a85c062e3fe0c039a446fe47
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"a49085f8da5e65af1efff0edac830b1f":"4659bc58a85c062e3fe0c039a446fe47"}}}
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/9v8cttmhcw/out/v1/df4c5196e3d74e7d8f484fc25d9034f1/cenc.mpd
+
 #EXTINF:-1 tvg-name="CNN NEWS - Link 1" tvg-logo="n" group-title="AK47Sports - CANAIS DO BRASIL",CNN NEWS - Link 1
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -2708,12 +2708,12 @@ https://a151aivottlinear-a.akamaihd.net/OTTB/sin-nitro/live/dash/enc/ln7isfb6fz/
 #KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"7685b7e26da7cdd166f53216783de078":"89b8a2d4e233a8831693615fe0d03509"}}}
 http://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/zmpncidiwv/out/v1/56b839863a7642e2a99a8b5144341aea/cenc.mpd
 
-#EXTINF:-1 tvg-name="Premiere 1 - PREMIERER1 FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRckB0lJHsLOPvF7-Qu46NHrDpMp6oMTnPYkw&usqp=CAU" group-title="AK47Sports - CANAIS DO BRASIL",Premiere 1 - PREMIERER1 FHD
+#EXTINF:-1 tvg-name="LIFE TIME - Link 1" tvg-logo="h" group-title="AK47Sports - CANAIS DO BRASIL",LIFE TIME - Link 1
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|56b79c1782b30e6b6fc973b0e8fd4104:fa38aaa865a57eda7c77444697ba8ed3
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"56b79c1782b30e6b6fc973b0e8fd4104":"fa38aaa865a57eda7c77444697ba8ed3"}}}
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/nelfyucw9a/out/v1/6ffb2c365ad14f88b154591beb43d1f6/cenc.mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|684e2e2fd4abfc813baab5436edebb4b:24afc24da42cdf0d617ce2aecd7180db
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"684e2e2fd4abfc813baab5436edebb4b":"24afc24da42cdf0d617ce2aecd7180db"}}}
+https://a120live-pv-ta-amazon.akamaized.net/gru-nitro/playback/m/jrurmdieyb/jrurmdieyb/cenc.mpd
 
 #EXTINF:-1 tvg-name="Cazétv TV - Caze TV FHD" tvg-logo="https://raw.githubusercontent.com/iprtl/p1/master/logo/cazetv.webp" group-title="AK47Sports - Cazétv TV",Cazétv TV - Caze TV FHD
 #KODIPROP:inputstream=inputstream.adaptive
@@ -2856,6 +2856,13 @@ https://dash2.antik.sk/stream/nvidia_nova_sport2/playlist_cenc.mpd
 #EXTINF:-1 tvg-name="NOVA SPORTS - STREAM" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSlBGN37wG612iHr_ldfzpGkurQFpFBIoa236S4StBKMlZ5j8ffCNCDKHVS&s=10" group-title="AK47Sports - NOVA SPORTS",NOVA SPORTS - STREAM
 NOVA2 SPORTS FHD1022
 
+#EXTINF:-1 tvg-name="TSN 3 - TSN³ SPORTS FHD" tvg-logo="https://i.ibb.co/p0jRsyX/reduced-20240205-151202.jpg" group-title="AK47Sports - TSN SPORTS",TSN 3 - TSN³ SPORTS FHD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"d3250252765347a0c2603c6cb4869f8c":"0c19319460da7e9ed816db46ce839b37"}}}
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
+
 #EXTINF:-1 tvg-name="TSN  1 - TSN1 SPORTS FHD" tvg-logo="https://i.ibb.co/p0jRsyX/reduced-20240205-151202.jpg" group-title="AK47Sports - TSN SPORTS",TSN  1 - TSN1 SPORTS FHD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -2869,13 +2876,6 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/w0rehjjrwe/out/v1
 #KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|85b277daf5aae05833fe43a68f587968:d52d7e9bc0bcd98787efd547ac91eca0
 #KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"85b277daf5aae05833fe43a68f587968":"d52d7e9bc0bcd98787efd547ac91eca0"}}}
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cjglydxghe/out/v1/8977baf175da4b94873194613dd3fe55/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
-
-#EXTINF:-1 tvg-name="TSN  1 - TSN3 SPORTS FHD" tvg-logo="https://i.ibb.co/p0jRsyX/reduced-20240205-151202.jpg" group-title="AK47Sports - TSN SPORTS",TSN  1 - TSN3 SPORTS FHD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|d3250252765347a0c2603c6cb4869f8c:0c19319460da7e9ed816db46ce839b37
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"d3250252765347a0c2603c6cb4869f8c":"0c19319460da7e9ed816db46ce839b37"}}}
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/lsibpqruq1/out/v1/748887d614a84913ba8bcdf3c82823e6/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 
 #EXTINF:-1 tvg-name="TSN  1 - TSN4 SPORTS FHD" tvg-logo="https://i.ibb.co/p0jRsyX/reduced-20240205-151202.jpg" group-title="AK47Sports - TSN SPORTS",TSN  1 - TSN4 SPORTS FHD
 #KODIPROP:inputstream=inputstream.adaptive
@@ -2891,30 +2891,6 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/ihys8nw4wv/out/v1
 #KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"385ceb9714b75e0cef61254f80b31002":"18dce92a2891fee68d21ede5173230f8"}}}
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/cscevwljkq/out/v1/972185041b244140860b7d56398e9aaf/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 
-#EXTINF:-1 tvg-name="Fox Sports USA - Link 1" tvg-logo="https://i.ibb.co/hJHcc8vn/images-4.png" group-title="AK47Sports - Fox Sports",Fox Sports USA - Link 1
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|482d41282412c2a36faae9c15d42b462:88e6ef62e9cfb3dd7f28686844b7cee2
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"482d41282412c2a36faae9c15d42b462":"88e6ef62e9cfb3dd7f28686844b7cee2"}}}
-https://a73aivottepl-a.akamaihd.net/gru-nitro/live/clients/dash/enc/xr97sgrflz/out/v1/e4a043f7cbcf4d308e7c5439c320c8aa/cenc.mpd|User-Agent=Mozilla/5.0 (Linux; Android 13; M2012K11AI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.7103.125 Mobile Safari/537.36
-
-#EXTINF:-1 tvg-name="Fox Sports USA - Link 3" tvg-logo="https://i.ibb.co/hJHcc8vn/images-4.png" group-title="AK47Sports - Fox Sports",Fox Sports USA - Link 3
-http://38.96.178.201/live/FS1/index.m3u8
-
-#EXTINF:-1 tvg-name="Fox Deportes - Link 2" tvg-logo="https://i.ibb.co/hJHcc8vn/images-4.png" group-title="AK47Sports - Fox Sports",Fox Deportes - Link 2
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"d1a163914db8ffad2c3e94f979896a0d":"9728800a3959aafdd5b0bcfbf3768811"}}}
-https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd
-
-#EXTINF:-1 tvg-name="Fox One Mexico - FOX ONE FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGof3L3EnJK2CWssSXwKzWk9PFei-SUOdlC88CyDBWcw&s=10" group-title="AK47Sports - Fox Sports",Fox One Mexico - FOX ONE FHD
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|f6564ec2aee819046328a0e153be574d:ff46a8a1031eb27ef22576a077c98ab7
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"f6564ec2aee819046328a0e153be574d":"ff46a8a1031eb27ef22576a077c98ab7"}}}
-https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ajfoeddkbz/out/v1/b78800b9b2304879b15843f455836829/cenc.mpd|Origin=https://amazon.com&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
-
 #EXTINF:-1 tvg-name="Fox Sports 2 - Fox Sports 2 FHD" tvg-logo="https://i.ibb.co/hJHcc8vn/images-4.png" group-title="AK47Sports - Fox Sports",Fox Sports 2 - Fox Sports 2 FHD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -2929,12 +2905,26 @@ https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/awxnrqkbo5/
 #KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"5466ebd70704bdeb657f0abf3c5ca4ef":"bdd79b72d8e48ed483aa623cc38a8a16"}}}
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/fsu3wl2rwb/out/v1/be61206c04e643349d53fb22301f3b50/cenc.mpd
 
+#EXTINF:-1 tvg-name="FOX MX - FOX MX ONE+ FHD" tvg-logo="https://i.ibb.co/hJHcc8vn/images-4.png" group-title="AK47Sports - Fox Sports",FOX MX - FOX MX ONE+ FHD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|8ec2e6248abe2e10e16e439c9b85ffd8:f121b015c2a5197828355fb6a874c297
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"8ec2e6248abe2e10e16e439c9b85ffd8":"f121b015c2a5197828355fb6a874c297"}}}
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/worucjnctz/out/v1/20ac5ecdc9b848dc92e7f1188bdf6ff6/cenc.mpd
+
 #EXTINF:-1 tvg-name="FOX ALL - FOX2 SPORTS FHD" tvg-logo="https://i.ibb.co/hJHcc8vn/images-4.png" group-title="AK47Sports - Fox Sports",FOX ALL - FOX2 SPORTS FHD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|09453ce820d65fbc675de3185f9e454c:98cff9600995fa381c76fdacf3c7edae
 #KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"09453ce820d65fbc675de3185f9e454c":"98cff9600995fa381c76fdacf3c7edae"}}}
 https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/awxnrqkbo5/out/v1/716529a4091947b0877e6cb80dbd6ccb/cenc.mpd
+
+#EXTINF:-1 tvg-name="FOX ALL - FOX DEPORTES FHD" tvg-logo="https://i.ibb.co/hJHcc8vn/images-4.png" group-title="AK47Sports - Fox Sports",FOX ALL - FOX DEPORTES FHD
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|d1a163914db8ffad2c3e94f979896a0d:9728800a3959aafdd5b0bcfbf3768811
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"d1a163914db8ffad2c3e94f979896a0d":"9728800a3959aafdd5b0bcfbf3768811"}}}
+https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/vkpoljjpkj/out/v1/502bcf68b3514cd28a220e6f0a43816f/cenc.mpd
 
 #EXTINF:-1 tvg-name="FOX ALL - FOX SOCCER+ HD" tvg-logo="https://i.ibb.co/hJHcc8vn/images-4.png" group-title="AK47Sports - Fox Sports",FOX ALL - FOX SOCCER+ HD
 #KODIPROP:inputstream=inputstream.adaptive
@@ -2985,12 +2975,22 @@ https://a151aivottlinear-a.akamaihd.net/OTTB/sin-nitro/live/dash/enc/wybgz0orr8/
 #KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"482d41282412c2a36faae9c15d42b462":"88e6ef62e9cfb3dd7f28686844b7cee2"}}}
 https://abfjk4haaaaaaaamkitc5445rybm6.bia-cf.live.pv-cdn.net/iad-nitro/live/clients/dash/enc/xr97sgrflz/out/v1/e4a043f7cbcf4d308e7c5439c320c8aa/cenc.mpd
 
-#EXTINF:-1 tvg-name="FOX MX - FOX MX ONE+ FHD" tvg-logo="https://i.ibb.co/hJHcc8vn/images-4.png" group-title="AK47Sports - Fox Sports",FOX MX - FOX MX ONE+ FHD
+#EXTINF:-1 tvg-name="Fox One Mexico - FOX ONE FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQGof3L3EnJK2CWssSXwKzWk9PFei-SUOdlC88CyDBWcw&s=10" group-title="AK47Sports - Fox Sports",Fox One Mexico - FOX ONE FHD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|8ec2e6248abe2e10e16e439c9b85ffd8:f121b015c2a5197828355fb6a874c297
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"8ec2e6248abe2e10e16e439c9b85ffd8":"f121b015c2a5197828355fb6a874c297"}}}
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/worucjnctz/out/v1/20ac5ecdc9b848dc92e7f1188bdf6ff6/cenc.mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|f6564ec2aee819046328a0e153be574d:ff46a8a1031eb27ef22576a077c98ab7
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"f6564ec2aee819046328a0e153be574d":"ff46a8a1031eb27ef22576a077c98ab7"}}}
+https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/ajfoeddkbz/out/v1/b78800b9b2304879b15843f455836829/cenc.mpd|Origin=https://amazon.com&user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/150.0.0.0 Safari/537.36 Edg/150.0.0.0
+
+#EXTINF:-1 tvg-name="Fox Sports USA - Link 1" tvg-logo="https://i.ibb.co/hJHcc8vn/images-4.png" group-title="AK47Sports - Fox Sports",Fox Sports USA - Link 1
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|482d41282412c2a36faae9c15d42b462:88e6ef62e9cfb3dd7f28686844b7cee2
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"482d41282412c2a36faae9c15d42b462":"88e6ef62e9cfb3dd7f28686844b7cee2"}}}
+https://a73aivottepl-a.akamaihd.net/gru-nitro/live/clients/dash/enc/xr97sgrflz/out/v1/e4a043f7cbcf4d308e7c5439c320c8aa/cenc.mpd|User-Agent=Mozilla/5.0 (Linux; Android 13; M2012K11AI) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/136.0.7103.125 Mobile Safari/537.36
+
+#EXTINF:-1 tvg-name="Fox Sports USA - Link 3" tvg-logo="https://i.ibb.co/hJHcc8vn/images-4.png" group-title="AK47Sports - Fox Sports",Fox Sports USA - Link 3
+http://38.96.178.201/live/FS1/index.m3u8
 
 #EXTINF:-1 tvg-name="Bein Sports - BEIN1 SPORTS FHD" tvg-logo="https://i.ibb.co/TWFK1xM/reduced-20240206-122950.jpg" group-title="AK47Sports - Bein Sports",Bein Sports - BEIN1 SPORTS FHD
 #KODIPROP:inputstream=inputstream.adaptive
@@ -3075,14 +3075,28 @@ https://bl.rutube.ru/livestream/05550e441b09aeec53e60de66b6c47bf/index.m3u8?s=jJ
 #EXTINF:-1 tvg-name="BEIN SPORTS - beIN XTRA FHD" tvg-logo="https://i.ibb.co/TWFK1xM/reduced-20240206-122950.jpg" group-title="AK47Sports - Bein Sports",BEIN SPORTS - beIN XTRA FHD
 https://bl.rutube.ru/livestream/05550e441b09aeec53e60de66b6c47bf/index.m3u8?s=hwQ5xTdvvKa3RjqhBJbFQQ&e=2095137026&scheme=https|user-agent=Mozilla
 
-#EXTINF:-1 tvg-name="beIN XtrA - beIN SPORTS Xtra¹⁰⁰" tvg-logo="https://i.ibb.co/TWFK1xM/reduced-20240206-122950.jpg" group-title="AK47Sports - Bein Sports",beIN XtrA - beIN SPORTS Xtra¹⁰⁰
-https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlist.m3u8
-
 #EXTINF:-1 tvg-name="ESPANOL - beiN ESPANOL HD" tvg-logo="https://i.ibb.co/TWFK1xM/reduced-20240206-122950.jpg" group-title="AK47Sports - Bein Sports",ESPANOL - beiN ESPANOL HD
 https://bein-esp-xumo.amagi.tv/playlistR720P.m3u8
 
 #EXTINF:-1 tvg-name="ESPANOL - beiN SPORTS FHD Ñ" tvg-logo="https://i.ibb.co/TWFK1xM/reduced-20240206-122950.jpg" group-title="AK47Sports - Bein Sports",ESPANOL - beiN SPORTS FHD Ñ
 https://bein-esp-xumo.amagi.tv/playlist.m3u8|Referer=https://roxiestreams.info/
+
+#EXTINF:-1 tvg-name="beIN XtrA - beIN SPORTS Xtra¹⁰⁰" tvg-logo="https://i.ibb.co/TWFK1xM/reduced-20240206-122950.jpg" group-title="AK47Sports - Bein Sports",beIN XtrA - beIN SPORTS Xtra¹⁰⁰
+https://amg01334-beinsportsllc-beinxtra-localnow-kcy6r.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-name="CBS SPORTS - Link 1" tvg-logo="https://i.ibb.co/zVW6rwxg/images-6.png" group-title="AK47Sports - CBS Sports",CBS SPORTS - Link 1
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|00f9f3c0783536b8ce4a30a01a52e082:e926f7d45af4f7d154c990eae6a2d937
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"00f9f3c0783536b8ce4a30a01a52e082":"e926f7d45af4f7d154c990eae6a2d937"}}}
+https://live03p-seg.msf.cdn.mediaset.net/live/ch-c5/c5-dash-widevine.isml/manifest.mpd
+
+#EXTINF:-1 tvg-name="CBS Station Broadcasting - Link 1" tvg-logo="https://i.ibb.co/zVW6rwxg/images-6.png" group-title="AK47Sports - CBS Sports",CBS Station Broadcasting - Link 1
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|780cb0938d1399fa631bd6c0b868e560:f8529525ed53f542de966ad548c59f9c
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"780cb0938d1399fa631bd6c0b868e560":"f8529525ed53f542de966ad548c59f9c"}}}
+https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/p04avr57rr/out/v1/25ec3c73680045ce86858d701763a70c/cenc.mpd
 
 #EXTINF:-1 tvg-name="CBS Sports Golazo - CBS NETWORK FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUC40u3agRm6hq2MsANfPjSCQbvhuVC3_FuIMO4s7fMrUDvuucMxmnSC8&s=10" group-title="AK47Sports - CBS Sports",CBS Sports Golazo - CBS NETWORK FHD
 #KODIPROP:inputstream=inputstream.adaptive
@@ -3093,20 +3107,6 @@ https://otte.cache.aiv-cdn.net/iad-nitro/live/clients/dash/enc/y8csztrnlv/out/v1
 
 #EXTINF:-1 tvg-name="CBS Sports Golazo - CBS NETWORK HD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQUC40u3agRm6hq2MsANfPjSCQbvhuVC3_FuIMO4s7fMrUDvuucMxmnSC8&s=10" group-title="AK47Sports - CBS Sports",CBS Sports Golazo - CBS NETWORK HD
 https://tmaxapp.site/8wirwjs76erftg/cbsnet.m3u8
-
-#EXTINF:-1 tvg-name="CBS Station Broadcasting - Link 1" tvg-logo="https://i.ibb.co/zVW6rwxg/images-6.png" group-title="AK47Sports - CBS Sports",CBS Station Broadcasting - Link 1
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|780cb0938d1399fa631bd6c0b868e560:f8529525ed53f542de966ad548c59f9c
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"780cb0938d1399fa631bd6c0b868e560":"f8529525ed53f542de966ad548c59f9c"}}}
-https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/clients/dash/enc/p04avr57rr/out/v1/25ec3c73680045ce86858d701763a70c/cenc.mpd
-
-#EXTINF:-1 tvg-name="CBS SPORTS - Link 1" tvg-logo="https://i.ibb.co/zVW6rwxg/images-6.png" group-title="AK47Sports - CBS Sports",CBS SPORTS - Link 1
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|00f9f3c0783536b8ce4a30a01a52e082:e926f7d45af4f7d154c990eae6a2d937
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"00f9f3c0783536b8ce4a30a01a52e082":"e926f7d45af4f7d154c990eae6a2d937"}}}
-https://live03p-seg.msf.cdn.mediaset.net/live/ch-c5/c5-dash-widevine.isml/manifest.mpd
 
 #EXTINF:-1 tvg-name="D SPORTS FHD - DSPORTS + FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRADHtMGtbV6SrPh8yLOlm3DBZhnJEP3nuOMw&s" group-title="AK47Sports - D SPORTS",D SPORTS FHD - DSPORTS + FHD
 #KODIPROP:inputstream=inputstream.adaptive
@@ -3143,8 +3143,8 @@ https://otte.live.fly.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/rgilyeubta/
 #KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"7d88a44bc0255fdc402a1a7c7151545e":"a9968e19c6324e12d285836961421755"}}}
 https://live-pv-ta.amazon.fastly-edge.com/gru-nitro/live/clients/dash/enc/ndgbhivgbd/out/v1/39e5ea4eae884fc2bf8def73527add6a/cenc.mpd
 
-#EXTINF:-1 tvg-name="ESPN 2 - Link 1" tvg-logo="https://img.logo-cdn.cc/azamutv.png" group-title="AK47Sports - JOJ Sports",ESPN 2 - Link 1
-http://line.nspivot.com:80/live/C01D92/60CA8D/1480212.m3u8
+#EXTINF:-1 tvg-name="SINEMA ZETU - Link 1" tvg-logo="https://img.logo-cdn.cc/sinemazetu.png" group-title="AK47Sports - JOJ Sports",SINEMA ZETU - Link 1
+http://line.nspivot.com:80/live/C01D92/60CA8D/1480211.m3u8
 
 #EXTINF:-1 tvg-name="JOJ SPORTS - JOJ SPORTS+ FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcScbrOyc15GoQjicSwygGGPIOwP75iKhSW3yZV_lvKiGg2ADTM76kouBpxA&s=10" group-title="AK47Sports - JOJ Sports",JOJ SPORTS - JOJ SPORTS+ FHD
 #KODIPROP:inputstream=inputstream.adaptive
@@ -3163,15 +3163,8 @@ https://dash3.antik.sk/stream/nvidia_joj_sport_2/playlist_cbcs.mpd
 #EXTINF:-1 tvg-name="NINA TV - Link 1" tvg-logo="https://img.logo-cdn.cc/ninatv.png" group-title="AK47Sports - JOJ Sports",NINA TV - Link 1
 http://line.nspivot.com:80/live/C01D92/60CA8D/1480214.m3u8
 
-#EXTINF:-1 tvg-name="SINEMA ZETU - Link 1" tvg-logo="https://img.logo-cdn.cc/sinemazetu.png" group-title="AK47Sports - JOJ Sports",SINEMA ZETU - Link 1
-http://line.nspivot.com:80/live/C01D92/60CA8D/1480211.m3u8
-
-#EXTINF:-1 tvg-name="MOTO GP - Link 1" tvg-logo="https://brandlogos.net/wp-content/uploads/2021/11/sportv-logo.png" group-title="AK47Sports - Sport Tv",MOTO GP - Link 1
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|ec7ee27d83764e4b845c48cca31c8eef:9c0e4191203fccb0fde34ee29999129e
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"ec7ee27d83764e4b845c48cca31c8eef":"9c0e4191203fccb0fde34ee29999129e"}}}
-https://qp-pldt-live-grp-11-prod.akamaized.net/out/u/dr_spotvhd.mpd
+#EXTINF:-1 tvg-name="ESPN 2 - Link 1" tvg-logo="https://img.logo-cdn.cc/azamutv.png" group-title="AK47Sports - JOJ Sports",ESPN 2 - Link 1
+http://line.nspivot.com:80/live/C01D92/60CA8D/1480212.m3u8
 
 #EXTINF:-1 tvg-name="Sport Tv 2 - Link 1" tvg-logo="https://brandlogos.net/wp-content/uploads/2021/11/sportv-logo.png" group-title="AK47Sports - Sport Tv",Sport Tv 2 - Link 1
 #KODIPROP:inputstream=inputstream.adaptive
@@ -3180,6 +3173,13 @@ https://qp-pldt-live-grp-11-prod.akamaized.net/out/u/dr_spotvhd.mpd
 #KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"3de028eafb3b2caffec03be1c1c818b3":"8fbdd8a9ae6748696bb13e547bb093fc"}}}
 https://ablhv3zaaaaaaaammndourvrl7ioa.otte.live.cf.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/dsa3hwuhd1/out/v1/631b48c8d9ea437e8309d1a4b55acef5/cenc.mpd
 
+#EXTINF:-1 tvg-name="Sport Tv 1 - Link 1" tvg-logo="https://brandlogos.net/wp-content/uploads/2021/11/sportv-logo.png" group-title="AK47Sports - Sport Tv",Sport Tv 1 - Link 1
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|4bbcff3289d457b4dd5dbdd21221de9a:c4906b9a9f8dda3c0725bddb8c497733
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"4bbcff3289d457b4dd5dbdd21221de9a":"c4906b9a9f8dda3c0725bddb8c497733"}}}
+https://ottb.live.cf.ww.aiv-cdn.net/lhr-nitro/live/dash/enc/m7duvnk2bu/out/v1/d1ad69118b5647309b1eb7213affdb3d/cenc.mpd
+
 #EXTINF:-1 tvg-name="Sport Tv 3 - Link 1" tvg-logo="https://brandlogos.net/wp-content/uploads/2021/11/sportv-logo.png" group-title="AK47Sports - Sport Tv",Sport Tv 3 - Link 1
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -3187,12 +3187,12 @@ https://ablhv3zaaaaaaaammndourvrl7ioa.otte.live.cf.ww.aiv-cdn.net/gru-nitro/live
 #KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"902e5ec0e3d05e665daa32fc23f4f59e":"7b2322a273843921a43e2c61dac7cae3"}}}
 https://otte.live.cf.ww.aiv-cdn.net/gru-nitro/live/clients/dash/enc/6otiglnptp/out/v1/add7499679b0422cb6791f7701f95ecc/cenc.mpd
 
-#EXTINF:-1 tvg-name="Sport Tv 1 - Link 1" tvg-logo="https://brandlogos.net/wp-content/uploads/2021/11/sportv-logo.png" group-title="AK47Sports - Sport Tv",Sport Tv 1 - Link 1
+#EXTINF:-1 tvg-name="MOTO GP - Link 1" tvg-logo="https://brandlogos.net/wp-content/uploads/2021/11/sportv-logo.png" group-title="AK47Sports - Sport Tv",MOTO GP - Link 1
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|4bbcff3289d457b4dd5dbdd21221de9a:c4906b9a9f8dda3c0725bddb8c497733
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"4bbcff3289d457b4dd5dbdd21221de9a":"c4906b9a9f8dda3c0725bddb8c497733"}}}
-https://ottb.live.cf.ww.aiv-cdn.net/lhr-nitro/live/dash/enc/m7duvnk2bu/out/v1/d1ad69118b5647309b1eb7213affdb3d/cenc.mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|ec7ee27d83764e4b845c48cca31c8eef:9c0e4191203fccb0fde34ee29999129e
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"ec7ee27d83764e4b845c48cca31c8eef":"9c0e4191203fccb0fde34ee29999129e"}}}
+https://qp-pldt-live-grp-11-prod.akamaized.net/out/u/dr_spotvhd.mpd
 
 #EXTINF:-1 tvg-name="RYZ SPORTS - Link 1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfcmUrTLn-MZpfBcUtlRRn2HaFJelS8Z2UJ97VgD7RLA&s=10" group-title="AK47Sports - RYZ SPORTS",RYZ SPORTS - Link 1
 #KODIPROP:inputstream=inputstream.adaptive
@@ -3383,6 +3383,13 @@ https://rmtv.akamaized.net/hls/live/2043153/rmtv-es-web/master.m3u8
 #EXTINF:-1 tvg-name="RMA TV - REAL MADRID TV - ENG" tvg-logo="https://i.ibb.co/YFyMTj6P/89cc728e4c624772bcbac9396e3e7fa5.png" group-title="AK47Sports - Real Madrid TV",RMA TV - REAL MADRID TV - ENG
 https://rmtv.akamaized.net/hls/live/2043154/rmtv-en-web/master.m3u8
 
+#EXTINF:-1 tvg-name="CNBC - Link 1" tvg-logo="https://i.ibb.co/Ps01k7jJ/images-7.png" group-title="AK47Sports - NBC Sports",CNBC - Link 1
+#KODIPROP:inputstream=inputstream.adaptive
+#KODIPROP:inputstream.adaptive.manifest_type=mpd
+#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|2351831e4519c8a7204669b56d276258:c01f5966265cfb1fce0ec0ad9a317913
+#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"2351831e4519c8a7204669b56d276258":"c01f5966265cfb1fce0ec0ad9a317913"}}}
+https://ac-009.live.p7s1video.net/d2e237d7/t_009/cnbc/cenc-default.mpd
+
 #EXTINF:-1 tvg-name="NBC News Now - Link 1" tvg-logo="https://i.ibb.co/Ps01k7jJ/images-7.png" group-title="AK47Sports - NBC Sports",NBC News Now - Link 1
 https://d3f4oii5n0oeqi.cloudfront.net/11701/88814557/hls/master.m3u8?ads.xumo_channelId=88814557
 
@@ -3407,14 +3414,7 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/dx5hfbpk7u/out/v1
 #KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"96b67fa09140329a89b7a1ead134eda3":"c618d32c56cdc6cad8330eb98507ca3f"}}}
 https://live-oneapp-prd-news.akamaized.net/Content/CMAF_OL2-CTR-4s/Live/channel(universo-east)/master.mpd
 
-#EXTINF:-1 tvg-name="NBC SPORTS - CNBC" tvg-logo="https://i.ibb.co/Ps01k7jJ/images-7.png" group-title="AK47Sports - NBC Sports",NBC SPORTS - CNBC
-#KODIPROP:inputstream=inputstream.adaptive
-#KODIPROP:inputstream.adaptive.manifest_type=mpd
-#KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|2351831e4519c8a7204669b56d276258:c01f5966265cfb1fce0ec0ad9a317913
-#KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"2351831e4519c8a7204669b56d276258":"c01f5966265cfb1fce0ec0ad9a317913"}}}
-https://ac-009.live.p7s1video.net/d2e237d7/t_009/cnbc/cenc-default.mpd
-
-#EXTINF:-1 tvg-name="SPOTV 2 - SPOTV2 FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRxIFa5wCQIyka2WKTbSaWH1PtyS21TwjMyYuw3GoEixb1-aR2KBcDJnNQ&s=10" group-title="AK47Sports - SPOTV",SPOTV 2 - SPOTV2 FHD
+#EXTINF:-1 tvg-name="SPOTV 1 - SPOTV 2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTpzciOZEqXnLjfWKOY0wQAcTPBsccy3Xmygg&s" group-title="AK47Sports - SPOTV",SPOTV 1 - SPOTV 2
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|7eea72d6075245a99ee3255603d58853:6848ef60575579bf4d415db1032153ed
@@ -3493,6 +3493,12 @@ https://ac-009.live.p7s1video.net/e0e064c8/t_004/ran-nflnetwork-de-hd/cenc-defau
 #KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"85f340146e46533b39d1415d90746352":"448aafcc613ddfd448f14d9275eda19b"}}}
 https://otte.live.fly.ww.aiv-cdn.net/iad-nitro/live/dash/enc/tppdoitn9n/out/v1/9828b56372fb434fafdcf88c72052d01/cenc.mpd|user-agent=Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/149.0.0.0 Safari/537.36
 
+#EXTINF:-1 tvg-name="Tennis Samsung - Tennis Deportivos" tvg-logo="https://t3.ftcdn.net/jpg/00/63/49/86/360_F_63498653_HWvaYYzh920GQiKqFn6veUmd9MGj1BG8.jpg" group-title="AK47Sports - Tennis",Tennis Samsung - Tennis Deportivos
+https://amg01444-tennischannelth-tennischannelspain-orangees-gpx6v.amagi.tv/playlist/amg01444-tennischannelth-tennischannelspain-orangees/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Tennis Samsung - Tennis Plus" tvg-logo="https://t3.ftcdn.net/jpg/00/63/49/86/360_F_63498653_HWvaYYzh920GQiKqFn6veUmd9MGj1BG8.jpg" group-title="AK47Sports - Tennis",Tennis Samsung - Tennis Plus
+https://amg01935-amg01935c1-amgplt0020.playout.now3.amagi.tv/playlist/amg01935-amg01935c1-amgplt0020/playlist.m3u8
+
 #EXTINF:-1 tvg-name="Tennis Channel 2 - TENNIS FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSn_hrKN0XHXCNYAPOQjVZsUIAPkDZnHLHcEYV5p57paDRmwMHvKPLLqrBY&s=10" group-title="AK47Sports - Tennis",Tennis Channel 2 - TENNIS FHD
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
@@ -3506,12 +3512,6 @@ https://otte.live.fly.ww.aiv-cdn.net/pdx-nitro/live/clients/dash/enc/bfigtl960n/
 #KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|a8a17339a49ad2c2778a43cb8d2852c5:259c5190bfecbd3401e63acf71293d2c
 #KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"a8a17339a49ad2c2778a43cb8d2852c5":"259c5190bfecbd3401e63acf71293d2c"}}}
 https://vi-cache02.atnicdn.com/live/edsche/viya_tennis_channel_hd/dash/viya_tennis_channel_hd.mpd
-
-#EXTINF:-1 tvg-name="Tennis Samsung - Tennis Deportivos" tvg-logo="https://t3.ftcdn.net/jpg/00/63/49/86/360_F_63498653_HWvaYYzh920GQiKqFn6veUmd9MGj1BG8.jpg" group-title="AK47Sports - Tennis",Tennis Samsung - Tennis Deportivos
-https://amg01444-tennischannelth-tennischannelspain-orangees-gpx6v.amagi.tv/playlist/amg01444-tennischannelth-tennischannelspain-orangees/playlist.m3u8
-
-#EXTINF:-1 tvg-name="Tennis Samsung - Tennis Plus" tvg-logo="https://t3.ftcdn.net/jpg/00/63/49/86/360_F_63498653_HWvaYYzh920GQiKqFn6veUmd9MGj1BG8.jpg" group-title="AK47Sports - Tennis",Tennis Samsung - Tennis Plus
-https://amg01935-amg01935c1-amgplt0020.playout.now3.amagi.tv/playlist/amg01935-amg01935c1-amgplt0020/playlist.m3u8
 
 #EXTINF:-1 tvg-name="Willow Sports - WILLOW SPORTS" tvg-logo="https://i.ibb.co/C3Lf4gRL/images-2.png" group-title="AK47Sports - Willow Sports",Willow Sports - WILLOW SPORTS
 #KODIPROP:inputstream=inputstream.adaptive
@@ -3545,15 +3545,15 @@ https://otte.cache.aiv-cdn.net/bom-nitro/live/clients/dash/enc/tviyv7mvu6/out/v1
 #EXTINF:-1 tvg-name="DP Tour - Link 2" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT5cU00UQqaT-ZvortwApLm0XcdvgCzIltEnHY8Qar-DFxTldOPyDthNdPC&s=10" group-title="AK47Sports - GOLF",DP Tour - Link 2
 https://rbmn-live.akamaized.net/hls/live/590964/BoRB-AT/master.m3u8
 
-#EXTINF:-1 tvg-name="Golf Channel - Link 1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCDRUQqa4rQqNctKjviEPwrrICDqwp_6sTL-s7O1UWUA&s=10" group-title="AK47Sports - GOLF",Golf Channel - Link 1
-https://tx2.nexgen.bz:4000/GOLF/index.m3u8
-
 #EXTINF:-1 tvg-name="PGA Tour - Link 1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS19Y3FRxfipPlq0us0ALovltjDgxugMSpFwb_OrnRLCUZ0Jzehvjk8oE8&s=10" group-title="AK47Sports - GOLF",PGA Tour - Link 1
 #KODIPROP:inputstream=inputstream.adaptive
 #KODIPROP:inputstream.adaptive.manifest_type=mpd
 #KODIPROP:inputstream.adaptive.drm_legacy=org.w3.clearkey|3403e7c9fd07b11d2d146167dffc8859:d891cc941e65b47606846f8b78bd1cf5
 #KODIPROP:inputstream.adaptive.drm={"org.w3.clearkey":{"keyids":{"3403e7c9fd07b11d2d146167dffc8859":"d891cc941e65b47606846f8b78bd1cf5"}}}
 https://ottb.live.cf.ww.aiv-cdn.net/lhr-nitro/live/clients/dash/enc/hhnehhkeir/out/v1/02431723198c4049be5025c47e67d611/cenc.mpd
+
+#EXTINF:-1 tvg-name="Golf Channel - Link 1" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCDRUQqa4rQqNctKjviEPwrrICDqwp_6sTL-s7O1UWUA&s=10" group-title="AK47Sports - GOLF",Golf Channel - Link 1
+https://tx2.nexgen.bz:4000/GOLF/index.m3u8
 
 #EXTINF:-1 tvg-name="SKY GOLF - SKY GOLF FHD" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSfsn5BK10q6F7RDnUoMF18c1HXCsm0WNNhAH_T3iee9Q&s" group-title="AK47Sports - GOLF",SKY GOLF - SKY GOLF FHD
 #KODIPROP:inputstream=inputstream.adaptive
@@ -20575,6 +20575,9 @@ https://r.il.cdn-redge.media/livehls/oil/freetv/live/sport_5_starz/live.livx/pla
 #EXTINF:-1 tvg-name="A Spor SD (1080p)" tvg-logo="https://i.imgur.com/ZhkZzLf.png" group-title="AK47Sports - Sports",A Spor SD (1080p)
 https://rnttwmjcin.turknet.ercdn.net/lcpmvefbyo/aspor/aspor.m3u8
 
+#EXTINF:-1 tvg-name="A Sports (720p)" tvg-logo="https://i.imgur.com/EVJuFRs.png" group-title="AK47Sports - Sports",A Sports (720p)
+https://live.msnetworks.net/a-sports/master.m3u8
+
 #EXTINF:-1 tvg-name="ACC Network (1080p)" tvg-logo="https://i.imgur.com/TpCkbkT.png" group-title="AK47Sports - Sports",ACC Network (1080p)
 http://23.237.104.106:8080/USA_ACCN/index.m3u8
 
@@ -20793,6 +20796,18 @@ https://cdn.pishow.tv/ott/live/1161/master.m3u8
 
 #EXTINF:-1 tvg-name="Diema Sport (1080p)" tvg-logo="https://i.imgur.com/NFsWTVp.png" group-title="AK47Sports - Sports",Diema Sport (1080p)
 https://cdn.bulgariatv.workers.dev/diemasport.m3u8
+
+#EXTINF:-1 tvg-name="Digi Sport 1 (576i)" tvg-logo="https://i.imgur.com/5zMxDYq.png" group-title="AK47Sports - Sports",Digi Sport 1 (576i)
+https://rundle.tv/proxy5.php?src=https://cdn.akamaisla.shop/duk1/o49t74sjf.asp
+
+#EXTINF:-1 tvg-name="Digi Sport 2 (576i)" tvg-logo="https://i.imgur.com/KWDUi3v.png" group-title="AK47Sports - Sports",Digi Sport 2 (576i)
+https://rundle.tv/proxy5.php?src=https://cdn.kandariki.shop/duk2/2x0ujysjf.asp
+
+#EXTINF:-1 tvg-name="Digi Sport 3 (576i)" tvg-logo="https://i.imgur.com/T1ci5UK.png" group-title="AK47Sports - Sports",Digi Sport 3 (576i)
+https://rundle.tv/proxy5.php?src=https://cdn.scottystreen.shop/duk3/ufs0c7l08c5leog.asp
+
+#EXTINF:-1 tvg-name="Digi Sport 4 (1080i)" tvg-logo="https://i.imgur.com/Knj9I6f.png" group-title="AK47Sports - Sports",Digi Sport 4 (1080i)
+https://rundle.tv/proxy5.php?src=https://cdn.scottystreen.shop/duk4/v0zs285gok8g40g85.asp
 
 #EXTINF:-1 tvg-name="Dong Nai TV 2 (1080p)" tvg-logo="https://i.imgur.com/tNKPSkO.png" group-title="AK47Sports - Entertainment;Sports",Dong Nai TV 2 (1080p)
 https://freem3u.xyz/api/live/play.m3u8?vid=255
@@ -21290,7 +21305,7 @@ https://jmp2.uk/plu-5ced7d5df64be98e07ed47b6.m3u8
 http://23.237.104.27:8080/USA_NFL_NETWORK/index.m3u8
 
 #EXTINF:-1 tvg-name="NHL AntenaPlay (576p) [Not 24/7]" tvg-logo="https://assets.antenaplay.ro/2024/10/25/SN0nevshXwKDcZ2Tw1jm.png" group-title="AK47Sports - Sports",NHL AntenaPlay (576p) [Not 24/7]
-https://stream1.antenaplay.ro/promo/nhl-27-2812/chunklist.m3u8
+https://stream1.antenaplay.ro/promo/nhl-02-0301/chunklist.m3u8
 
 #EXTINF:-1 tvg-name="NHRA TV (1080p)" tvg-logo="https://i.imgur.com/jZgcm4k.png" group-title="AK47Sports - Sports",NHRA TV (1080p)
 https://d265y4sk8257lt.cloudfront.net/nh.m3u8
@@ -21426,6 +21441,9 @@ http://rpprod.hbbtv.cdn.cra.cz:8080/hbbTV/prima_sport/live_mq?offsetSeconds=0
 
 #EXTINF:-1 tvg-name="Prime (Syria) (1080p)" tvg-logo="https://prime1tv.com/wp-content/uploads/2025/12/7-1.png" group-title="AK47Sports - General;Sports",Prime (Syria) (1080p)
 https://cdn.bestream.io/prime/prime.m3u8
+
+#EXTINF:-1 tvg-name="PTV Sports (720p)" tvg-logo="https://i.imgur.com/CPm6GHA.png" group-title="AK47Sports - Sports",PTV Sports (720p)
+https://live.msnetworks.net/ptv-sports/master.m3u8
 
 #EXTINF:-1 tvg-name="QazSport (480p) [Geo-blocked]" tvg-logo="https://i.imgur.com/UDJ0P5Q.png" group-title="AK47Sports - Sports",QazSport (480p) [Geo-blocked]
 https://qazsporttv-stream.qazcdn.com/qazsporttv/qazsporttv/playlist.m3u8
@@ -21676,8 +21694,8 @@ https://live3.tdm.com.mo/ch4/sport_ch4.live/playlist.m3u8
 #EXTINF:-1 tvg-name="Teledeporte (720p) [Geo-blocked]" tvg-logo="https://i.ibb.co/0jxLdjnY/TDP.png" group-title="AK47Sports - Sports",Teledeporte (720p) [Geo-blocked]
 https://rtvelivestream.rtve.es/rtvesec/tdp/tdp_main.m3u8
 
-#EXTINF:-1 tvg-name="Ten Sports Pakistan" tvg-logo="https://i.imgur.com/7qS6TcE.png" group-title="AK47Sports - Sports",Ten Sports Pakistan
-http://121.91.61.106:8000/play/a04h/index.m3u8
+#EXTINF:-1 tvg-name="Ten Sports Pakistan (720p)" tvg-logo="https://i.imgur.com/7qS6TcE.png" group-title="AK47Sports - Sports",Ten Sports Pakistan (720p)
+https://live.msnetworks.net/ten-sports/master.m3u8
 
 #EXTINF:-1 tvg-name="Tennis Channel 2 (1080p)" tvg-logo="https://image-resizer-cloud-cdn.api.cms.amdvids.com/image/7382296F-97F6-4450-B77B-8FE331FC04F6/3-1x1.png" group-title="AK47Sports - Sports",Tennis Channel 2 (1080p)
 https://mumbai-edge.smartplaytv.in/Tennis2/index.m3u8
@@ -33379,7 +33397,7 @@ http://38.224.231.176:8000/play/a01j/index.m3u8
 #EXTINF:-1 tvg-name="Discovery Kids Latin America Colombia (1080p)" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7f/Discovery_Kids_2021_2D_sin_wordmark.svg/960px-Discovery_Kids_2021_2D_sin_wordmark.svg.png" group-title="AK47Sports - Kids",Discovery Kids Latin America Colombia (1080p)
 http://38.134.250.110:8000/play/a003/index.m3u8
 
-#EXTINF:-1 tvg-name="Discovery Science Latin America (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8b/Discovery_science_new_logo_2017.png/960px-Discovery_science_new_logo_2017.png" group-title="AK47Sports - Science",Discovery Science Latin America (720p)
+#EXTINF:-1 tvg-name="Discovery Science Latin America (720p)" tvg-logo="https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Science_Channel_logo.svg/1920px-Science_Channel_logo.svg.png?utm_source=pt.wikipedia.org&utm_campaign=index&utm_content=thumbnail" group-title="AK47Sports - Science",Discovery Science Latin America (720p)
 http://45.171.64.30:6060/play/a007/index.m3u8
 
 #EXTINF:-1 tvg-name="Discovery Theater Latin America (1080p)" tvg-logo="https://i.imgur.com/AqR0Jkn.png" group-title="AK47Sports - Undefined",Discovery Theater Latin America (1080p)
@@ -36379,7 +36397,7 @@ https://cloud2.streaminglivehd.com:1936/8224/8224/playlist.m3u8
 #EXTINF:-1 tvg-name="Telefe (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/cc/Telefe_%28nuevo_logo%29.png/960px-Telefe_%28nuevo_logo%29.png" group-title="AK47Sports - General",Telefe (720p)
 http://181.224.255.210:8001/play/a0q5
 
-#EXTINF:-1 tvg-name="Telefe Internacional (1080p)" tvg-logo="https://i.imgur.com/HNcCX3h.png" group-title="AK47Sports - Undefined",Telefe Internacional (1080p)
+#EXTINF:-1 tvg-name="Telefe Internacional (1080p)" tvg-logo="https://i.imgur.com/HNcCX3h.png" group-title="AK47Sports - General",Telefe Internacional (1080p)
 http://200.115.120.1:8000/play/ca016/index.m3u8
 
 #EXTINF:-1 tvg-name="Telefe Rosario (720p) [Geo-blocked]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/30/Telefe_Rosario_%282018%29.png/960px-Telefe_Rosario_%282018%29.png" group-title="AK47Sports - Undefined",Telefe Rosario (720p) [Geo-blocked]
@@ -36718,9 +36736,6 @@ http://212.5.144.156/tnt/index.m3u8
 #EXTINF:-1 tvg-name="TNT (United States) West (720p) [Geo-blocked]" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png" group-title="AK47Sports - General",TNT (United States) West (720p) [Geo-blocked]
 https://turnerlive.warnermediacdn.com/hls/live/2023170/tntwest/slate/VIDEO_0_3564000.m3u8
 
-#EXTINF:-1 tvg-name="TNT Latin America (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png" group-title="AK47Sports - Entertainment",TNT Latin America (1080p)
-http://45.171.64.30:6060/play/a03i/index.m3u8
-
 #EXTINF:-1 tvg-name="TNT Latin America Colombia (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png" group-title="AK47Sports - Entertainment",TNT Latin America Colombia (1080p)
 http://181.78.211.244:8005/play/a09g/index.m3u8
 
@@ -36729,9 +36744,6 @@ http://38.250.174.39:8199/play/a03b/index.m3u8
 
 #EXTINF:-1 tvg-name="TNT Latin America South" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/24/TNT_Logo_2016.svg/960px-TNT_Logo_2016.svg.png" group-title="AK47Sports - Entertainment",TNT Latin America South
 https://bantel-cdn1.iptvperu.tv:1936/btnscrtn/tnt/chunks.m3u8
-
-#EXTINF:-1 tvg-name="TNT Novelas (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/67/TNT_Novelas_2025.svg/1920px-TNT_Novelas_2025.svg.png" group-title="AK47Sports - Series",TNT Novelas (1080p)
-http://38.250.174.39:8199/play/a01k/index.m3u8
 
 #EXTINF:-1 tvg-name="TNT Series Latin America Mexico (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/c/c0/TNT_Series_2025.svg/1920px-TNT_Series_2025.svg.png" group-title="AK47Sports - Series",TNT Series Latin America Mexico (720p)
 https://streaming.onnethn.com/TNT_SERIES/index.m3u8
@@ -39574,6 +39586,9 @@ https://live.i-news.tv/hls/stream.m3u8
 #EXTINF:-1 tvg-name="iFilm Arabic" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/b/b9/IFILM.png" group-title="AK47Sports - Movies",iFilm Arabic
 https://live.presstv.co.uk/hls/ifilmar.m3u8
 
+#EXTINF:-1 tvg-name="Imam Hussein TV2 Arabic (1080p)" tvg-logo="https://i.imgur.com/IXVSPdJ.png" group-title="AK47Sports - Religious",Imam Hussein TV2 Arabic (1080p)
+http://ar.imamhossaintv.com/live/ih2.m3u8
+
 #EXTINF:-1 tvg-name="Iqraa Africa & Europe (1080p)" tvg-logo="https://i.imgur.com/nUlZvSe.png" group-title="AK47Sports - Religious",Iqraa Africa & Europe (1080p)
 https://playlist.fasttvcdn.com/pl/dlkqw1ftuvuuzkcb4pxdcg/Iqraafasttv1/playlist.m3u8
 
@@ -40513,8 +40528,8 @@ https://amdlive-ch02-ctnd-com.akamaized.net/arirang_2ch/smil:arirang_2ch.smil/pl
 #EXTINF:-1 tvg-name="Army TV (1080p)" tvg-logo="https://i.imgur.com/pGByjbh.png" group-title="AK47Sports - News",Army TV (1080p)
 https://api-tv.ipnet.ua/api/v1/manifest/2118742632.m3u8
 
-#EXTINF:-1 tvg-name="ARY News" tvg-logo="https://i.imgur.com/R4KtTbJ.jpg" group-title="AK47Sports - News",ARY News
-https://cdn07lhr.tamashaweb.com:8087/jazzauth/vsat-arynews-abr/live/vsat-arynews-H/chunks_dvr_timeshift-0-3600.m3u8
+#EXTINF:-1 tvg-name="ARY News (480p)" tvg-logo="https://i.imgur.com/R4KtTbJ.jpg" group-title="AK47Sports - News",ARY News (480p)
+https://live.msnetworks.net/ary-news/master.m3u8
 
 #EXTINF:-1 tvg-name="AS TV (Turkiye) (900p)" tvg-logo="https://asset.artidijitalmedya.com/image/188x188/channels/v1/logo_13.png" group-title="AK47Sports - News",AS TV (Turkiye) (900p)
 https://live.artidijitalmedya.com/artidijital_astv/astv/playlist.m3u8
@@ -40676,7 +40691,7 @@ https://samitaorigin.tangotv.in/BSTV/SAMITAORIGIN/index.m3u8
 https://feeds.intoday.in/bttv/itgd.m3u8
 
 #EXTINF:-1 tvg-name="BTB Info (1080p)" tvg-logo="https://btb.j00r.us/img.php?id=87fa06e1418604cb096a0bb3f24e4371&type=Primary&w=400&t=BTB+Info" group-title="AK47Sports - Documentary;News",BTB Info (1080p)
-https://emisja2.btb.j00r.us/iptv/session/4/hls.m3u8
+https://emisja2.btb.j00r.us/iptv/session/4/live.m3u8
 
 #EXTINF:-1 tvg-name="BTV (Indonesia) (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/22/BTV_%28Indonesia%29_logo_%282025%29.svg/960px-BTV_%28Indonesia%29_logo_%282025%29.svg.png" group-title="AK47Sports - News",BTV (Indonesia) (1080p)
 https://lnd0t3b922.tenbytecdn.com/ta-sg1/90369cf5-6ac2-411d-b3d0-15fae10a2e2c/master.m3u8
@@ -40918,8 +40933,8 @@ http://stream.sun0769.com/dgrtv1/mp4tv1_1500.flv
 #EXTINF:-1 tvg-name="Dotto TV (1080p)" tvg-logo="https://i.imgur.com/pfs882Z.png" group-title="AK47Sports - News",Dotto TV (1080p)
 https://live.dottotv.ro/index.m3u8
 
-#EXTINF:-1 tvg-name="Dunya News (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/1PbtW0y.png" group-title="AK47Sports - News",Dunya News (720p) [Not 24/7]
-https://imob.dunyanews.tv/livehd/ngrp:dunyalivehd_2_all/playlist.m3u8
+#EXTINF:-1 tvg-name="Dunya News (720p)" tvg-logo="https://i.imgur.com/1PbtW0y.png" group-title="AK47Sports - News",Dunya News (720p)
+https://live.msnetworks.net/dunya-news/master.m3u8
 
 #EXTINF:-1 tvg-name="Dunya News UK (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/dtrTfZC.png" group-title="AK47Sports - News",Dunya News UK (720p) [Not 24/7]
 https://ukintl.dunyanews.tv/liveuk/ngrp:dunyalive_all/playlist.m3u8
@@ -41091,6 +41106,9 @@ https://amg01076-lightningintern-gbnewsau-samsungau-et7fz.amagi.tv/playlist/amg0
 
 #EXTINF:-1 tvg-name="Gem TV (720p)" tvg-logo="https://gemlive.tv/wp-content/uploads/2024/01/final-logo.png" group-title="AK47Sports - News",Gem TV (720p)
 https://gemtv.circle7stream.com/gem/fcce47a8559e30755582c396ce7fce9e.sdp/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Geo News (720p)" tvg-logo="https://i.imgur.com/Op4EsaB.png" group-title="AK47Sports - News",Geo News (720p)
+https://live.msnetworks.net/geo-news/master.m3u8
 
 #EXTINF:-1 tvg-name="Giornale Radio TV (720p)" tvg-logo="https://i.imgur.com/2Y5qiao.png" group-title="AK47Sports - News",Giornale Radio TV (720p)
 https://5f204aff97bee.streamlock.net/GR_tv/livestream/playlist.m3u8
@@ -42051,6 +42069,9 @@ https://fta.ektv.in/live/182/master.m3u8
 
 #EXTINF:-1 tvg-name="PTV (Ukraine) (720p)" tvg-logo="https://i.imgur.com/WDHoSVz.png" group-title="AK47Sports - News",PTV (Ukraine) (720p)
 https://cdn15.live-tv.cloud/ua_infinitas_tv/hrpl-abr/playlist.m3u8
+
+#EXTINF:-1 tvg-name="PTV News (720p)" tvg-logo="https://i.imgur.com/Fpn8VU7.png" group-title="AK47Sports - News",PTV News (720p)
+https://live.msnetworks.net/ptv-news/master.m3u8
 
 #EXTINF:-1 tvg-name="Public First (576p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Public_First.png" group-title="AK47Sports - News",Public First (576p)
 http://103.175.73.12:8080/live/237/237_0.m3u8
@@ -43657,6 +43678,9 @@ https://uni01rtmp.tulix.tv/amazingdtv/amazingdtv/playlist.m3u8
 #EXTINF:-1 tvg-name="Amazing Facts TV (1080p)" tvg-logo="https://i.imgur.com/4d65Bev.png" group-title="AK47Sports - Religious",Amazing Facts TV (1080p)
 https://hlspackager.akamaized.net/live/DB/AMAZING_FACTS/HLS/AMAZING_FACTS.m3u8
 
+#EXTINF:-1 tvg-name="AMC Europe (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png" group-title="AK47Sports - Movies",AMC Europe (1080p)
+http://85.237.89.70:9590/uk-s/AMC-HD/index.m3u8
+
 #EXTINF:-1 tvg-name="AMC Europe Czech Republic" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/3/34/AMC_logo_2019.svg/960px-AMC_logo_2019.svg.png" group-title="AK47Sports - Movies",AMC Europe Czech Republic
 http://88.212.7.14/live/test_amc_25p/playlist.m3u8
 
@@ -43812,6 +43836,9 @@ https://a-cdn.klowdtv.com/live1/aweint/playlist.m3u8
 
 #EXTINF:-1 tvg-name="AWE Plus KPVM-LD (484p)" tvg-logo="https://i.imgur.com/hL8i7Ar.png" group-title="AK47Sports - General",AWE Plus KPVM-LD (484p)
 https://2-fss-2.streamhoster.com/pl_120/206858-4404552-1/playlist.m3u8
+
+#EXTINF:-1 tvg-name="AXN Asia (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/5/52/AXN_logo_%282015%29.svg/960px-AXN_logo_%282015%29.svg.png" group-title="AK47Sports - Movies;Series",AXN Asia (720p)
+https://live.msnetworks.net/axn/master.m3u8
 
 #EXTINF:-1 tvg-name="AXN Black (United States) Czech Republic" tvg-logo="https://i.imgur.com/Peo1QiZ.png" group-title="AK47Sports - Movies",AXN Black (United States) Czech Republic
 http://88.212.15.50/live/test_black/playlist.m3u8
@@ -44365,8 +44392,11 @@ https://amg00405-rakutentv-cgtndocumentary-rakuten-0ql8j.amagi.tv/master.m3u8
 #EXTINF:-1 tvg-name="CGTN Global Biz (1080p)" tvg-logo="https://i.imgur.com/qBmomnF.png" group-title="AK47Sports - Business",CGTN Global Biz (1080p)
 https://fastlive.cctvplus.com/out/v1/2b3d8a0c805d437f9dc85b764c2ac599/index.m3u8
 
-#EXTINF:-1 tvg-name="Channel 4 (United Kingdom) (576p)" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1621.png" group-title="AK47Sports - General",Channel 4 (United Kingdom) (576p)
-https://r.eu.cdn-redge.media/livehls/oeu/mt/live/channel_4/live.livx/playlist.m3u8
+#EXTINF:-1 tvg-name="Channel 4 (United Kingdom) (1080p)" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1621.png" group-title="AK47Sports - General",Channel 4 (United Kingdom) (1080p)
+http://85.237.89.70:9590/uk-s/Channel-4/index.m3u8
+
+#EXTINF:-1 tvg-name="Channel 5 (United Kingdom) (1080p)" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1800.png" group-title="AK47Sports - General",Channel 5 (United Kingdom) (1080p)
+http://85.237.89.70:9590/uk-s/Channel-5/index.m3u8
 
 #EXTINF:-1 tvg-name="Channel 9 (Australia) (720p) [Geo-blocked]" tvg-logo="https://www.nineforbrands.com.au/wp-content/uploads/2025/06/9_BLUE.png" group-title="AK47Sports - General",Channel 9 (Australia) (720p) [Geo-blocked]
 https://9now-livestreams-fhd-t.akamaized.net/u/prod/simulcast/syd/ch9/hls/r1/index.m3u8
@@ -44484,6 +44514,9 @@ https://n18syndication.akamaized.net/bpk-tv/CNBC_Tv18_Prime_HD_NW18_MOB/output01
 
 #EXTINF:-1 tvg-name="Cold Case Files (1080p) [Geo-blocked]" tvg-logo="https://i.imgur.com/mowSfj6.png" group-title="AK47Sports - Series",Cold Case Files (1080p) [Geo-blocked]
 https://pb-ab2qxzv3xf291.akamaized.net/Cold_Case_Files.m3u8
+
+#EXTINF:-1 tvg-name="Comedy Central (Romania) (576i)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png" group-title="AK47Sports - Comedy",Comedy Central (Romania) (576i)
+https://rundle.tv/proxy5.php?src=https://cdn.sharkan.shop/comedi/usergenrx7zo1kr.m3u8
 
 #EXTINF:-1 tvg-name="Comedy Central (United Kingdom) (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/a/aa/Comedy_Central_2018.svg/960px-Comedy_Central_2018.svg.png" group-title="AK47Sports - Comedy",Comedy Central (United Kingdom) (720p)
 http://85.237.89.70:9590/uk-s/Comedy-Central-HD/index.m3u8
@@ -44841,6 +44874,9 @@ https://stream-us-east-1.getpublica.com/playlist.m3u8?network_id=2226
 
 #EXTINF:-1 tvg-name="DUST (1080p)" tvg-logo="https://i.imgur.com/FxYhME9.png" group-title="AK47Sports - Movies",DUST (1080p)
 https://dqi7ayt2o24fn.cloudfront.net/playlist.m3u8
+
+#EXTINF:-1 tvg-name="E4 (1080p)" tvg-logo="https://i.imgur.com/22MfjF4.png" group-title="AK47Sports - Entertainment",E4 (1080p)
+http://85.237.89.70:9590/uk-s/E4/index.m3u8
 
 #EXTINF:-1 tvg-name="E! East (1080p)" tvg-logo="https://i.imgur.com/TWFDkap.png" group-title="AK47Sports - Entertainment",E! East (1080p)
 http://23.237.104.106:8080/USA_E/index.m3u8
@@ -45439,6 +45475,9 @@ https://tv.ihypnosis.org.uk/live/index.m3u8
 #EXTINF:-1 tvg-name="IIPC TV (720p)" tvg-logo="https://i.imgur.com/mIih39Y.png" group-title="AK47Sports - Religious",IIPC TV (720p)
 https://rpn.bozztv.com/dvrfl03/iipctv/index.m3u8
 
+#EXTINF:-1 tvg-name="Imam Hussein TV3 English (1080p)" tvg-logo="https://i.imgur.com/emQRHQZ.png" group-title="AK47Sports - Religious",Imam Hussein TV3 English (1080p)
+http://en.imamhossaintv.com/live/ih3.m3u8
+
 #EXTINF:-1 tvg-name="Impact Network (720p)" tvg-logo="https://i.imgur.com/57NH9sS.png" group-title="AK47Sports - Entertainment",Impact Network (720p)
 https://edge1.lifestreamcdn.com/live/impactroku1/index.m3u8
 
@@ -45952,6 +45991,15 @@ https://chlivemta.akamaized.net/hls/live/2010555/mtaafrica2/playlist.m3u8
 #EXTINF:-1 tvg-name="MTA8 America (1080p)" tvg-logo="https://i.imgur.com/CF6X9wB.png" group-title="AK47Sports - Religious",MTA8 America (1080p)
 https://chlivemta.akamaized.net/hls/live/2016718/mta8/playlist.m3u8
 
+#EXTINF:-1 tvg-name="MTV 00s (576i)" tvg-logo="https://i.imgur.com/l5wBRfF.png" group-title="AK47Sports - Music",MTV 00s (576i)
+https://autopilot.catcast.tv/mobile.m3u8?channel_id=50275&token=3749c027d288c7660f5017c579dc4178&server=v2.catcast.tv
+
+#EXTINF:-1 tvg-name="MTV 80s (576i)" tvg-logo="https://i.imgur.com/N9e5hv5.png" group-title="AK47Sports - Music",MTV 80s (576i)
+https://autopilot.catcast.tv/mobile.m3u8?channel_id=51021&token=23953fd58e1c148355affdc6dd368039&server=v2.catcast.tv
+
+#EXTINF:-1 tvg-name="MTV 90s (576i)" tvg-logo="https://i.imgur.com/au5zhwP.png" group-title="AK47Sports - Music",MTV 90s (576i)
+https://autopilot.catcast.tv/mobile.m3u8?channel_id=51022&token=272f0e4e5bdc25d13c300afb4b791b61&server=v2.catcast.tv
+
 #EXTINF:-1 tvg-name="MTV (Germany)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/6/68/MTV_2021_%28brand_version%29.svg/960px-MTV_2021_%28brand_version%29.svg.png" group-title="AK47Sports - Entertainment",MTV (Germany)
 https://ma.anixa.tv/clips/stream/mtv/playlist.php
 
@@ -46051,8 +46099,8 @@ http://213.91.179.28:8000/play/a0ct
 #EXTINF:-1 tvg-name="National Geographic (Romania) (576i)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="AK47Sports - Documentary",National Geographic (Romania) (576i)
 https://rundle.tv/proxy5.php?src=https://onyx1.mofta001.cfd/ngeo/usergenrnd84oeigt.m3u8
 
-#EXTINF:-1 tvg-name="National Geographic (United States) (720p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="AK47Sports - Documentary",National Geographic (United States) (720p)
-http://212.5.144.156:8080/natgeo/index.m3u8
+#EXTINF:-1 tvg-name="National Geographic (United States) (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/fc/Natgeologo.svg/960px-Natgeologo.svg.png" group-title="AK47Sports - Documentary",National Geographic (United States) (1080p)
+http://23.237.104.106:8080/USA_NAT_GEO/index.m3u8
 
 #EXTINF:-1 tvg-name="National Geographic Wild (United States) (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/2/27/National_Geographic_Wild_logo.svg/960px-National_Geographic_Wild_logo.svg.png" group-title="AK47Sports - Documentary",National Geographic Wild (United States) (1080p)
 http://23.237.104.106:8080/USA_NAT_GEO_WILD/index.m3u8
@@ -46474,9 +46522,6 @@ https://livecdn.live247stream.com/praise/tv/playlist.m3u8
 #EXTINF:-1 tvg-name="PRO TV HD (1080p)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/8/8a/Pro_TV_Aug_2025.svg/revision/latest/scale-to-width-down/1000?cb=20250810105837" group-title="AK47Sports - Undefined",PRO TV HD (1080p)
 http://91.235.165.117:8001/play/a08s/index.m3u8
 
-#EXTINF:-1 tvg-name="PRO TV International (576p)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/4/4f/PRO_TV_Interna%C8%9Bional_%282017%29.svg/revision/latest/scale-to-width-down/1000?cb=20220821114700" group-title="AK47Sports - Undefined",PRO TV International (576p)
-http://85.14.32.26:8800/udp/239.100.10.209:5000
-
 #EXTINF:-1 tvg-name="Public 4K TV HD" tvg-logo="https://i.imgur.com/JxEzgDP.png" group-title="AK47Sports - Entertainment",Public 4K TV HD
 http://103.180.240.141:8080/hls/main1/playlist.m3u8
 
@@ -46557,6 +46602,9 @@ https://300abc84139140e9b7942f8bfa6edc1a.mediatailor.us-west-2.amazonaws.com/v1/
 
 #EXTINF:-1 tvg-name="Real Wild (1080p)" tvg-logo="https://i.imgur.com/T9HHmAO.png" group-title="AK47Sports - Undefined",Real Wild (1080p)
 https://lds-realwild-samsungau.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Really (576p)" tvg-logo="https://i.imgur.com/lY5sFgo.png" group-title="AK47Sports - Undefined",Really (576p)
+http://94.130.33.171:8089/55/index.m3u8
 
 #EXTINF:-1 tvg-name="Recipe.TV (720p)" tvg-logo="https://i.imgur.com/HcL4a8z.png" group-title="AK47Sports - Cooking",Recipe.TV (720p)
 https://a-cdn.klowdtv.com/live2/recipetv_720p/playlist.m3u8
@@ -46740,6 +46788,9 @@ http://23.237.104.106:8080/USA_SHOWTIME_FAMILY/index.m3u8
 
 #EXTINF:-1 tvg-name="Silk Way (1080p)" tvg-logo="https://i.imgur.com/SJNDksF.png" group-title="AK47Sports - General",Silk Way (1080p)
 https://hlspackager.akamaized.net/live/DB/SILKWAY/SILKWAY/SILKWAY.m3u8
+
+#EXTINF:-1 tvg-name="Sky Mix (1080p)" tvg-logo="https://i.imgur.com/hHEz5rq.png" group-title="AK47Sports - Undefined",Sky Mix (1080p)
+http://94.130.33.171:8089/43/index.m3u8
 
 #EXTINF:-1 tvg-name="Sky Open (576p) [Geo-blocked]" tvg-logo="https://i.imgur.com/eYyYojh.png" group-title="AK47Sports - Undefined",Sky Open (576p) [Geo-blocked]
 https://sky-sky-open-lsai-prod.fullscreen.nz/v1/manifest/db5eac5fd0a381d9ac535832f897ecd44a6f32c9/sky-sky-open-prod-v1/8407b73a-e2fe-4f93-b8f6-c08b01739675/0.m3u8
@@ -48808,6 +48859,9 @@ https://dash4.antik.sk/live/test_drei_sat_tizen/playlist.m3u8
 #EXTINF:-1 tvg-name="Adria Music Television" tvg-logo="https://i.imgur.com/QoDpnKg.png" group-title="AK47Sports - Music",Adria Music Television
 https://adriaapp.b-cdn.net/1080p/index.m3u8
 
+#EXTINF:-1 tvg-name="Al Zahra TV Turkish (720p)" tvg-logo="https://i.imgur.com/QEHKGnG.png" group-title="AK47Sports - Religious",Al Zahra TV Turkish (720p)
+https://live.al-zahratv.com/live/playlist.m3u8
+
 #EXTINF:-1 tvg-name="Alex Berlin (1080p)" tvg-logo="https://i.imgur.com/eTmHk4e.png" group-title="AK47Sports - Undefined",Alex Berlin (1080p)
 https://alex-stream.rosebud-media.de/bounce/alexlivetv50.smil/index.m3u8
 
@@ -48942,6 +48996,9 @@ https://hse24extra.akamaized.net/hls/live/2006596/hse24extra/playlist.m3u8
 
 #EXTINF:-1 tvg-name="HSE Trend (576p)" tvg-logo="https://i.imgur.com/qwh2urX.png" group-title="AK47Sports - Shop",HSE Trend (576p)
 https://hse24trend.akamaized.net/hls/live/2006597/hse24trend/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Imam Hussein TV1 Farsi (1080p)" tvg-logo="https://live.imamhussein.tv/streamassest/images/1.png" group-title="AK47Sports - Religious",Imam Hussein TV1 Farsi (1080p)
+http://fa.imamhossaintv.com/live/ih1.m3u8
 
 #EXTINF:-1 tvg-name="iSTUFF (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/1V3UXVb.jpg" group-title="AK47Sports - Education",iSTUFF (720p) [Not 24/7]
 https://relay2.cdn.fem-net.de/hls/loop/istuff_live/istuff_live-720p.m3u8
@@ -52053,6 +52110,9 @@ https://playztv.pages.dev/promo/master.m3u8
 #EXTINF:-1 tvg-name="Ekushey TV" tvg-logo="https://s4.gifyu.com/images/image534fa27d7683f33d.png" group-title="AK47Sports - Akash Go",Ekushey TV
 http://210.4.72.204/hls-live/livepkgr/_definst_/liveevent/livestream3.m3u8
 
+#EXTINF:-1 tvg-name="Deepto TV" tvg-logo="https://s3.aynaott.com/storage/76717b7a598a30815a1bdb16ecd3af6c" group-title="AK47Sports - Bangla",Deepto TV
+https://tvsen5.aynaott.com/tK2BNdfsdfsdf/index.m3u8?e=1784102563&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=89a6bfdee0a7ecb358080b2c44f18b41
+
 #EXTINF:-1 tvg-name="Duronto TV" tvg-logo="https://s3.aynaott.com/storage/51f1530c076c027e431bf18a49613f0b" group-title="AK47Sports - Bangla",Duronto TV
 https://tvsen5.aynaott.com/6xyZ3N4oHv2KBJdB6W4p/index.fmp4.m3u8?token=26849003e1fe1bed0b0c40f6d3be853eb9a2b4f7-6a6a5971089a426fc1829aad7d929e8a-1784095967-1784095067&remote=no_check_ip
 
@@ -52097,6 +52157,9 @@ http://103.175.73.12:8080/live/197/197_0.m3u8
 
 #EXTINF:-1 tvg-name="DD Tripura" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/dd_tripura.png" group-title="AK47Sports - Bangla",DD Tripura
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/52b998e9510d41c29ad2ceca8ea3d849/index_3.m3u8
+
+#EXTINF:-1 tvg-name="Deepto TV HD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/deepto_tv_hd.png" group-title="AK47Sports - Bangla",Deepto TV HD
+https://tvsen5.aynaott.com/tK2BNdfsdfsdf/index.m3u8
 
 #EXTINF:-1 tvg-name="Dhoom Music Bangla" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/dhoom_music_bangla.png" group-title="AK47Sports - Bangla",Dhoom Music Bangla
 http://103.175.73.12:8080/live/378/378_0.m3u8
@@ -52163,6 +52226,9 @@ http://103.175.73.12:8080/live/379/379_0.m3u8
 
 #EXTINF:-1 tvg-name="SNB Cinema" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/snb_cinema.png" group-title="AK47Sports - Bangla",SNB Cinema
 http://103.182.83.246/hls/snbcinema.m3u8
+
+#EXTINF:-1 tvg-name="Sonar Bangla" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sonar_bangla.png" group-title="AK47Sports - Bangla",Sonar Bangla
+https://samitaorigin.tangotv.in/SONARBANGLA/SAMITAORIGIN/index.m3u8
 
 #EXTINF:-1 tvg-name="Sony Aath HD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/sony_aath_hd.png" group-title="AK47Sports - Bangla",Sony Aath HD
 https://drk6xq0vhn.gpcdn.net/hls/sony_c1kn7tv9qm3lx5w.m3u8
@@ -52343,9 +52409,6 @@ https://636ffd31f0e12.streamlock.net/RacingStream2/RacingStream2/playlist.m3u8
 
 #EXTINF:-1 tvg-name="Chrono" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/chrono.png" group-title="AK47Sports - Sports",Chrono
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/d375ebca-9cd0-475e-ad4d-0cde6634de9c/manifest.m3u8
-
-#EXTINF:-1 tvg-name="Racing Australia" tvg-logo="https://www.parsatv.com/index_files/channels/racingcom.png" group-title="AK47Sports - Sports",Racing Australia
-https://racingvic-i.akamaized.net/hls/live/598695/racingvic/index_1.m3u8
 
 #EXTINF:-1 tvg-name="Golf Channel" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/golf_channel.png" group-title="AK47Sports - Sports",Golf Channel
 http://45.5.116.228:8000/play/a0h1/index.m3u8
@@ -52551,17 +52614,17 @@ https://jukin-weatherspy-2-in.samsung.wurl.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="Awaaz India" tvg-logo="https://s3.aynaott.com/storage/6f17785db48e7b5fb68b7d441ad3ad10" group-title="AK47Sports - News",Awaaz India
 http://awaazindia.livebox.co.in/AwaazIndaTVhls/Live.m3u8
 
-#EXTINF:-1 tvg-name="Republic TV Bharat" tvg-logo="https://s3.aynaott.com/storage/947715e0a22f16ac21805073ce6eb0b6" group-title="AK47Sports - News",Republic TV Bharat
-https://tvsen6.aynaott.com/faGd3tuq/index.m3u8?e=1784102553&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=8133079644fb0609090a409e519aaa73
-
 #EXTINF:-1 tvg-name="India Today" tvg-logo="https://s3.aynaott.com/storage/49b496bca6d7c67d53431e9238f83397" group-title="AK47Sports - News",India Today
 https://feeds.intoday.in/hltapps/api/master.m3u8
 
-#EXTINF:-1 tvg-name="Sadhna Prime News" tvg-logo="https://s3.aynaott.com/storage/80e4113d034ad20bcbea341dcb4ae27e" group-title="AK47Sports - News",Sadhna Prime News
-https://tvsen6.aynaott.com/WZUs6gAU/index.m3u8?e=1784102556&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=49ac20f3ecb8e9577b16afd7195615fa
+#EXTINF:-1 tvg-name="News 1 India" tvg-logo="https://s3.aynaott.com/storage/c643b3f7d7f79ad3913b5d2037f13a88" group-title="AK47Sports - News",News 1 India
+https://tvsen6.aynaott.com/TaVfw58T/index.m3u8?e=1784102555&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=48799eef4dce6bc5c63337d0e5a2312c
 
 #EXTINF:-1 tvg-name="News Nation" tvg-logo="https://s3.aynaott.com/storage/1001f1d96d63da3ced733a843613b6e0" group-title="AK47Sports - News",News Nation
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/6cd2f649739a45ca9de1daf81cc7d0f2/index.m3u8
+
+#EXTINF:-1 tvg-name="ANB News" tvg-logo="https://s3.aynaott.com/storage/4ec06dcab54cbbf5b204f797555e6b31" group-title="AK47Sports - News",ANB News
+https://tvsen6.aynaott.com/H5aeGVSj/index.m3u8?e=1784102558&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=d854e648379933601524b35077263247
 
 #EXTINF:-1 tvg-name="Nicktoons" tvg-logo="https://s3.aynaott.com/storage/a130687320f6b07db4bc3729b9d5e96e" group-title="AK47Sports - Kids",Nicktoons
 https://tvsen5.aynaott.com/nicktoons/index.m3u8?e=1784102580&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=8eaa14af29c832e9b2b22399a5dfd762
@@ -52679,9 +52742,6 @@ https://tvsen6.aynaott.com/MoonbugKids/index.m3u8
 
 #EXTINF:-1 tvg-name="Nick Jr. (Pluto TV)" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/1_nick_jr_us_pluto_tv.png" group-title="AK47Sports - Kids",Nick Jr. (Pluto TV)
 http://service-stitcher.clusters.pluto.tv/stitch/hls/channel/5ca6748a37b88b269472dad9livestitch/master.m3u8?terminate=false&deviceType=web&deviceMake=web&deviceModel=web&sid=978&deviceId=5ca6748a37b88b269472dad9&deviceVersion=DNT&appVersion=DNT&deviceDNT=0&userId=&advertisingId=&deviceLat=&deviceLon=&app_name=&appName=web&buildVersion=&appStoreUrl=&architecture=&includeExtendedEvents=false&marketingRegion=US&serverSideAds=false&profilesFromStream=true
-
-#EXTINF:-1 tvg-name="Plim Plim" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/plim_plim.png" group-title="AK47Sports - Kids",Plim Plim
-http://200.115.120.1:8000/play/ca091/index.m3u8
 
 #EXTINF:-1 tvg-name="Semillitas TV" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/semillitas_tv.png" group-title="AK47Sports - Kids",Semillitas TV
 http://168.196.127.137:6001/play/a04y/index.m3u8
@@ -52845,15 +52905,6 @@ https://stream8.cinerama.uz/1407/tracks-v1a1/mono.m3u8
 #EXTINF:-1 tvg-name="Твоё ТВ (Tvoe TV)" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/tvoe_tv.png" group-title="AK47Sports - Kids",Твоё ТВ (Tvoe TV)
 http://tvoetv.space:8080/tvoetv/index.m3u8
 
-#EXTINF:-1 tvg-name="9x Jalwa" tvg-logo="https://s3.aynaott.com/storage/d2d8f00a60dc64dad6c0181cd86f7869" group-title="AK47Sports - Hindi",9x Jalwa
-https://tvsen6.aynaott.com/CiPT1VTG8bVekeAZiibd/index.m3u8?e=1784102591&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=6ff3e5a92d4d71f3fc281780d3831c05
-
-#EXTINF:-1 tvg-name="Goldmines" tvg-logo="https://s3.aynaott.com/storage/9d0cda929d2a459842a85cce47442776" group-title="AK47Sports - Hindi",Goldmines
-https://tvsen6.aynaott.com/hKrngve2/index.m3u8?e=1784102592&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=c2995b4981869497cd8659e3a739f2d1
-
-#EXTINF:-1 tvg-name="Goldmines Movies" tvg-logo="https://s3.aynaott.com/storage/f8d9220406fa9ae79006914639f52e9b" group-title="AK47Sports - Hindi",Goldmines Movies
-https://tvsen6.aynaott.com/FsD43fcG/index.m3u8?e=1784102593&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=5da1770fba3540984206a834fafb382a
-
 #EXTINF:-1 tvg-name="Goldmines Bollywood" tvg-logo="https://s3.aynaott.com/storage/e92e9e2fb70909f3dd30a8d89e644119" group-title="AK47Sports - Hindi",Goldmines Bollywood
 https://tvsen6.aynaott.com/55xNrLdf/index.m3u8?e=1784102593&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=bdf9e0d52656d2f220337254a719a208
 
@@ -52863,20 +52914,8 @@ https://tvsen6.aynaott.com/U8SSRsqP/index.m3u8?e=1784102594&u=ee5437a7-c16b-4700
 #EXTINF:-1 tvg-name="Dangal" tvg-logo="https://s3.aynaott.com/storage/cb1c3e153b951760fb0396cd27b8a715" group-title="AK47Sports - Hindi",Dangal
 https://tvsen6.aynaott.com/uS9QwrbB/index.m3u8?e=1784102594&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=1f2a210560b673b66b0d398f2d6fc2fd
 
-#EXTINF:-1 tvg-name="Shemaroo TV" tvg-logo="https://s3.aynaott.com/storage/c63628e7301ba1eded68c0f75ab8d903" group-title="AK47Sports - Hindi",Shemaroo TV
-https://tvsen6.aynaott.com/D3NDt6gn/index.m3u8?e=1784102595&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=2347b8a1b6f0ba558b12440528ea38a5
-
-#EXTINF:-1 tvg-name="The Q" tvg-logo="https://s3.aynaott.com/storage/5e07d993dda4763f4c35125fb9734e72" group-title="AK47Sports - Hindi",The Q
-https://tvsen6.aynaott.com/3PjZZahm/index.m3u8?e=1784102596&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=92ddc6a5821e135aef133dbd8b8b6fc7
-
-#EXTINF:-1 tvg-name="Dhinchaak" tvg-logo="https://s3.aynaott.com/storage/f4edcca7247bbb4a263a51d7ebb82282" group-title="AK47Sports - Hindi",Dhinchaak
-https://tvsen6.aynaott.com/a2cKGQtB/index.m3u8?e=1784102597&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=18f202477e23fba0f1d6d5e94ac5c4f3
-
 #EXTINF:-1 tvg-name="Hindi Movie Classic 24" tvg-logo="https://s3.aynaott.com/storage/3132515182ec50091b496fe515564084" group-title="AK47Sports - Hindi",Hindi Movie Classic 24
 https://vods2.aynaott.com/hindimovies/index.m3u8
-
-#EXTINF:-1 tvg-name="Manoranjan TV" tvg-logo="https://s3.aynaott.com/storage/1a62a70103bac9999411a72b8a8b7ccc" group-title="AK47Sports - Hindi",Manoranjan TV
-https://tvsen6.aynaott.com/vhu6qz5Nsd/index.m3u8?e=1784102598&u=ee5437a7-c16b-4700-b317-a41b77d5cba9&token=a7992b8a768b673dd9befef8df89c6e8
 
 #EXTINF:-1 tvg-name="Adventure Earth" tvg-logo="https://s3.aynaott.com/storage/13c04e44967d653c70eac9670b47fa5d" group-title="AK47Sports - English",Adventure Earth
 https://autentic-adventure-earth-1-eu.rakuten.wurl.tv/playlist.m3u8
@@ -53183,6 +53222,9 @@ https://dash4.antik.sk/live/test_ocko_star/playlist.m3u8
 
 #EXTINF:-1 tvg-name="Retro Music TV" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/retro_music_tv.png" group-title="AK47Sports - Music",Retro Music TV
 http://stream.mediawork.cz/retrotv//retrotvHQ1/playlist.m3u8
+
+#EXTINF:-1 tvg-name="VIVA Russia" tvg-logo="https://i.imgur.com/OFhQQCD.png" group-title="AK47Sports - Music",VIVA Russia
+https://183.giatvcdn.com/ssh101/ssh101/vivarussia/playlist.m3u8
 
 #EXTINF:-1 tvg-name="Ócko" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/cko.png" group-title="AK47Sports - Music",Ócko
 http://ocko-live.ssl.cdn.cra.cz/channels/ocko/playlist/cze/live_lq.m3u8
@@ -53514,9 +53556,6 @@ http://163.61.226.31:9981/stream/channelid/1743466790?profile=pass
 #EXTINF:-1 tvg-name="The Q India" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/the_q_india.png" group-title="AK47Sports - India",The Q India
 http://103.175.73.12:8080/live/25/25_0.m3u8
 
-#EXTINF:-1 tvg-name="The Q TV" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/the_q_tv.png" group-title="AK47Sports - India",The Q TV
-https://tvsen6.aynaott.com/3PjZZahm/index.m3u8?e=1784102596&u=ee5437a7-c16b-4700-b317-a41b77d5cba9
-
 #EXTINF:-1 tvg-name="TLC (India)" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/tlc.png" group-title="AK47Sports - India",TLC (India)
 http://88.212.15.50/live/test_tlc_1200_atk/playlist.m3u8
 
@@ -53607,6 +53646,9 @@ https://d2lk5u59tns74c.cloudfront.net/out/v1/500a6b45f5ae41dda445d912b59eaa09/in
 #EXTINF:-1 tvg-name="Pocket Films" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/pocket_films.png" group-title="AK47Sports - India",Pocket Films
 https://vglivessai.akamaized.net/sg/v1/manifest/611d79b11b77e2f571934fd80ca1413453772ac7/b8ada260-bb81-472b-b7c1-3a79213a84b8/6408f97591ee7861ab0d4839eefdbbee/0.m3u8
 
+#EXTINF:-1 tvg-name="Shemaroo Josh" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/shemaroo_josh.png" group-title="AK47Sports - India",Shemaroo Josh
+https://mumt04.tangotv.in/m18aqlK4SHEMAROOJOSH/tracks-v1a1/mono.m3u8
+
 #EXTINF:-1 tvg-name="South Station" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mov_south_station.png" group-title="AK47Sports - India",South Station
 https://cc-yw7ztecy8do3q.akamaized.net/v1/master/3722c60a815c199d9c0ef36c5b73da68a62b09d1/cc-yw7ztecy8do3q/SS_IN.m3u8
 
@@ -53654,6 +53696,9 @@ https://livestream.unlimitedcdn.com/agm-dc/desi-channel/tracks-v1a1/mono.m3u8
 
 #EXTINF:-1 tvg-name="Epic Music" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/epic_music.png" group-title="AK47Sports - India",Epic Music
 https://fta.ektv.in/live/469/master.m3u8
+
+#EXTINF:-1 tvg-name="Hindi Hits HD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/0_discovery_kids_hindi.jpg" group-title="AK47Sports - India",Hindi Hits HD
+https://samitaorigin.tangotv.in/HINDIHITS/SAMITAORIGIN/index.m3u8
 
 #EXTINF:-1 tvg-name="Isai Aruvi" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mu_isai_aruvi.png" group-title="AK47Sports - India",Isai Aruvi
 https://segment.yuppcdn.net/140622/isaiaruvi/playlist.m3u8
@@ -53748,6 +53793,9 @@ https://live1.ottlive.co.in/aagaaztimes/index.m3u8
 #EXTINF:-1 tvg-name="Aap Ki Adalat" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/news_aap_ki_adalat.png" group-title="AK47Sports - India",Aap Ki Adalat
 https://amg01550-indiatv-indiatv-aapkiadalat-mi-xiaomi-n5tuk.amagi.tv/playlist/amg01550-indiatv-indiatv-aapkiadalat-mi-xiaomi/playlist.m3u8
 
+#EXTINF:-1 tvg-name="ABP Ganga" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/abp_ganga.jpg" group-title="AK47Sports - India",ABP Ganga
+https://mumt05.tangotv.in/87NeALx2ABPGANGA/index.m3u8
+
 #EXTINF:-1 tvg-name="Asian News" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/asian_news.png" group-title="AK47Sports - India",Asian News
 https://fta.ektv.in/live/449/master.m3u8
 
@@ -53775,8 +53823,14 @@ https://d1msejlow1t3l4.cloudfront.net/fta/hindikhabar/playlist.m3u8
 #EXTINF:-1 tvg-name="HNN 24x7" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/hnn_24x7.png" group-title="AK47Sports - India",HNN 24x7
 https://ott.livelegitpro.in:9899/hnnnews/hnnnews/index.m3u8
 
+#EXTINF:-1 tvg-name="IBC 24" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ibc_24.png" group-title="AK47Sports - India",IBC 24
+https://mumt05.tangotv.in/87NeALx2IBC24/index.m3u8
+
 #EXTINF:-1 tvg-name="Ind 24" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ind_24.png" group-title="AK47Sports - India",Ind 24
 https://fta.ektv.in/live/98/98_0.m3u8
+
+#EXTINF:-1 tvg-name="India Ahead" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/india_ahead.png" group-title="AK47Sports - India",India Ahead
+https://mumt05.tangotv.in/87NeALx2INDIAAHEAD/index.m3u8
 
 #EXTINF:-1 tvg-name="India TV Speed News" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/news_india_tv_speed_news.png" group-title="AK47Sports - India",India TV Speed News
 https://amg01550-indiatv-indiatv-speed-mi-xiaomi-zgmaw.amagi.tv/playlist/amg01550-indiatv-indiatv-speed-mi-xiaomi/playlist.m3u8
@@ -53874,6 +53928,9 @@ http://103.175.73.12:8080/live/19/19_0.m3u8
 #EXTINF:-1 tvg-name="PTC Music" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/ptc_music.png" group-title="AK47Sports - India",PTC Music
 https://fta.ektv.in/live/181/master.m3u8
 
+#EXTINF:-1 tvg-name="Pitaara TV" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/mov_pitaara_movies.webp" group-title="AK47Sports - India",Pitaara TV
+https://mumt04.tangotv.in/m18aqlK4PITAARA/index.m3u8
+
 #EXTINF:-1 tvg-name="Pitaara Comedy" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/pitaara_comedy.png" group-title="AK47Sports - India",Pitaara Comedy
 https://vglivessai.akamaized.net/ptnr-lgtv/title-Pitaara_Comedy_LG/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/5a5410c0-1b79-4adc-9243-0139b249798b/playlist.m3u8
 
@@ -53886,6 +53943,9 @@ https://mcncdndigital.com/balleballetv/tracks-v1a1/mono.ts.m3u8
 #EXTINF:-1 tvg-name="Balle Balle" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/balle_balle.png" group-title="AK47Sports - India",Balle Balle
 https://cdn.pishow.tv/ott/live/987/master.m3u8
 
+#EXTINF:-1 tvg-name="Apna Punjab TV" tvg-logo="https://raw.githubusercontent.com/saeidrahmanbd/BDIX-IPTV/main/logos/apna-punjab-tv-india-23af30c75dadda3dde96.png" group-title="AK47Sports - India",Apna Punjab TV
+https://samitaorigin.tangotv.in/APNAPUNJAB/SAMITAORIGIN/index.m3u8
+
 #EXTINF:-1 tvg-name="GTC Punjabi UK" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/gtc_punjabi_uk.png" group-title="AK47Sports - India",GTC Punjabi UK
 https://neotv.ottlive.co.in/gtcpunjabiuk/index.m3u8
 
@@ -53894,6 +53954,9 @@ https://cdn.pishow.tv/ott/live/1604/master.m3u8
 
 #EXTINF:-1 tvg-name="PTC PUNJABI GOLD" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/pan_ptc_punjabi.webp" group-title="AK47Sports - India",PTC PUNJABI GOLD
 https://fta.ektv.in/live/176/master.m3u8
+
+#EXTINF:-1 tvg-name="Punjabi Music" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/punjabi_music.png" group-title="AK47Sports - India",Punjabi Music
+https://samitaorigin.tangotv.in/PUNJABIMUSICHD/SAMITAORIGIN/index.m3u8
 
 #EXTINF:-1 tvg-name="Tabbar Hits" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/tabbar_hits.png" group-title="AK47Sports - India",Tabbar Hits
 https://livingindiaottlive.akamaized.net/tabbarhits/index.m3u8
@@ -54020,6 +54083,9 @@ https://citynewsregional.akamaized.net/hls/live/1024052/Regional_Live_7/Video-2M
 
 #EXTINF:-1 tvg-name="YAHOO NEWS" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/yahoo_news.png" group-title="AK47Sports - International News",YAHOO NEWS
 https://yahoo-samsung.amagi.tv/playlist.m3u8
+
+#EXTINF:-1 tvg-name="ABC Sport in 90 Seconds" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/abc_sport_in_90_seconds.png" group-title="AK47Sports - International News",ABC Sport in 90 Seconds
+https://c.mjh.nz/sport_in_90_seconds
 
 #EXTINF:-1 tvg-name="WeatherNation" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/weathernation.png" group-title="AK47Sports - International News",WeatherNation
 https://d39chvnxm26pgp.cloudfront.net/v1/master/72588bff830dec7b26d7cbbf5f3c24928aec5c03/cc-sthen6ms4vxgv-stage/WNSFO/ABR.m3u8
@@ -54384,6 +54450,9 @@ https://insighttv-samsung-us.amagi.tv/playlist.m3u8
 #EXTINF:-1 tvg-name="JUST FOR LAUGHS GAGS" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/0_just_for_laughs_gags.png" group-title="AK47Sports - International",JUST FOR LAUGHS GAGS
 https://streams2.sofast.tv/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/2790d143-5874-4146-bf91-9063c52b2f15/manifest.m3u8
 
+#EXTINF:-1 tvg-name="Kawanua TV" tvg-logo="https://raw.githubusercontent.com/time2shine/IPTV-logos/main/logos/kawanua_tv.png" group-title="AK47Sports - International",Kawanua TV
+http://122.248.43.242:1935/KAWANUATV/_definst_/myStream/playlist.m3u8
+
 #EXTINF:-1 tvg-name="Key TV Florida" tvg-logo="https://www.parsatv.com/index_files/channels/keytvflorida.png" group-title="AK47Sports - International",Key TV Florida
 https://5ed325193d4e1.streamlock.net:444/LiveTV/KTVHD/chunklist.m3u8
 
@@ -54549,6 +54618,9 @@ https://fta.ektv.in/live/158/master.m3u8
 #EXTINF:-1 tvg-name="NH BollyRaga (1080p)" tvg-logo="https://i.ibb.co/BKB9mv1K/NH-Bolly-Raga.png" group-title="AK47Sports - Music",NH BollyRaga (1080p)
 https://jmp2.uk/stvp-IN460001373
 
+#EXTINF:-1 tvg-name="Pankh (360p)" tvg-logo="https://papaji.freetvindia.com/media/pankh.png" group-title="AK47Sports - Music",Pankh (360p)
+https://samitaorigin.tangotv.in/PANKH/SAMITAORIGIN/index.m3u8
+
 #EXTINF:-1 tvg-name="Peppers TV (751p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Peppers_TV.png" group-title="AK47Sports - Music",Peppers TV (751p)
 https://cdn.pishow.tv/ott/live/1383/master.m3u8
 
@@ -54560,6 +54632,9 @@ https://d2lk5u59tns74c.cloudfront.net/out/v1/f913cf893c594f73b114216e74a2efbc/in
 
 #EXTINF:-1 tvg-name="Public Music (576p)" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_PUBLIC_MUSIC/images/LOGO_HD/image.png" group-title="AK47Sports - Music",Public Music (576p)
 https://fta.ektv.in/live/240/master.m3u8
+
+#EXTINF:-1 tvg-name="Raj Musix Kannada (576p)" tvg-logo="https://i.imgur.com/z7fhhyX.png" group-title="AK47Sports - Music",Raj Musix Kannada (576p)
+https://mumt01.tangotv.in/O5aw8Zn3RAJMUSIXKANDA/index.m3u8
 
 #EXTINF:-1 tvg-name="Raj Musix Malayalam (576p)" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_RAJ_MUSIX_MALAYALAM/images/LOGO_HD/image.png" group-title="AK47Sports - Music",Raj Musix Malayalam (576p)
 https://cdn.pishow.tv/ott/live/1073/master.m3u8
@@ -54588,9 +54663,6 @@ https://cdn2.in/SteelbirdMusicTVhls/live.m3u8
 #EXTINF:-1 tvg-name="Tarang Music (720p)" tvg-logo="https://i.imgur.com/oSm8zFD.png" group-title="AK47Sports - Music",Tarang Music (720p)
 https://livetv.tarangplus.in/tarangmusic-origin/live/playlist.m3u8
 
-#EXTINF:-1 tvg-name="Tunes 6 (720p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Tunes_6.png" group-title="AK47Sports - Music",Tunes 6 (720p)
-https://stream.d6-pro.com/Tunes6music/live/video.m3u8
-
 #EXTINF:-1 tvg-name="Ultimate TV (1080p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/utvtamil.png" group-title="AK47Sports - Music",Ultimate TV (1080p)
 https://stream.ottlive.co.in/utvtamil/index.m3u8
 
@@ -54617,6 +54689,9 @@ https://dai.google.com/linear/hls/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
 
 #EXTINF:-1 tvg-name="Aadinath TV (576p)" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_AADINATH_TV/images/LOGO_HD/image.png" group-title="AK47Sports - Religious",Aadinath TV (576p)
 https://cdn.pishow.tv/ott/live/252/master.m3u8
+
+#EXTINF:-1 tvg-name="Aaseervatham TV (576p)" tvg-logo="https://i.imgur.com/GlfrYs7.png" group-title="AK47Sports - Religious",Aaseervatham TV (576p)
+https://mumt04.tangotv.in/m18aqlK4AASEERVATHAMTV/index.m3u8
 
 #EXTINF:-1 tvg-name="Aastha (576p)" tvg-logo="https://i.imgur.com/IqgrV92.png" group-title="AK47Sports - Religious",Aastha (576p)
 https://cdn.pishow.tv/ott/live/1454/master.m3u8
@@ -54645,6 +54720,9 @@ https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/a3e6a5fec4354ec4ae0ca5ed539ff641/in
 #EXTINF:-1 tvg-name="Adhyatm TV (720p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Adhyatam_TV.png" group-title="AK47Sports - Religious",Adhyatm TV (720p)
 https://mumbai-edge.smartplaytv.in/AdhyatmTV/index.m3u8
 
+#EXTINF:-1 tvg-name="Amrit Gurbani (720p)" tvg-logo="https://papaji.freetvindia.com/media/Amritgurbani.png" group-title="AK47Sports - Religious",Amrit Gurbani (720p)
+https://samitaorigin.tangotv.in/AMRITGURBANI/SAMITAORIGIN/index.m3u8
+
 #EXTINF:-1 tvg-name="Anand TV (India) (1080p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Anand_TV.png" group-title="AK47Sports - Religious",Anand TV (India) (1080p)
 https://live.legitpro.co.in/anandtv/index.m3u8
 
@@ -54669,14 +54747,26 @@ https://cdn.pishow.tv/ott/live/397/master.m3u8
 #EXTINF:-1 tvg-name="Bhakti Dhara (720p)" tvg-logo="https://papaji.freetvindia.com/media/channels/Bhakti_dhara1.png" group-title="AK47Sports - Religious",Bhakti Dhara (720p)
 https://newsliveindia.com:4433/bhaktidhara/index.m3u8
 
+#EXTINF:-1 tvg-name="Bhakti Sagar (576p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Bhaktisagar.png" group-title="AK47Sports - Religious",Bhakti Sagar (576p)
+https://mumt05.tangotv.in/87NeALx2BHAKTISAGAR/index.m3u8
+
 #EXTINF:-1 tvg-name="Channel Divya (1080p)" tvg-logo="https://dtil.tmsimg.com/assets/s143010_ld_h15_aa.png?lock=720x540" group-title="AK47Sports - Religious",Channel Divya (1080p)
 https://d2lk5u59tns74c.cloudfront.net/out/v1/40f46fa036df45ee9d28b6eda42eb27c/index.m3u8
 
 #EXTINF:-1 tvg-name="Channel WIN (720p)" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_CHANNEL_WIN/images/LOGO_HD/image.png" group-title="AK47Sports - Religious",Channel WIN (720p)
 https://cdn.smartstream.video/smartstream-us/channelwinlive/channelwinlive/playlist.m3u8
 
+#EXTINF:-1 tvg-name="Chhaya Chitram Telugu (360p)" tvg-logo="https://papaji.freetvindia.com/media/channels/Chhaya_Chitram_Telugu.png" group-title="AK47Sports - Religious",Chhaya Chitram Telugu (360p)
+https://samitaorigin.tangotv.in/CHHAYACHITRAMTELUGU/SAMITAORIGIN/index.m3u8
+
+#EXTINF:-1 tvg-name="Chintpurni Live (720p)" tvg-logo="https://papaji.freetvindia.com/media/Chintpurni_Live.png" group-title="AK47Sports - Religious",Chintpurni Live (720p)
+https://samitaorigin.tangotv.in/CHINTPURNILIVE/SAMITAORIGIN/index.m3u8
+
 #EXTINF:-1 tvg-name="CVR OM Spiritual (576p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/CVR_OM_Spiritual.png" group-title="AK47Sports - Religious",CVR OM Spiritual (576p)
 https://fta.ektv.in/live/705/master.m3u8
+
+#EXTINF:-1 tvg-name="Darshan 24 (576p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Darshan_24.png" group-title="AK47Sports - Religious",Darshan 24 (576p)
+https://mumt05.tangotv.in/87NeALx2DARSHAN24/index.m3u8
 
 #EXTINF:-1 tvg-name="Dharm Sandesh (720p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Arihant_TV.png" group-title="AK47Sports - Religious",Dharm Sandesh (720p)
 https://d2lk5u59tns74c.cloudfront.net/out/v1/aed713462c734923aac946a547265288/index.m3u8
@@ -54690,8 +54780,14 @@ https://jmp2.uk/stvp-IN1600002IQ
 #EXTINF:-1 tvg-name="Divyavani TV (576p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Divya_Vani.png" group-title="AK47Sports - Religious",Divyavani TV (576p)
 https://cdn.pishow.tv/ott/live/1624/master.m3u8
 
+#EXTINF:-1 tvg-name="Dukhnivaran Patiala Live (720p)" tvg-logo="https://papaji.freetvindia.com/media/dukhniwaran.png" group-title="AK47Sports - Religious",Dukhnivaran Patiala Live (720p)
+https://samitaorigin.tangotv.in/DUKHNIWARAN/SAMITAORIGIN/index.m3u8
+
 #EXTINF:-1 tvg-name="Fateh TV (1080p)" tvg-logo="https://i.imgur.com/c4ItNkB.png" group-title="AK47Sports - Religious",Fateh TV (1080p)
 https://stream.ottlive.co.in/fatehtv/index.m3u8
+
+#EXTINF:-1 tvg-name="FGN Channel (360p)" tvg-logo="https://yt3.googleusercontent.com/rDtVRwirMau7LnqmpkNHMrsqCQ7TtWTIbXePXFcY_GWDMs4z64A-w2XBG92t-IV4-C8UoEI=s900-c-k-c0x00ffffff-no-rj" group-title="AK47Sports - Religious",FGN Channel (360p)
+https://samitaorigin.tangotv.in/FGNCHANNEL/SAMITAORIGIN/index.m3u8
 
 #EXTINF:-1 tvg-name="Goodness TV (576p)" tvg-logo="https://dtil.tmsimg.com/assets/s143091_ld_h15_aa.png?lock=720x540" group-title="AK47Sports - Religious",Goodness TV (576p)
 https://fta.ektv.in/live/704/master.m3u8
@@ -54711,14 +54807,17 @@ https://7mbd4ogkr3gx-hls-live.wmncdn.net/harvestenglish/d1796a22d24e8696c7d5d0b5
 #EXTINF:-1 tvg-name="Hebron TV (1080p)" tvg-logo="https://i0.wp.com/hebrontv.in/wp-content/uploads/2023/11/hebron-.png?w=512" group-title="AK47Sports - Religious",Hebron TV (1080p)
 https://account20.livebox.co.in/charleshls/live.m3u8
 
-#EXTINF:-1 tvg-name="Hosanna TV (720p)" tvg-logo="https://i.imgur.com/VYorU1L.png" group-title="AK47Sports - Religious",Hosanna TV (720p)
-https://asia.mslivestream.net/mslive/bfba54c5c96a6359e2da0ca35f4998af.sdp/playlist.m3u8
+#EXTINF:-1 tvg-name="Hindu Dharmam (576p)" tvg-logo="https://dtil.tmsimg.com/assets/s143131_ld_h15_aa.png?lock=720x540" group-title="AK47Sports - Religious",Hindu Dharmam (576p)
+https://mumt01.tangotv.in/O5aw8Zn3HINDUDHARMAM/index.m3u8
 
 #EXTINF:-1 tvg-name="Hosanna TV Hindi" tvg-logo="https://i.imgur.com/VYorU1L.png" group-title="AK47Sports - Religious",Hosanna TV Hindi
 https://ktismaservers.in:3466/live/hosannattvhindhilive.m3u8
 
 #EXTINF:-1 tvg-name="Imam Hussein TV 4 (1080p)" tvg-logo="https://i.imgur.com/0UYcylY.png" group-title="AK47Sports - Religious",Imam Hussein TV 4 (1080p)
 http://ur.imamhossaintv.com/live/ih4.m3u8
+
+#EXTINF:-1 tvg-name="Ishwar Bhakti TV (576p)" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ISHWAR_TV/images/LOGO_HD/image.png" group-title="AK47Sports - Religious",Ishwar Bhakti TV (576p)
+https://mumt05.tangotv.in/87NeALx2ISHWARBHAKTI/index.m3u8
 
 #EXTINF:-1 tvg-name="Jinvani Channel (720p)" tvg-logo="https://dtil.tmsimg.com/assets/s143230_ld_h15_aa.png?lock=720x540" group-title="AK47Sports - Religious",Jinvani Channel (720p)
 https://cdn.pishow.tv/ott/live/989/master.m3u8
@@ -54756,6 +54855,9 @@ https://fta.ektv.in/live/344/master.m3u8
 #EXTINF:-1 tvg-name="Nambikkai TV (576p)" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_NAMBIKKAI_TV/images/LOGO_HD/image.png" group-title="AK47Sports - Religious",Nambikkai TV (576p)
 https://cdn.pishow.tv/ott/live/1389/master.m3u8
 
+#EXTINF:-1 tvg-name="Nanaksar Live (720p)" tvg-logo="https://papaji.freetvindia.com/media/Nanasar_live.png" group-title="AK47Sports - Religious",Nanaksar Live (720p)
+https://samitaorigin.tangotv.in/NANAKSARLIVE/SAMITAORIGIN/index.m3u8
+
 #EXTINF:-1 tvg-name="Nijam TV (1080p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/nijamtv.png" group-title="AK47Sports - Religious",Nijam TV (1080p)
 https://nijamtv.indiamatrix.in/nijamtv/nijamtv.m3u8
 
@@ -54764,6 +54866,12 @@ https://fta.ektv.in/live/706/master.m3u8
 
 #EXTINF:-1 tvg-name="Om Shanti" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Om_Shanti.png" group-title="AK47Sports - Religious",Om Shanti
 https://webcastcdnbkwsu.b-cdn.net/live/godlywood_1/index.m3u8
+
+#EXTINF:-1 tvg-name="OM TV (576p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/OM_TV.png" group-title="AK47Sports - Religious",OM TV (576p)
+https://mumt01.tangotv.in/O5aw8Zn3OMTV/index.m3u8
+
+#EXTINF:-1 tvg-name="Padharo SA (720p)" tvg-logo="https://papaji.freetvindia.com/media/padharosa.png" group-title="AK47Sports - Religious",Padharo SA (720p)
+https://samitaorigin.tangotv.in/PADHAROSA/SAMITAORIGIN/index.m3u8
 
 #EXTINF:-1 tvg-name="Paras Gold (576p)" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_PARAS_GOLD_ONE/images/LOGO_HD/image.png" group-title="AK47Sports - Religious",Paras Gold (576p)
 https://fta.ektv.in/live/167/master.m3u8
@@ -54783,8 +54891,14 @@ https://mumbai-edge.smartplaytv.in/PowerVision/index.m3u8
 #EXTINF:-1 tvg-name="PTC Simran (1080p)" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG002NG05K.png?lock=720x540" group-title="AK47Sports - Religious",PTC Simran (1080p)
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/3bc92ffb55814535801f929a1ac96c57/index.m3u8
 
+#EXTINF:-1 tvg-name="Ragni (360p)" tvg-logo="https://papaji.freetvindia.com/media/Ragni.png" group-title="AK47Sports - Religious",Ragni (360p)
+https://samitaorigin.tangotv.in/RAGNITV/SAMITAORIGIN/index.m3u8
+
 #EXTINF:-1 tvg-name="Sadhna (720p)" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_SADHNA/images/LOGO_HD/image.png" group-title="AK47Sports - Religious",Sadhna (720p)
 https://6n3yow8pl9ok-hls-live.5centscdn.com/sadhanalivetv/live.stream/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Sadhna TV (576p)" tvg-logo="https://dtil.tmsimg.com/assets/s143736_ld_h15_aa.png?lock=720x540" group-title="AK47Sports - Religious",Sadhna TV (576p)
+https://mumt05.tangotv.in/87NeALx2SADHNATV/index.m3u8
 
 #EXTINF:-1 tvg-name="Sadvidya TV (720p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Sadvidya_TV.png" group-title="AK47Sports - Religious",Sadvidya TV (720p)
 https://server.thelegitpro.in/sadvidya/sadvidya/index.m3u8
@@ -54800,6 +54914,9 @@ https://d2lk5u59tns74c.cloudfront.net/out/v1/e903e03c2b414ee0b74db68d7779ccad/in
 
 #EXTINF:-1 tvg-name="Shalom (1080p)" tvg-logo="https://dtil.tmsimg.com/assets/s143774_ld_h15_aa.png?lock=720x540" group-title="AK47Sports - Religious",Shalom (1080p)
 https://d2c4zqo2rb5uf1.cloudfront.net/master.m3u8
+
+#EXTINF:-1 tvg-name="Shree Hazur Sahibji (720p)" tvg-logo="https://papaji.freetvindia.com/media/Shree_Hazursahibji.png" group-title="AK47Sports - Religious",Shree Hazur Sahibji (720p)
+https://samitaorigin.tangotv.in/SHREEHAZURSAHIBJI/SAMITAORIGIN/index.m3u8
 
 #EXTINF:-1 tvg-name="Shree Sanatan TV (720p)" tvg-logo="https://papaji.freetvindia.com/media/channels/shri_Sanatan_TV.png" group-title="AK47Sports - Religious",Shree Sanatan TV (720p)
 http://sanatan.valamtv.in/hls/shree/bhattji.m3u8
@@ -54972,6 +55089,9 @@ http://cloud.logichost.in:1935/live/malabarnews/index.m3u8
 #EXTINF:-1 tvg-name="Malabar Plus (720p)" tvg-logo="https://i.ibb.co/p6kf0FfH/1000151556.png" group-title="AK47Sports - Entertainment",Malabar Plus (720p)
 http://cloud.logichost.in:1935/live/mplus/index.m3u8
 
+#EXTINF:-1 tvg-name="Malappuram Cable Vision (1080p)" tvg-logo="https://cdn.aptoide.com/imgs/f/c/d/fcdcdfe7f3ced7623f252e9ea0080374_icon.png" group-title="AK47Sports - Entertainment",Malappuram Cable Vision (1080p)
+http://cloud.logichost.in:1935/live/mcvlive/playlist.m3u8
+
 #EXTINF:-1 tvg-name="Mango Mobile TV (1080p)" tvg-logo="https://dvvlqr1rtlak3.cloudfront.net/Mango/MANGOTVLOGO.jpg" group-title="AK47Sports - Entertainment",Mango Mobile TV (1080p)
 https://amg01911-mangotv-amg01911c1-xiaomi-in-1270.playouts.now.amagi.tv/playlist/amg01911-mangomassmedia-mangotv-xiaomiin/playlist.m3u8
 
@@ -54992,6 +55112,9 @@ https://fta.ektv.in/live/245/master.m3u8
 
 #EXTINF:-1 tvg-name="Media Today News HD (1080p)" tvg-logo="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRt8NN2CHm8hxb4cvs3MVWnHwk7bPKROjAgKhSBAH1b2CZo9Aw-eyXS_KgY&s=10" group-title="AK47Sports - Entertainment",Media Today News HD (1080p)
 https://live.skystream.in/live/mediatday/index.m3u8
+
+#EXTINF:-1 tvg-name="MK Six (576p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/MK_Six.png" group-title="AK47Sports - Entertainment",MK Six (576p)
+https://mumt06.tangotv.in/qYyB8fXVMKSIX/index.m3u8
 
 #EXTINF:-1 tvg-name="MTV (India) (396p)" tvg-logo="https://static.wikia.nocookie.net/logopedia/images/d/d2/MTV_2021_%283D%29_%28Print%29.svg/revision/latest?cb=20220218200449" group-title="AK47Sports - Entertainment",MTV (India) (396p)
 https://da86m1sqpm3o0.cloudfront.net/28072023/smil:mtvindia.smil/playlist.m3u8
@@ -55032,11 +55155,11 @@ https://d1msejlow1t3l4.cloudfront.net/fta/pasand/playlist.m3u8
 #EXTINF:-1 tvg-name="Pear TV (576p)" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_PEARS_TV/images/LOGO_HD/image.png" group-title="AK47Sports - Entertainment",Pear TV (576p)
 https://fta.ektv.in/live/695/master.m3u8
 
+#EXTINF:-1 tvg-name="Periyar Vision (1080p)" tvg-logo="https://play-lh.googleusercontent.com/Oh0y8uEVV7LIlMBig3mi5xthzsUeOMWXxkHh6CpNf8uousEVwTCCEgLnNIYPPOd5aWw5f7lAWOqPqP93y2H7" group-title="AK47Sports - Entertainment",Periyar Vision (1080p)
+https://stream.onecloudlive.in/periyarvision/periyarvision/index.m3u8
+
 #EXTINF:-1 tvg-name="Polimer TV (720p)" tvg-logo="https://dtil.tmsimg.com/assets/s143665_ld_h15_aa.png?lock=720x540" group-title="AK47Sports - Entertainment",Polimer TV (720p)
 https://cdn.pishow.tv/ott/live/1241/master.m3u8
-
-#EXTINF:-1 tvg-name="Powran Media (720p) [Not 24/7]" tvg-logo="https://i.ibb.co/XrBb1DNZ/1000153157.png" group-title="AK47Sports - Entertainment",Powran Media (720p) [Not 24/7]
-https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8
 
 #EXTINF:-1 tvg-name="PTC Punjabi HD (1080p)" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_PTC_PUNJABI/images/LOGO_HD/image.png" group-title="AK47Sports - Entertainment",PTC Punjabi HD (1080p)
 https://d3qs3d2rkhfqrt.cloudfront.net/out/v1/3e22a9c278db4e3eb779afd42e41b0a6/index.m3u8
@@ -55049,6 +55172,9 @@ https://mumbai-edge.smartplaytv.in/PulariTV/index.m3u8
 
 #EXTINF:-1 tvg-name="Punjab Plus (1080p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Punjab_Plus.png" group-title="AK47Sports - Entertainment",Punjab Plus (1080p)
 https://punjabplustv.akamaized.net/punjabplustv/master.m3u8
+
+#EXTINF:-1 tvg-name="Punjabi TV (720p)" tvg-logo="https://papaji.freetvindia.com/media/PunjabiTV.png" group-title="AK47Sports - Entertainment",Punjabi TV (720p)
+https://samitaorigin.tangotv.in/PUNJABITV/SAMITAORIGIN/index.m3u8
 
 #EXTINF:-1 tvg-name="Raj TV (1080p)" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_RAJ_TV/images/LOGO_HD/image.png" group-title="AK47Sports - Entertainment",Raj TV (1080p)
 https://livestream.rajtv.tv/hlslive/Admin/px08241087/live/RAJTV/master_1.m3u8
@@ -55104,8 +55230,14 @@ https://livetv.tarangplus.in/tarangtv-origin/live/playlist.m3u8
 #EXTINF:-1 tvg-name="Telugu One (1080p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/teluguone.png" group-title="AK47Sports - Entertainment",Telugu One (1080p)
 https://teluguone-yupptv.vgcdn.net/v1/019be9e3f04d1ea55784338b5c3e89/019be9e4474415fc60e93459e1e808/teluguone_2500k.m3u8
 
+#EXTINF:-1 tvg-name="Thanima (1080p)" tvg-logo="https://play-lh.googleusercontent.com/cEXeXLHYTRthQoC8y_7SIr5hWU1gVpuRUc139KMbm-HqdllHs1IYig3voRgXrxG5XmELu95FBhLMEqyjNljHgog" group-title="AK47Sports - Entertainment",Thanima (1080p)
+https://live.skystream.in/live/thanimatvtvm/index.m3u8
+
 #EXTINF:-1 tvg-name="UTV HD 24x7 (1080i)" tvg-logo="https://i.ibb.co/BVR60w26/utv-hd-24x7.jpg" group-title="AK47Sports - Entertainment",UTV HD 24x7 (1080i)
 https://em4qj6nedyvg-hls-live.wmncdn.net/utv/ab2de115318ae40bdd434e193a2f2e7f.sdp/playlist.m3u8
+
+#EXTINF:-1 tvg-name="Vanitha TV (576p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Vanitha.png" group-title="AK47Sports - Entertainment",Vanitha TV (576p)
+https://mumt01.tangotv.in/O5aw8Zn3VANITHA/index.m3u8
 
 #EXTINF:-1 tvg-name="Vasanth TV (576p)" tvg-logo="https://dtil.tmsimg.com/assets/s144068_ld_h15_aa.png?lock=720x540" group-title="AK47Sports - Entertainment",Vasanth TV (576p)
 https://fta.ektv.in/live/228/master.m3u8
@@ -55170,6 +55302,15 @@ https://yupplivegcpusa.yuppcdn.net/100823/smil:etvcinema.smil/playlist.m3u8?hdnt
 #EXTINF:-1 tvg-name="ETV Cinema HD (1080p)" tvg-logo="https://dtil.tmsimg.com/assets/s143026_ld_h15_aa.png?lock=720x540" group-title="AK47Sports - Movies",ETV Cinema HD (1080p)
 https://d1z9okhs5q5o80.cloudfront.net/e8903f8e970841deb594cc7c7f11bc8a/etv6N316.m3u8
 
+#EXTINF:-1 tvg-name="Goldmines (576p)" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_GOLDMINES/images/LOGO_HD/image.png" group-title="AK47Sports - Movies",Goldmines (576p)
+https://mumt04.tangotv.in/m18aqlK4GOLDMINES/index.m3u8
+
+#EXTINF:-1 tvg-name="Goldmines Movies (576p)" tvg-logo="https://dtil.tmsimg.com/assets/s142881_ld_h15_aa.png?lock=720x540" group-title="AK47Sports - Movies",Goldmines Movies (576p)
+https://mumt04.tangotv.in/m18aqlK4GOLDMINEMOVIES/index.m3u8
+
+#EXTINF:-1 tvg-name="Kairali We (576p)" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_KAIRALI_WE/images/LOGO_HD/image.png" group-title="AK47Sports - Movies",Kairali We (576p)
+https://mumt01.tangotv.in/O5aw8Zn3WETV/index.m3u8
+
 #EXTINF:-1 tvg-name="Maha Movie (576p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Maha_Movies.png" group-title="AK47Sports - Movies",Maha Movie (576p)
 https://fta.ektv.in/live/48/48_0.m3u8
 
@@ -55181,6 +55322,9 @@ https://cdn.pishow.tv/ott/live/1011/master.m3u8
 
 #EXTINF:-1 tvg-name="Manoranjan Movies (576p)" tvg-logo="https://dtil.tmsimg.com/assets/s143303_ld_h15_aa.png?lock=720x540" group-title="AK47Sports - Movies",Manoranjan Movies (576p)
 https://fta.ektv.in/live/47/47_0.m3u8
+
+#EXTINF:-1 tvg-name="Movie Punjab (720p)" tvg-logo="https://papaji.freetvindia.com/media/900_FreeTV_Movie_punjab.png" group-title="AK47Sports - Movies",Movie Punjab (720p)
+https://mumt01.tangotv.in/O5aw8Zn3MOVIEPUNJAB/index.m3u8
 
 #EXTINF:-1 tvg-name="NH BollyFlix (1080p)" tvg-logo="https://i.ibb.co/yF9MPTDK/blyflx.png" group-title="AK47Sports - Movies",NH BollyFlix (1080p)
 https://jmp2.uk/stvp-IN46000140Q
@@ -55206,14 +55350,14 @@ https://cdn.pishow.tv/ott/live/337/master.m3u8
 #EXTINF:-1 tvg-name="Shubh Cinema TV (720p)" tvg-logo="https://i.imgur.com/RQhorAG.png" group-title="AK47Sports - Movies",Shubh Cinema TV (720p)
 https://d393sxaxig6bax.cloudfront.net/out/v1/589cf2cf44bf42bb941e817a2240d62e/index.m3u8
 
+#EXTINF:-1 tvg-name="Soneri Cinema (360p)" tvg-logo="https://papaji.freetvindia.com/media/1056_FreeTV_Soneri_Cinema.png" group-title="AK47Sports - Movies",Soneri Cinema (360p)
+https://samitaorigin.tangotv.in/SONERICINEMA/SAMITAORIGIN/index.m3u8
+
 #EXTINF:-1 tvg-name="Sony Max (720p)" tvg-logo="https://dtil.tmsimg.com/assets/s157590_ld_h15_aa.png?lock=720x540" group-title="AK47Sports - Movies",Sony Max (720p)
 https://drk6xq0vhn.gpcdn.net/hls/set_max_m4fb8dz2wp6kr9s_720/index.m3u8
 
 #EXTINF:-1 tvg-name="Studio One + (720p)" tvg-logo="https://i.imgur.com/yOPB7JB.png" group-title="AK47Sports - Movies",Studio One + (720p)
 https://cdn.pishow.tv/ott/live/276/master.m3u8
-
-#EXTINF:-1 tvg-name="Suriyan TV (576p)" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Suriyan-tv-logo_2000_X_1125_Transpharent.png" group-title="AK47Sports - Movies",Suriyan TV (576p)
-https://hlslive.olidigital.in/suriyantv/suriyantv/index.m3u8
 
 #EXTINF:-1 tvg-name="Thalaa TV (1080p)" tvg-logo="https://d229kpbsb5jevy.cloudfront.net/yuppfast/content/common/channel/logos/thalaa-tv.png" group-title="AK47Sports - Movies",Thalaa TV (1080p)
 https://streams2.sofast.tv/ptnr-khabriya/title-THALAA-TV-TAM_Khabriya/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/c9d5c8a0-8c52-47bc-954d-e64a11314de2/manifest.m3u8
@@ -55311,6 +55455,9 @@ https://raw.githubusercontent.com/amazeyourself/adaptive-streams/refs/heads/main
 #EXTINF:-1 tvg-name="Jonack (576p)" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_JONACK/images/LOGO_HD/image.png" group-title="AK47Sports - General",Jonack (576p)
 https://cdn.pishow.tv/ott/live/10006/master.m3u8
 
+#EXTINF:-1 tvg-name="Kairali TV (576p)" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/6/6e/Kairali_TV.svg/500px-Kairali_TV.svg.png" group-title="AK47Sports - General",Kairali TV (576p)
+https://mumt01.tangotv.in/O5aw8Zn3KAIRALI/index.m3u8
+
 #EXTINF:-1 tvg-name="Kalaignar TV (396p)" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Kalaignar%20TV.png" group-title="AK47Sports - General",Kalaignar TV (396p)
 https://segment.yuppcdn.net/240122/kalaignartv/playlist.m3u8
 
@@ -55328,6 +55475,9 @@ https://meialai.iptelevishion.com/meialai/2/index.m3u8
 
 #EXTINF:-1 tvg-name="Metro TV (India) (1080p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Metro_TV.png" group-title="AK47Sports - General",Metro TV (India) (1080p)
 https://mercury.streambridge.link:8042/telugu/metrotv/index.m3u8
+
+#EXTINF:-1 tvg-name="Mh 1 Prime (576p)" tvg-logo="https://bugsfreeweb.github.io/LiveTVCollector/BugsfreeLogo/default-logo.png" group-title="AK47Sports - General",Mh 1 Prime (576p)
+https://mumt04.tangotv.in/m18aqlK4MHONE/index.m3u8
 
 #EXTINF:-1 tvg-name="MH One (576p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/mh1_Music.png" group-title="AK47Sports - General",MH One (576p)
 https://fta.ektv.in/live/353/master.m3u8
@@ -55380,6 +55530,9 @@ https://livetv.tarangplus.in/prarthana-origin/live/playlist.m3u8
 #EXTINF:-1 tvg-name="Pravasi Channel (1080p)" tvg-logo="https://i.imgur.com/1dHarb7.png" group-title="AK47Sports - Undefined",Pravasi Channel (1080p)
 https://m6gdavepdn93-hls-live.5centscdn.com/pravasi/d0dbe915091d400bd8ee7f27f0791303.sdp/playlist.m3u8
 
+#EXTINF:-1 tvg-name="Puthuyugam TV (576p)" tvg-logo="https://dtil.tmsimg.com/assets/s143693_ld_h15_aa.png?lock=720x540" group-title="AK47Sports - Undefined",Puthuyugam TV (576p)
+https://mumt04.tangotv.in/m18aqlK4PUTHUYUGAMTV/index.m3u8
+
 #EXTINF:-1 tvg-name="R Plus (1080p)" tvg-logo="https://i.imgur.com/XUnWcZF.png" group-title="AK47Sports - Undefined",R Plus (1080p)
 https://vglivessai.akamaized.net/sg/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/e5dcc9dc-3a33-4b19-a361-5a5b3aa022f7/index.m3u8
 
@@ -55388,6 +55541,9 @@ https://stream.ottlive.co.in/rplusgold/index.m3u8
 
 #EXTINF:-1 tvg-name="Raftaar Media (576p)" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_RAFTAAR_MEDIA/images/LOGO_HD/image.png" group-title="AK47Sports - Undefined",Raftaar Media (576p)
 https://fta.ektv.in/live/306/master.m3u8
+
+#EXTINF:-1 tvg-name="Ramdhenu (576p)" tvg-logo="https://dtil.tmsimg.com/assets/s143717_ld_h15_aa.png?lock=720x540" group-title="AK47Sports - Undefined",Ramdhenu (576p)
+https://mumt01.tangotv.in/O5aw8Zn3RAMDHENU/index.m3u8
 
 #EXTINF:-1 tvg-name="Rang (576p)" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_RANG/images/LOGO_HD/image.png" group-title="AK47Sports - Undefined",Rang (576p)
 https://cdn.pishow.tv/ott/live/10017/master.m3u8
@@ -55425,6 +55581,9 @@ https://stream.ottlive.co.in/sristitv/index.m3u8
 #EXTINF:-1 tvg-name="Taaza TV (720p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Taaza_TV.png" group-title="AK47Sports - Undefined",Taaza TV (720p)
 https://live.we2live.in/taazatv/live/playlist.m3u8
 
+#EXTINF:-1 tvg-name="Tamilan TV (576p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Tamilan_Television.png" group-title="AK47Sports - Undefined",Tamilan TV (576p)
+https://mumt04.tangotv.in/m18aqlK4TAMILANTELEVISION/index.m3u8
+
 #EXTINF:-1 tvg-name="Thendral TV (576p)" tvg-logo="https://i.imgur.com/kQK80gB.png" group-title="AK47Sports - Undefined",Thendral TV (576p)
 https://hls.thendraltv.in/thendraltv_1210b43d/index.m3u8
 
@@ -55446,8 +55605,14 @@ https://d2dgecfolnmfcv.cloudfront.net/v1/master/9d43eacaed199f8d5883927e7aef514a
 #EXTINF:-1 tvg-name="Kappa TV (576p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Kappa_TV.png" group-title="AK47Sports - Lifestyle",Kappa TV (576p)
 https://d1msejlow1t3l4.cloudfront.net/fta/kappatv/playlist.m3u8
 
+#EXTINF:-1 tvg-name="BVG (576p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/BVG.png" group-title="AK47Sports - Education",BVG (576p)
+https://mumt05.tangotv.in/87NeALx2BVG/index.m3u8
+
 #EXTINF:-1 tvg-name="Gyandarshan (720p)" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_GYANDARSHAN/images/LOGO_HD/image.png" group-title="AK47Sports - Education",Gyandarshan (720p)
 https://cdn.pishow.tv/ott/live/14/master.m3u8
+
+#EXTINF:-1 tvg-name="Gyandarshan HD (576p)" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_GYANDARSHAN/images/LOGO_HD/image.png" group-title="AK47Sports - Education",Gyandarshan HD (576p)
+https://mumt05.tangotv.in/87NeALx2GYANDARSHAN/index.m3u8
 
 #EXTINF:-1 tvg-name="Kite Victers (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/kj4OEsb.png" group-title="AK47Sports - Education",Kite Victers (720p) [Not 24/7]
 https://932y4x26ljv8-hls-live.5centscdn.com/victers/tv.stream/playlist.m3u8
@@ -55515,6 +55680,9 @@ https://fta.ektv.in/live/688/master.m3u8
 #EXTINF:-1 tvg-name="ZB Cinema (1080p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/ZBCINEMA.png" group-title="AK47Sports - Classic;Movies",ZB Cinema (1080p)
 https://server.zillarbarta.com/ZBCINEMA/index.m3u8
 
+#EXTINF:-1 tvg-name="Dunya News (720p) [Not 24/7]" tvg-logo="https://i.imgur.com/1PbtW0y.png" group-title="AK47Sports - News",Dunya News (720p) [Not 24/7]
+https://imob.dunyanews.tv/livehd/ngrp:dunyalivehd_2_all/playlist.m3u8
+
 #EXTINF:-1 tvg-name="Bol Entertainment HD (720p)" tvg-logo="https://i.imgur.com/eajSRFo.png" group-title="AK47Sports - Entertainment",Bol Entertainment HD (720p)
 https://vodzong.mjunoon.tv:8087/streamtest/Channel5-159-4/playlist.m3u8
 
@@ -55547,6 +55715,9 @@ https://online.godstands.tv:5443/WebRTCApp/streams/KidsUrdu.m3u8
 
 #EXTINF:-1 tvg-name="Masala TV" tvg-logo="https://upload.wikimedia.org/wikipedia/id/0/06/Logo_Hum_Masala.jpeg" group-title="AK47Sports - Cooking",Masala TV
 https://cdn4.mjunoon.tv:8087/streamtest/81M/chunks.m3u8
+
+#EXTINF:-1 tvg-name="Paigham Television (576p)" tvg-logo="https://papaji.freetvindia.com/media/1655_FreeTV_Paigam.png" group-title="AK47Sports - Undefined",Paigham Television (576p)
+https://samitaorigin.tangotv.in/PAIGAMTV/SAMITAORIGIN/index.m3u8
 
 #EXTINF:-1 tvg-name="PTV Home" tvg-logo="https://i.imgur.com/O1Bavlz.png" group-title="AK47Sports - Undefined",PTV Home
 http://103.86.132.58:9981/stream/service/2c87c87feb544ce8d317aa60f5cafa62
@@ -55585,7 +55756,7 @@ https://visualradio-rts-couleur3-d.akamaized.net/out/v1/6a1472634ad745f59a9e63ee
 https://edge12.vedge.infomaniak.com/livecast/ik:etvgp/manifest.m3u8
 
 #EXTINF:-1 tvg-name="FashionTV (India) (576p)" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Fashion%20TV.png" group-title="AK47Sports - Lifestyle",FashionTV (India) (576p)
-https://fta.ektv.in/live/144/144_0.m3u8
+https://samitaorigin.tangotv.in/FASHIONTV/SAMITAORIGIN/index.m3u8
 
 #EXTINF:-1 tvg-name="FashionTV (Russia) (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/7/7a/Fashion_TV_logo.svg/960px-Fashion_TV_logo.svg.png" group-title="AK47Sports - Lifestyle",FashionTV (Russia) (1080p)
 http://fashionlive.mediacdn.ru/cdn/fashiontv/playlist.m3u8
@@ -57927,8 +58098,8 @@ https://operativmm.az/tvs/space/stream8/index.m3u8
 #EXTINF:-1 tvg-name="Xezer TV (1080p)" tvg-logo="https://upload.wikimedia.org/wikipedia/en/0/05/Xazar_TV_Logo.png" group-title="AK47Sports - General",Xezer TV (1080p)
 https://xezer.tvstream.az/hls/stream/index.m3u8
 
-#EXTINF:-1 tvg-name="Imam Hussein TV 3 (1080p)" tvg-logo="https://i.imgur.com/emQRHQZ.png" group-title="AK47Sports - Religious",Imam Hussein TV 3 (1080p)
-http://en.imamhossaintv.com/live/ih3.m3u8
+#EXTINF:-1 tvg-name="Channel 4 (United Kingdom) (576p)" tvg-logo="https://d2n0069hmnqmmx.cloudfront.net/epgdata/1.0/newchanlogos/512/512/skychb1621.png" group-title="AK47Sports - General",Channel 4 (United Kingdom) (576p)
+https://r.eu.cdn-redge.media/livehls/oeu/mt/live/channel_4/live.livx/playlist.m3u8
 
 #EXTINF:-1 tvg-name="LiveNOW from FOX" tvg-logo="https://images.vizio.com/v4/btv/1/6644614270757532527/1/267/150/0.jpg" group-title="AK47Sports - FEATURED",LiveNOW from FOX
 https://cdn-ue1-prod.tsv2.amagi.tv/linear/vizioAAAA-foxnewsnow-vizio/playlist.m3u8?did=%7bADID%7d&us_privacy=%7bUSPRIVACY%7d&ifa_type=%7bIFATYPE%7d&lmt=%7bLMT%7d&app_name=%7bAPP_NAME%7d&app_bundle=%7bAPP_BUNDLE%7d&app_store_url=%7bAPP_STORE_URL%7d&url=%7bDOMAIN%7d&dnt=%7bDNT%7d&coppa=%7bCOPPA%7d&device_make=%7bDEVICE_MAKE%7d&w=%7bWIDTH%7d&h=%7bHEIGHT%7d&skip=%7bSKIPPABLE%7d&vizdartoken=eyJhdWQiOiI5MyIsIndmcGNpZCI6Mzk4Mjg2OTcwMX0
@@ -59457,14 +59628,8 @@ http://115.187.41.216:8080/hls/montvbangla/index.m3u8
 #EXTINF:-1 tvg-name="Gold Mines Bollywood" tvg-logo="https://static.wikia.nocookie.net/jhmovie/images/7/7b/Goldmines_logo.png/revision/latest/scale-to-width-down/360?cb=20240404141630" group-title="AK47Sports - Indian Hindi",Gold Mines Bollywood
 https://mumt03.tangotv.in/Dsly5z3HGOLDMINESBOLLYWOOD/index.m3u8
 
-#EXTINF:-1 tvg-name="Gold Mines" tvg-logo="https://static.wikia.nocookie.net/jhmovie/images/7/7b/Goldmines_logo.png/revision/latest/scale-to-width-down/360?cb=20240404141630" group-title="AK47Sports - Indian Hindi",Gold Mines
-https://mumt04.tangotv.in/m18aqlK4GOLDMINES/index.m3u8
-
 #EXTINF:-1 tvg-name="N TV" tvg-logo="https://i.postimg.cc/kgzHqBLL/20250529-072107.png" group-title="AK47Sports - Bangla",N TV
 https://tvsen5.aynaott.com/xV4jEfdbtundrdfty/index.m3u8
-
-#EXTINF:-1 tvg-name="Gold Mines Movies" tvg-logo="https://static.wikia.nocookie.net/jhmovie/images/7/7b/Goldmines_logo.png/revision/latest/scale-to-width-down/360?cb=20240404141630" group-title="AK47Sports - Indian Hindi",Gold Mines Movies
-https://mumt04.tangotv.in/m18aqlK4GOLDMINEMOVIES/index.m3u8
 
 #EXTINF:-1 tvg-name="G TV" tvg-logo="https://i.postimg.cc/jjKGfnW8/20250704-201040.png" group-title="AK47Sports - Bangla",G TV
 https://app.ncare.live/c3VydmVyX8RpbEU9Mi8xNy8yMDE0GIDU6RgzQ6NTAgdEoaeFzbF92YWxIZTO0U0ezN1IzMyfvcGVMZEJCTEFWeVN3PTOmdFsaWRtaW51aiPhnPTI2/gazibdz.stream/live-orgin/gazibdz.stream/playlist.m3u8
@@ -59487,9 +59652,6 @@ http://103.205.132.29:8081/Star-sports-2/index.m3u8
 #EXTINF:-1 tvg-name="Star Sports SL 2" tvg-logo="https://i.postimg.cc/DzvFX06y/20251002-225947.png" group-title="AK47Sports - Sports",Star Sports SL 2
 http://103.205.132.29:8081/Star-select-2/index.m3u8
 
-#EXTINF:-1 tvg-name="A Sports HD" tvg-logo="https://i.postimg.cc/ZqbZdnHq/20251002-225834.png" group-title="AK47Sports - Sports",A Sports HD
-https://live.msnetworks.net/a-sports/master.m3u8
-
 #EXTINF:-1 tvg-name="Jalsha Movies HD" tvg-logo="https://i.postimg.cc/T2nGNxc8/20250707-053157.png" group-title="AK47Sports - Indian Bangla",Jalsha Movies HD
 http://103.205.132.29:8081/Jalsha-Movies/index.m3u8
 
@@ -59508,47 +59670,14 @@ https://nkafmbewiff.gpcdn.net/tile_2/master.m3u8
 #EXTINF:-1 tvg-name="Peace TV Bangla" tvg-logo="https://i.postimg.cc/vTYq396x/20250529-071345.png" group-title="AK47Sports - Islamic",Peace TV Bangla
 https://dzkyvlfyge.erbvr.com/PeaceTvBangla/tracks-v3a1/mono.m3u8
 
-#EXTINF:-1 tvg-name="Raj Musix Kannada (576p)" tvg-logo="https://i.imgur.com/z7fhhyX.png?ref=skym3u.dev" group-title="AK47Sports - India",Raj Musix Kannada (576p)
-https://mumt01.tangotv.in/O5aw8Zn3RAJMUSIXKANDA/index.m3u8
-
-#EXTINF:-1 tvg-name="Apna Punjab TV (India) (576p)" tvg-logo="https://www.apnapunjab.tv/images/logo.png?ref=skym3u.dev" group-title="AK47Sports - India",Apna Punjab TV (India) (576p)
-https://samitaorigin.tangotv.in/APNAPUNJAB/SAMITAORIGIN/index.m3u8
-
-#EXTINF:-1 tvg-name="Kairali We (576p)" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_KAIRALI_WE/images/LOGO_HD/image.png?ref=skym3u.dev" group-title="AK47Sports - Movies",Kairali We (576p)
-https://mumt01.tangotv.in/O5aw8Zn3WETV/index.m3u8
+#EXTINF:-1 tvg-name="Suriyan TV (576p)" tvg-logo="https://ltsk-cdn.s3.eu-west-1.amazonaws.com/jumpstart/Temp_Live/cdn/HLS/Channel/transparentImages/Suriyan-tv-logo_2000_X_1125_Transpharent.png?ref=skym3u.dev" group-title="AK47Sports - Movies",Suriyan TV (576p)
+https://hlslive.olidigital.in/suriyantv/suriyantv/index.m3u8
 
 #EXTINF:-1 tvg-name="Zee Telugu News (720p)" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG0023178R.png?lock=720x540?ref=skym3u.dev" group-title="AK47Sports - News",Zee Telugu News (720p)
 https://d116gfrn8orazi.cloudfront.net/index.m3u8
 
-#EXTINF:-1 tvg-name="Darshan 24 (576p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Darshan_24.png?ref=skym3u.dev" group-title="AK47Sports - News",Darshan 24 (576p)
-https://mumt05.tangotv.in/87NeALx2DARSHAN24/index.m3u8
-
 #EXTINF:-1 tvg-name="Discovery Science (India) (1080p)" tvg-logo="https://dtil.tmsimg.com/assets/s159107_ld_h15_aa.png?lock=720x540?ref=skym3u.dev" group-title="AK47Sports - Documentary",Discovery Science (India) (1080p)
 http://edge02.cdn.omxx.net/live/in/in/discovery/discovery_science/index.m3u8
-
-#EXTINF:-1 tvg-name="Punjabi TV (720p)" tvg-logo="https://papaji.freetvindia.com/media/PunjabiTV.png?ref=skym3u.dev" group-title="AK47Sports - Other",Punjabi TV (720p)
-https://samitaorigin.tangotv.in/PUNJABITV/SAMITAORIGIN/index.m3u8
-
-#EXTINF:-1 tvg-name="Vanitha TV (576p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Vanitha.png?ref=skym3u.dev" group-title="AK47Sports - Other",Vanitha TV (576p)
-https://mumt01.tangotv.in/O5aw8Zn3VANITHA/index.m3u8
-
-#EXTINF:-1 tvg-name="MK Six (576p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/MK_Six.png?ref=skym3u.dev" group-title="AK47Sports - Other",MK Six (576p)
-https://mumt06.tangotv.in/qYyB8fXVMKSIX/index.m3u8
-
-#EXTINF:-1 tvg-name="Punjabi Music HD (720p)" tvg-logo="https://papaji.freetvindia.com/media/Punjabi_Music_HD.png?ref=skym3u.dev" group-title="AK47Sports - Other",Punjabi Music HD (720p)
-https://samitaorigin.tangotv.in/PUNJABIMUSICHD/SAMITAORIGIN/index.m3u8
-
-#EXTINF:-1 tvg-name="Pankh (360p)" tvg-logo="https://papaji.freetvindia.com/media/pankh.png?ref=skym3u.dev" group-title="AK47Sports - Other",Pankh (360p)
-https://samitaorigin.tangotv.in/PANKH/SAMITAORIGIN/index.m3u8
-
-#EXTINF:-1 tvg-name="Bhakti Sagar (576p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Bhaktisagar.png?ref=skym3u.dev" group-title="AK47Sports - Other",Bhakti Sagar (576p)
-https://mumt05.tangotv.in/87NeALx2BHAKTISAGAR/index.m3u8
-
-#EXTINF:-1 tvg-name="Gyandarshan HD (576p)" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_GYANDARSHAN/images/LOGO_HD/image.png?ref=skym3u.dev" group-title="AK47Sports - Other",Gyandarshan HD (576p)
-https://mumt05.tangotv.in/87NeALx2GYANDARSHAN/index.m3u8
-
-#EXTINF:-1 tvg-name="Ishwar Bhakti TV (576p)" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_ISHWAR_TV/images/LOGO_HD/image.png?ref=skym3u.dev" group-title="AK47Sports - Other",Ishwar Bhakti TV (576p)
-https://mumt05.tangotv.in/87NeALx2ISHWARBHAKTI/index.m3u8
 
 #EXTINF:-1 tvg-name="Sony Kal" tvg-logo="https://i.postimg.cc/L5TmcvqR/hridoytvgate-(14).webp" group-title="AK47Sports - Indian Hindi",Sony Kal
 https://e77bef9b.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/TEctY2FfU29ueUtBTF9ITFM/playlist.m3u8
@@ -59700,9 +59829,6 @@ https://mumt03.tangotv.in/Dsly5z3H9XJHAKAAS/index.m3u8
 #EXTINF:-1 tvg-name="24 News (396p)" tvg-logo="https://i.imgur.com/xraizkS.png" group-title="AK47Sports - News",24 News (396p)
 https://segment.yuppcdn.net/110322/channel24/playlist.m3u8
 
-#EXTINF:-1 tvg-name="Aaseervatham TV (576p)" tvg-logo="https://i.imgur.com/GlfrYs7.png" group-title="AK47Sports - Religious",Aaseervatham TV (576p)
-https://mumt04.tangotv.in/m18aqlK4AASEERVATHAMTV/index.m3u8
-
 #EXTINF:-1 tvg-name="Aastha Gujarati (576p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Aastha_Tamil.png" group-title="AK47Sports - Religious",Aastha Gujarati (576p)
 https://fta.ektv.in/live/372/master.m3u8
 
@@ -59802,9 +59928,6 @@ https://yuppmedtaorire.akamaized.net/v1/master/a0d007312bfd99c47f76b77ae26b1ccda
 #EXTINF:-1 tvg-name="JK 24x7 News (720p) [Not 24/7]" tvg-logo="https://dtil.tmsimg.com/assets/s143237_ld_h9_aa.png?lock=720x540" group-title="AK47Sports - News",JK 24x7 News (720p) [Not 24/7]
 https://live.gulistannews.in/hls/jk.m3u8
 
-#EXTINF:-1 tvg-name="Kairali TV (576p)" tvg-logo="https://upload.wikimedia.org/wikipedia/en/thumb/6/6e/Kairali_TV.svg/500px-Kairali_TV.svg.png" group-title="AK47Sports - General",Kairali TV (576p)
-https://mumt01.tangotv.in/O5aw8Zn3KAIRALI/index.m3u8
-
 #EXTINF:-1 tvg-name="Kashish News (720p)" tvg-logo="https://i.imgur.com/qfINs2r.png" group-title="AK47Sports - News",Kashish News (720p)
 https://server.thelegitpro.in/kashishnews/kashishnews/index.m3u8
 
@@ -59858,9 +59981,6 @@ https://stream.ottlive.co.in/punjabihits/index.m3u8
 
 #EXTINF:-1 tvg-name="Punjabi Shorts (1080p)" tvg-logo="https://www.thegtcnetwork.com/punjabi-shorts.jpg" group-title="AK47Sports - Movies",Punjabi Shorts (1080p)
 https://vglivessai.akamaized.net/ptnr-yupptv/title-Punjabi_Shorts/in/v1/master/611d79b11b77e2f571934fd80ca1413453772ac7/27c3fd7a-b01f-4b00-ac03-557ac77acd47/index.m3u8
-
-#EXTINF:-1 tvg-name="Puthuyugam TV (576p)" tvg-logo="https://dtil.tmsimg.com/assets/s143693_ld_h15_aa.png?lock=720x540" group-title="AK47Sports - General",Puthuyugam TV (576p)
-https://mumt04.tangotv.in/m18aqlK4PUTHUYUGAMTV/index.m3u8
 
 #EXTINF:-1 tvg-name="Raftaar Media (240p)" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_RAFTAAR_MEDIA/images/LOGO_HD/image.png" group-title="AK47Sports - General",Raftaar Media (240p)
 https://6n3yorwpy9ok-hls-live.5centscdn.com/raftaarmedia/243bd1ce0387f18005abfc43b001646a.sdp/playlist.m3u8
@@ -59994,9 +60114,6 @@ https://mumt01.tangotv.in/O5aw8Zn3HOPECHANNELINDIA/index.m3u8
 #EXTINF:-1 tvg-name="Hornbill TV (576p)" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_HORNBILL/images/LOGO_HD/image.png" group-title="AK47Sports - News",Hornbill TV (576p)
 https://mumt01.tangotv.in/O5aw8Zn3HORNBILLTV/index.m3u8
 
-#EXTINF:-1 tvg-name="IBC 24 (576p)" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_IBC24/images/LOGO_HD/image.png" group-title="AK47Sports - News",IBC 24 (576p)
-https://mumt05.tangotv.in/87NeALx2IBC24/index.m3u8
-
 #EXTINF:-1 tvg-name="Jantantra TV (576p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Jantantra.png" group-title="AK47Sports - News",Jantantra TV (576p)
 https://mumt05.tangotv.in/87NeALx2JANTANTRA/index.m3u8
 
@@ -60024,9 +60141,6 @@ https://mumt06.tangotv.in/qYyB8fXVINDRADHANU/index.m3u8
 #EXTINF:-1 tvg-name="NewsX (576p)" tvg-logo="https://dtil.tmsimg.com/assets/s143624_ld_h15_aa.png?lock=720x540" group-title="AK47Sports - News",NewsX (576p)
 https://mumt01.tangotv.in/O5aw8Zn3NEWSX/index.m3u8
 
-#EXTINF:-1 tvg-name="OM TV (576p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/OM_TV.png" group-title="AK47Sports - Religious",OM TV (576p)
-https://mumt01.tangotv.in/O5aw8Zn3OMTV/index.m3u8
-
 #EXTINF:-1 tvg-name="Paras Gold (576p)" tvg-logo="https://xstreamcp-assets-msp.streamready.in/assets/LIVETV/LIVECHANNEL/LIVETV_LIVETVCHANNEL_PARAS_GOLD_ONE/images/LOGO_HD/image.png" group-title="AK47Sports - Religious",Paras Gold (576p)
 https://mumt04.tangotv.in/m18aqlK4PARASGOLD/index.m3u8
 
@@ -60035,9 +60149,6 @@ https://yuppnimrestreammum.akamaized.net/181224/smil:peaceofmind.smil/playlist.m
 
 #EXTINF:-1 tvg-name="Prag News (576p)" tvg-logo="https://dtil.tmsimg.com/assets/s143671_ld_h15_aa.png?lock=720x540" group-title="AK47Sports - News",Prag News (576p)
 https://streams.tangotv.in/PRAGNEWS/ORIGIN/index.m3u8
-
-#EXTINF:-1 tvg-name="Sadhna TV (576p)" tvg-logo="https://dtil.tmsimg.com/assets/s143736_ld_h15_aa.png?lock=720x540" group-title="AK47Sports - Religious",Sadhna TV (576p)
-https://mumt05.tangotv.in/87NeALx2SADHNATV/index.m3u8
 
 #EXTINF:-1 tvg-name="Thanthi TV (576p)" tvg-logo="https://dtil.tmsimg.com/assets/s144000_ld_h15_aa.png?lock=720x540" group-title="AK47Sports - News",Thanthi TV (576p)
 https://streams.tangotv.in/THANTHITV/ORIGIN/index.m3u8
@@ -60096,9 +60207,6 @@ https://mumt04.tangotv.in/m18aqlK4SWARAJEXPRESS/index.m3u8
 #EXTINF:-1 tvg-name="7S Music (576p)" tvg-logo="https://i.imgur.com/zDiIhdN.png" group-title="AK47Sports - Music",7S Music (576p)
 https://mumt03.tangotv.in/Dsly5z3H7SMUSIC/index.m3u8
 
-#EXTINF:-1 tvg-name="BVG (576p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/BVG.png" group-title="AK47Sports - Education",BVG (576p)
-https://mumt05.tangotv.in/87NeALx2BVG/index.m3u8
-
 #EXTINF:-1 tvg-name="MH One Dil Se (576p)" tvg-logo="https://dilse.mhone.in/wp-content/uploads/2022/02/MH-ONE-dil-se-LOGO-white-copy.png" group-title="AK47Sports - Entertainment",MH One Dil Se (576p)
 https://streams.tangotv.in/MHONEDILSE/ORIGIN/index.m3u8
 
@@ -60149,9 +60257,6 @@ https://streams.tangotv.in/PTCNEWS/ORIGIN/index.m3u8
 
 #EXTINF:-1 tvg-name="PTC Simran (576p)" tvg-logo="https://dtil.tmsimg.com/assets/GNLZZGG002NG05K.png?lock=720x540" group-title="AK47Sports - Religious",PTC Simran (576p)
 https://streams.tangotv.in/PTCSIMRAN/ORIGIN/index.m3u8
-
-#EXTINF:-1 tvg-name="Ramdhenu (576p)" tvg-logo="https://dtil.tmsimg.com/assets/s143717_ld_h15_aa.png?lock=720x540" group-title="AK47Sports - General",Ramdhenu (576p)
-https://mumt01.tangotv.in/O5aw8Zn3RAMDHENU/index.m3u8
 
 #EXTINF:-1 tvg-name="Rengoni (576p)" tvg-logo="https://dtil.tmsimg.com/assets/s143722_ld_h15_aa.png?lock=720x540" group-title="AK47Sports - General",Rengoni (576p)
 https://streams.tangotv.in/RENGONI/ORIGIN/index.m3u8
@@ -60204,35 +60309,8 @@ https://pubads.g.doubleclick.net/ssai/event/JCAm25qkRXiKcK1AJMlvKQ/master.m3u8
 #EXTINF:-1 tvg-name="Verbum TV (1080p)" tvg-logo="https://i.imgur.com/YEKEaB4.png" group-title="AK47Sports - Religious",Verbum TV (1080p)
 https://video-eu1.streamerr.co/hls/scb80244b91/live.m3u8
 
-#EXTINF:-1 tvg-name="Amrit Gurbani (720p)" tvg-logo="https://papaji.freetvindia.com/media/Amritgurbani.png" group-title="AK47Sports - Religious",Amrit Gurbani (720p)
-https://samitaorigin.tangotv.in/AMRITGURBANI/SAMITAORIGIN/index.m3u8
-
-#EXTINF:-1 tvg-name="Chintpurni Live (720p)" tvg-logo="https://papaji.freetvindia.com/media/Chintpurni_Live.png" group-title="AK47Sports - Religious",Chintpurni Live (720p)
-https://samitaorigin.tangotv.in/CHINTPURNILIVE/SAMITAORIGIN/index.m3u8
-
-#EXTINF:-1 tvg-name="Dukhnivaran Patiala Live (720p)" tvg-logo="https://papaji.freetvindia.com/media/dukhniwaran.png" group-title="AK47Sports - Religious",Dukhnivaran Patiala Live (720p)
-https://samitaorigin.tangotv.in/DUKHNIWARAN/SAMITAORIGIN/index.m3u8
-
-#EXTINF:-1 tvg-name="FGN Channel (360p)" tvg-logo="https://yt3.googleusercontent.com/rDtVRwirMau7LnqmpkNHMrsqCQ7TtWTIbXePXFcY_GWDMs4z64A-w2XBG92t-IV4-C8UoEI=s900-c-k-c0x00ffffff-no-rj" group-title="AK47Sports - Religious",FGN Channel (360p)
-https://samitaorigin.tangotv.in/FGNCHANNEL/SAMITAORIGIN/index.m3u8
-
-#EXTINF:-1 tvg-name="Hindi Hits (720p)" tvg-logo="https://i.postimg.cc/ryC1Y2K4/Capture.png" group-title="AK47Sports - Music",Hindi Hits (720p)
-https://samitaorigin.tangotv.in/HINDIHITS/SAMITAORIGIN/index.m3u8
-
 #EXTINF:-1 tvg-name="MH One (360p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/mh1_Music.png" group-title="AK47Sports - General",MH One (360p)
 https://samitaorigin.tangotv.in/MHONE/SAMITAORIGIN/index.m3u8
-
-#EXTINF:-1 tvg-name="Nanaksar Live (720p)" tvg-logo="https://papaji.freetvindia.com/media/Nanasar_live.png" group-title="AK47Sports - Religious",Nanaksar Live (720p)
-https://samitaorigin.tangotv.in/NANAKSARLIVE/SAMITAORIGIN/index.m3u8
-
-#EXTINF:-1 tvg-name="Padharo SA (720p)" tvg-logo="https://papaji.freetvindia.com/media/padharosa.png" group-title="AK47Sports - Religious",Padharo SA (720p)
-https://samitaorigin.tangotv.in/PADHAROSA/SAMITAORIGIN/index.m3u8
-
-#EXTINF:-1 tvg-name="Ragni (360p)" tvg-logo="https://papaji.freetvindia.com/media/Ragni.png" group-title="AK47Sports - Religious",Ragni (360p)
-https://samitaorigin.tangotv.in/RAGNITV/SAMITAORIGIN/index.m3u8
-
-#EXTINF:-1 tvg-name="Shree Hazur Sahibji (720p)" tvg-logo="https://papaji.freetvindia.com/media/Shree_Hazursahibji.png" group-title="AK47Sports - Religious",Shree Hazur Sahibji (720p)
-https://samitaorigin.tangotv.in/SHREEHAZURSAHIBJI/SAMITAORIGIN/index.m3u8
 
 #EXTINF:-1 tvg-name="Dharm Sandesh (576p)" tvg-logo="https://jiotvimages.cdn.jio.com/dare_images/images/Arihant_TV.png" group-title="AK47Sports - Religious",Dharm Sandesh (576p)
 https://fta.ektv.in/live/625/master.m3u8
@@ -60414,6 +60492,9 @@ https://prod-runn.cdn.runn.tv/shemaroo/stream/smrfgn/playlist.m3u8
 #EXTINF:-1 tvg-name="Valam TV Dayro (576p)" tvg-logo="https://papaji.freetvindia.com/media/channels/Valam_Dayro.png" group-title="AK47Sports - Religious",Valam TV Dayro (576p)
 https://mumt03.tangotv.in/Dsly5z3HVALAMDAIRO/index.m3u8
 
+#EXTINF:-1 tvg-name="Powran Media (720p) [Not 24/7]" tvg-logo="https://i.ibb.co/XrBb1DNZ/1000153157.png" group-title="AK47Sports - Entertainment",Powran Media (720p) [Not 24/7]
+https://stream.onecloudlive.in/powranmedia/livestream/index.m3u8
+
 #EXTINF:-1 tvg-name="B4U Bhojpuri Plus (576p) [Geo-blocked]" tvg-logo="https://i.imgur.com/NwOQUDp.png" group-title="AK47Sports - Movies",B4U Bhojpuri Plus (576p) [Geo-blocked]
 https://b4u-bhojpuri.cdn.runn.tv/master.m3u8
 
@@ -60503,9 +60584,6 @@ https://dbrb49pjoymg4.cloudfront.net/manifest/3fec3e5cac39a52b2132f9c66c83dae043
 
 #EXTINF:-1 tvg-name="MS NOW" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/ms-now-us.png" group-title="AK47Sports - TV",MS NOW
 https://p3.usnlive.com/stream/msnbc.m3u8
-
-#EXTINF:-1 tvg-name="Nat Geo" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/national-geographic-us.png" group-title="AK47Sports - TV",Nat Geo
-http://23.237.104.106:8080/USA_NAT_GEO/index.m3u8
 
 #EXTINF:-1 tvg-name="NBC" tvg-logo="https://raw.githubusercontent.com/tv-logo/tv-logos/refs/heads/main/countries/united-states/nbc-us.png" group-title="AK47Sports - TV",NBC
 https://cache0.wonvt.st/live/0vbsvzw1x1ldxx1921sbe/master.m3u8
