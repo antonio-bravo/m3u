@@ -1,21 +1,69 @@
+import os
+import sys
+import time
 import requests
 import xml.etree.ElementTree as ET
 
 # URLs de los archivos en GitHub
 eventos_url = "https://raw.githubusercontent.com/Icastresana/lista1/main/eventos.m3u"
 logos_url = "https://raw.githubusercontent.com/tutw/platinsport-m3u-updater/main/logos_icastresana.xml"
+local_logos_path = "logos_icastresana.xml"
 
 # Ruta de salida
 output_path = "lista_icastresana.m3u"
 
-def download_file(url, description):
-    try:
-        response = requests.get(url)
-        response.raise_for_status()
-        return response.text
-    except requests.RequestException as e:
-        print(f"Error al descargar {description}: {e}")
-        exit(1)
+RETRYABLE_STATUS_CODES = {429, 500, 502, 503, 504}
+
+def _get_retry_wait(response, attempt, backoff):
+    if response is not None:
+        retry_after = response.headers.get("Retry-After")
+        if retry_after:
+            try:
+                return min(max(float(retry_after), 1.0), 60.0)
+            except ValueError:
+                pass
+    return min(backoff * (2 ** (attempt - 1)), 60)
+
+def download_file(url, description, max_retries=4, backoff=2, timeout=20, required=True):
+    last_error = None
+    for attempt in range(1, max_retries + 1):
+        try:
+            response = requests.get(url, timeout=timeout)
+            if response.status_code in RETRYABLE_STATUS_CODES:
+                last_error = requests.HTTPError(
+                    f"{response.status_code} Server Error: {response.reason} for url: {url}",
+                    response=response,
+                )
+                if attempt < max_retries:
+                    wait_time = _get_retry_wait(response, attempt, backoff)
+                    print(
+                        f"Error temporal al descargar {description} ({response.status_code} {response.reason}), "
+                        f"reintentando en {wait_time:.0f}s ({attempt}/{max_retries})..."
+                    )
+                    time.sleep(wait_time)
+                    continue
+                break
+            response.raise_for_status()
+            return response.text
+        except requests.HTTPError as e:
+            last_error = e
+            break
+        except requests.RequestException as e:
+            last_error = e
+            if attempt < max_retries:
+                wait_time = _get_retry_wait(None, attempt, backoff)
+                print(
+                    f"Error de red al descargar {description} ({e}), "
+                    f"reintentando en {wait_time:.0f}s ({attempt}/{max_retries})..."
+                )
+                time.sleep(wait_time)
+                continue
+            break
+
+    print(f"Error al descargar {description}: {last_error}")
+    if required:
+        sys.exit(1)
+    return None
 
 def parse_logos_xml(logos_content):
     try:
@@ -31,8 +79,8 @@ def parse_logos_xml(logos_content):
                     acestream_to_logo[acestream_id] = logo_url
         return acestream_to_logo
     except ET.ParseError as e:
-        print(f"Error al parsear logos_icastresana.xml: {e}")
-        exit(1)
+        print(f"Aviso: error al parsear logos_icastresana.xml: {e}")
+        return {}
 
 def process_eventos_m3u(eventos_content, acestream_to_logo):
     new_eventos_lines = []
@@ -70,13 +118,31 @@ def process_eventos_m3u(eventos_content, acestream_to_logo):
             i += 1
     return new_eventos_lines
 
+def load_local_logos(path):
+    if not os.path.exists(path):
+        return None
+    try:
+        with open(path, "r", encoding="utf-8") as f:
+            print(f"Usando archivo local de respaldo: {path}")
+            return f.read()
+    except OSError as e:
+        print(f"Aviso: no se pudo leer {path}: {e}")
+        return None
+
 def main():
     print("Descargando archivos...")
-    eventos_content = download_file(eventos_url, "eventos.m3u").splitlines()
-    logos_content = download_file(logos_url, "logos_icastresana.xml")
+    eventos_content = download_file(eventos_url, "eventos.m3u", required=True).splitlines()
+    logos_content = download_file(logos_url, "logos_icastresana.xml", required=False)
 
-    print("Parseando logos_icastresana.xml...")
-    acestream_to_logo = parse_logos_xml(logos_content)
+    if logos_content is None:
+        logos_content = load_local_logos(local_logos_path)
+
+    if logos_content is not None:
+        print("Parseando logos_icastresana.xml...")
+        acestream_to_logo = parse_logos_xml(logos_content)
+    else:
+        print("Aviso: no se pudieron obtener logos; se continuará sin reemplazar logos.")
+        acestream_to_logo = {}
 
     print("Procesando eventos.m3u...")
     new_eventos_lines = process_eventos_m3u(eventos_content, acestream_to_logo)
