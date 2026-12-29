@@ -1,57 +1,67 @@
 #EXTM3U
-# PPV.st Channels & Live Events - 2026-12-29 14:00:45
-# Canales activos: 16
+# PPV.st Channels & Live Events - 2026-12-29 21:36:49
+# Canales activos: 29
 
+
+# -------- BALONCESTO --------
+#EXTINF:-1 tvg-id="ppv-34325" tvg-name="Long Island University Sharks at Florida Gators (College Basketball)" tvg-logo="https://static.ppvservices.st/assets/thumb/7f4048ebc07385754c9c5411ed95d517-thumbnail.jpg" group-title="Baloncesto",Long Island University Sharks at Florida Gators (College Basketball)
+#EXTVLCOPT:http-referrer=https://streamer.st/
+#EXTVLCOPT:http-origin=https://streamer.st
+https://p16-common-sign.indianservers.st/secure/OCsGVrvEQnBACpmyKvmlunsYsVpWmkag/1798574400/1798603200/SECNetwork/index.m3u8
+#EXTINF:-1 tvg-id="ppv-34324" tvg-name="Texas A&M-Corpus Christi Islanders at Houston Cougars (College Basketball)" tvg-logo="https://static.ppvservices.st/assets/thumb/ff9d47ec5b74a706fb755390a5b70376-thumbnail.jpg" group-title="Baloncesto",Texas A&M-Corpus Christi Islanders at Houston Cougars (College Basketball)
+#EXTVLCOPT:http-referrer=https://streamer.st/
+#EXTVLCOPT:http-origin=https://streamer.st
+https://p16-common-sign.indianservers.st/secure/pHXDtKMEwkAzarRjkgGbqPqADIJAuTEt/1798560000/1798588800/cbb_hou/index.m3u8
 
 # -------- CANALES 24/7 --------
 #EXTINF:-1 tvg-id="ppv-3663" tvg-name="24/7 COWS" tvg-logo="https://static.ppvservices.st/assets/thumb/213d77252211e1926309f43b38263a4f-thumbnail.jpg" group-title="Canales 24/7",24/7 COWS
 #EXTVLCOPT:http-referrer=https://streamer.st/
 #EXTVLCOPT:http-origin=https://streamer.st
-https://p16-common-sign.indianservers.st/secure/FnDWtocaOIgAXEDvsCsTOUcNRmfmNhrg/0/1798639180/cows/index.m3u8
+https://p19-oec-eu-common-no.indianservers.st/secure/QbkkiyEiNPXVGgUeEJHmpyTfLIWxfLGY/0/1798666593/cows/index.m3u8
 #EXTINF:-1 tvg-id="ppv-8008" tvg-name="24/7 Family Guy" tvg-logo="https://thumbs.poocloud.in/familyguy/preview.jpg" group-title="Canales 24/7",24/7 Family Guy
 #EXTVLCOPT:http-referrer=https://streamer.st/
 #EXTVLCOPT:http-origin=https://streamer.st
-https://p19-common-sign.indianservers.st/secure/HgKfWzJPLDVpnXXsBMSefcaioCJlVSXQ/0/1798639229/familyguy/index.m3u8
+https://p19-oec-eu-common-no.indianservers.st/secure/EEjwjdicIjoHGFDUSOUJLeSlccrbNTOT/0/1798666543/familyguy/index.m3u8
 #EXTINF:-1 tvg-id="ppv-5112" tvg-name="24/7 South Park" tvg-logo="https://thumbs.poocloud.in/southpark/preview.jpg" group-title="Canales 24/7",24/7 South Park
 #EXTVLCOPT:http-referrer=https://streamer.st/
 #EXTVLCOPT:http-origin=https://streamer.st
-https://p16-common-sign.indianservers.st/secure/IiyHrQuuYuocSlearHRNwvBraJFNArjH/0/1798639223/southpark/index.m3u8
+https://bharat.indianservers.st/secure/QWPmzbWepNOBrsMYoXqtUMuEJmYKVhOC/0/1798666556/southpark/index.m3u8
 #EXTINF:-1 tvg-id="ppv-16623" tvg-name="24/7 SpongeBob Squarepants" tvg-logo="https://static.ppvservices.st/assets/thumb/f8e24d78314ed44b137c90cbf50b1c1d-thumbnail.jpg" group-title="Canales 24/7",24/7 SpongeBob Squarepants
 #EXTVLCOPT:http-referrer=https://streamer.st/
 #EXTVLCOPT:http-origin=https://streamer.st
-https://netanyahu.indianservers.st/secure/fOSulsDcvhLDDlRugWGpREcKxHQKXxkz/0/1798639218/spongebob/index.m3u8
+https://netanyahu.indianservers.st/secure/daEROcckUYngKvueUBAjqsVGOqWuUSHW/0/1798666600/spongebob/index.m3u8
 #EXTINF:-1 tvg-id="ppv-5191" tvg-name="24/7 The Simpsons" tvg-logo="https://thumbs.poocloud.in/thesimpsons/preview.jpg" group-title="Canales 24/7",24/7 The Simpsons
 #EXTVLCOPT:http-referrer=https://streamer.st/
 #EXTVLCOPT:http-origin=https://streamer.st
-https://p19-common-sign.indianservers.st/secure/aneTprVllARGBfFKSPUIyHswQxGywpQd/0/1798639213/thesimpsons/index.m3u8
+https://netanyahu.indianservers.st/secure/HAXaGzWPfSgXUzKTLzxOofoTFTMNpOTv/0/1798666581/thesimpsons/index.m3u8
 #EXTINF:-1 tvg-id="ppv-31729" tvg-name="CNN" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/b/b1/CNN.svg/2560px-CNN.svg.png" group-title="Canales 24/7",CNN
 #EXTVLCOPT:http-referrer=https://streamer.st/
 #EXTVLCOPT:http-origin=https://streamer.st
-https://p19-oec-general-useast5.indianservers.st/secure/czpdvpuwOeDqqFdkVKYSMAEacjwuhikw/0/1798639238/CNN/index.m3u8
+https://vishnu.indianservers.st/secure/SqUZNFsMAuhVRsSVcbSwfLiyqIpAkzrp/0/1798666584/CNN/index.m3u8
 #EXTINF:-1 tvg-id="ppv-27496" tvg-name="Fox Cricket" tvg-logo="https://logotyp.us/file/fox-cricket.svg" group-title="Canales 24/7",Fox Cricket
 #EXTVLCOPT:http-referrer=https://streamer.st/
 #EXTVLCOPT:http-origin=https://streamer.st
-https://bharat.indianservers.st/secure/FNPFVyNzogQWpWFPolttzxKaaPWqlFJi/0/1798639209/foxcricket/index.m3u8
+https://p19-oec-general-useast5.indianservers.st/secure/NdMHTvmJDwesgiJVnWlyCiqNJmnUWLrl/0/1798666521/foxcricket/index.m3u8
 #EXTINF:-1 tvg-id="ppv-27406" tvg-name="Fox Footy" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c0/Fox_Broadcasting_Company_logo_%282019%29.svg" group-title="Canales 24/7",Fox Footy
 #EXTVLCOPT:http-referrer=https://streamer.st/
 #EXTVLCOPT:http-origin=https://streamer.st
-https://p19-common-sign.indianservers.st/secure/NRZDsWqQAqJUPPRzDrdnyMupSfNZNOxN/0/1798639200/foxfooty/index.m3u8
+https://p19-oec-eu-common-no.indianservers.st/secure/VlYbNhUCCtqaAHtlLUWJLGquAFcdfNQn/0/1798666522/foxfooty/index.m3u8
 #EXTINF:-1 tvg-id="ppv-27405" tvg-name="Fox League" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/c/c0/Fox_Broadcasting_Company_logo_%282019%29.svg" group-title="Canales 24/7",Fox League
 #EXTVLCOPT:http-referrer=https://streamer.st/
 #EXTVLCOPT:http-origin=https://streamer.st
-https://p19-oec-eu-common-no.indianservers.st/secure/qiCfusAUbLJnFjOEiAyyySdRjmxqFqAx/0/1798639197/foxleague/index.m3u8
+https://p19-oec-general-useast5.indianservers.st/secure/bHzmfsuisjzbATlVViBchEvvDyxTRlmC/0/1798666585/foxleague/index.m3u8
 #EXTINF:-1 tvg-id="ppv-31730" tvg-name="Fox News" tvg-logo="https://tse2.mm.bing.net/th?id=OIP.1f3OJIciLly-SK5lYgE2KAHaG5&pid=Api&P=0&w=300&h=300" group-title="Canales 24/7",Fox News
 #EXTVLCOPT:http-referrer=https://streamer.st/
 #EXTVLCOPT:http-origin=https://streamer.st
-https://p16-common-sign.indianservers.st/secure/wQyjJsSQThbiYcXmGPyHQuEurxflgTKh/0/1798639235/FOXN/index.m3u8
+https://p19-common-sign.indianservers.st/secure/xxpNAbVSAasRdmaDBlhRLfIEncXDTEOC/0/1798666594/FOXN/index.m3u8
 #EXTINF:-1 tvg-id="ppv-18172" tvg-name="NFL Network" tvg-logo="https://cdn.worldvectorlogo.com/logos/nfl-network-logo.svg" group-title="Canales 24/7",NFL Network
 #EXTVLCOPT:http-referrer=https://streamer.st/
 #EXTVLCOPT:http-origin=https://streamer.st
-https://vishnu.indianservers.st/secure/lvkfMASwRyRnkBpTbDnbdZAoRtdsldph/0/1798639169/NFLN/index.m3u8
+https://p19-oec-eu-common-no.indianservers.st/secure/DjZwUTHlRDzRzDBXKTBctXhuLuDRmWio/0/1798666485/NFLN/index.m3u8
 #EXTINF:-1 tvg-id="ppv-29780" tvg-name="NHL Network" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/f/f4/NHL_Network_2012.svg/2560px-NHL_Network_2012.svg.png" group-title="Canales 24/7",NHL Network
 #EXTVLCOPT:http-referrer=https://streamer.st/
 #EXTVLCOPT:http-origin=https://streamer.st
-https://p19-oec-eu-common-no.indianservers.st/secure/QvjmlpkbkypUMNoKvaABjvNEFVpPQtoe/0/1798639201/NHLN/index.m3u8
+https://p19-oec-eu-common-no.indianservers.st/secure/epBXPQUzZMyTIEKCgsKRrGRMSozudPXJ/0/1798666521/NHLN/index.m3u8
 #EXTINF:-1 tvg-id="ppv-17270" tvg-name="Rally TV" tvg-logo="https://static.ppvservices.st/assets/thumb/0b5137de6f5809a3c652fad1b9c1bd57-thumbnail.jpg" group-title="Canales 24/7",Rally TV
 #EXTVLCOPT:http-referrer=https://streamer.st/
 #EXTVLCOPT:http-origin=https://streamer.st
@@ -59,14 +69,62 @@ https://rally-tv-live.akamaized.net/hls/live/2117704/RallyTV-Pri/master.m3u8
 #EXTINF:-1 tvg-id="ppv-17779" tvg-name="Tennis Channel" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/thumb/8/8c/Tennis_Channel_logo.svg/1200px-Tennis_Channel_logo.svg.png" group-title="Canales 24/7",Tennis Channel
 #EXTVLCOPT:http-referrer=https://streamer.st/
 #EXTVLCOPT:http-origin=https://streamer.st
-https://p19-oec-general-useast5.indianservers.st/secure/cVMbALRLkRdfSayOBjmpACfwxblJRRtW/0/1798639206/tennis/index.m3u8
+https://bharat.indianservers.st/secure/dFxlXtxHISZAVXmZEMBEbFsjYAcyFMuG/0/1798666588/tennis/index.m3u8
 #EXTINF:-1 tvg-id="ppv-27493" tvg-name="Willow" tvg-logo="https://mgpindia.com/wp-content/uploads/2021/10/willow-logo.jpg" group-title="Canales 24/7",Willow
 #EXTVLCOPT:http-referrer=https://streamer.st/
 #EXTVLCOPT:http-origin=https://streamer.st
-https://p19-common-sign.indianservers.st/secure/cMpPLZoszBAuFWeUWNElQkgoLcqYUtGk/0/1798639206/streamed-willow/index.m3u8
+https://p19-oec-general-useast5.indianservers.st/secure/dFZvRZNoRpwRHmZsEmpqcMXRaljbQkyK/0/1798666498/streamed-willow/index.m3u8
 
 # -------- DARDOS --------
-#EXTINF:-1 tvg-id="ppv-34172" tvg-name="2026/27 World Championships | Day 16 - Morning Session (Darts)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/28/Ion_logo.svg" group-title="Dardos",2026/27 World Championships | Day 16 - Morning Session (Darts)
+#EXTINF:-1 tvg-id="ppv-34173" tvg-name="2026/27 World Championships | Day 16 - Evening Session (Darts)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/28/Ion_logo.svg" group-title="Dardos",2026/27 World Championships | Day 16 - Evening Session (Darts)
 #EXTVLCOPT:http-referrer=https://streamer.st/
 #EXTVLCOPT:http-origin=https://streamer.st
-https://bharat.indianservers.st/secure/pXhpWbDygYgeOGNxfhNgNpolfBzVCjwI/1798536600/1798572600/darts/index.m3u8
+https://netanyahu.indianservers.st/secure/ZYQxakbLDtYwNJdEJKsZGiDAjCjqkzLa/1798560000/1798596000/darts/index.m3u8
+
+# -------- FÚTBOL --------
+#EXTINF:-1 tvg-id="ppv-34348" tvg-name="Everton vs. Manchester City (Premier League)" tvg-logo="https://static.ppvservices.st/assets/thumb/354ab3e35e823e86137ea6b4709aaea9-thumbnail.jpg" group-title="Fútbol",Everton vs. Manchester City (Premier League)
+#EXTVLCOPT:http-referrer=https://streamer.st/
+#EXTVLCOPT:http-origin=https://streamer.st
+https://bharat.indianservers.st/secure/zKIlmlLUbpwfqEIcXAvYgruHQcdqtJhf/1798564500/1798591500/skypluk/index.m3u8
+#EXTINF:-1 tvg-id="ppv-34428" tvg-name="Grimsby Town vs. Oldham Athletic (EFL League Two)" tvg-logo="https://static.ppvservices.st/assets/thumb/e59f010b81dceeb114321b4d11cf959a-thumbnail.jpg" group-title="Fútbol",Grimsby Town vs. Oldham Athletic (EFL League Two)
+#EXTVLCOPT:http-referrer=https://streamer.st/
+#EXTVLCOPT:http-origin=https://streamer.st
+https://p19-common-sign.indianservers.st/secure/XaTDySztZAOmGwRlLSFNkgaaTBzgDKmd/1798562700/1798589700/eng_gri/index.m3u8
+#EXTINF:-1 tvg-id="ppv-34346" tvg-name="Hull City vs. Leeds United (Premier League)" tvg-logo="https://static.ppvservices.st/assets/thumb/34e0ed585581217e73dbe80911fb1c80-thumbnail.jpg" group-title="Fútbol",Hull City vs. Leeds United (Premier League)
+#EXTVLCOPT:http-referrer=https://streamer.st/
+#EXTVLCOPT:http-origin=https://streamer.st
+https://netanyahu.indianservers.st/secure/qcwqDdQForOCdmMUVOsDwviNkHJqMfFG/1798561800/1798588800/skyplusuk/index.m3u8
+#EXTINF:-1 tvg-id="ppv-34429" tvg-name="Southampton vs. West Ham United (EFL Championship)" tvg-logo="https://static.ppvservices.st/assets/thumb/ab3aca5296de340dbb3f8dcee1703b77-thumbnail.jpg" group-title="Fútbol",Southampton vs. West Ham United (EFL Championship)
+#EXTVLCOPT:http-referrer=https://streamer.st/
+#EXTVLCOPT:http-origin=https://streamer.st
+https://p19-oec-eu-common-no.indianservers.st/secure/UIQwhKWelwjydOyWomJQyJLKKeSRVdIE/1798564500/1798591500/skyfootballuk/index.m3u8
+#EXTINF:-1 tvg-id="ppv-34431" tvg-name="Swansea City vs. Queens Park Rangers (EFL Championship)" tvg-logo="https://static.ppvservices.st/assets/thumb/eee9601a8dfbd4ee059485d05b02d260-thumbnail.jpg" group-title="Fútbol",Swansea City vs. Queens Park Rangers (EFL Championship)
+#EXTVLCOPT:http-referrer=https://streamer.st/
+#EXTVLCOPT:http-origin=https://streamer.st
+https://p19-common-sign.indianservers.st/secure/uESJVKQmrOKzQQsWRjKLpkmfxTUgwqxp/1798562700/1798589700/eng_swa/index.m3u8
+#EXTINF:-1 tvg-id="ppv-34347" tvg-name="Tottenham Hotspur vs. Brighton & Hove Albion (Premier League)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/28/Ion_logo.svg" group-title="Fútbol",Tottenham Hotspur vs. Brighton & Hove Albion (Premier League)
+#EXTVLCOPT:http-referrer=https://streamer.st/
+#EXTVLCOPT:http-origin=https://streamer.st
+https://vishnu.indianservers.st/secure/fxGDdZqiMqqrUYosghlelzjeMXniJMSc/1798561800/1798588800/skymaineventuk/index.m3u8
+#EXTINF:-1 tvg-id="ppv-34427" tvg-name="Watford vs. Wolverhampton Wanderers (EFL Championship)" tvg-logo="https://static.ppvservices.st/assets/thumb/d8047ab4718ed1fc2852ed39088cf048-thumbnail.jpg" group-title="Fútbol",Watford vs. Wolverhampton Wanderers (EFL Championship)
+#EXTVLCOPT:http-referrer=https://streamer.st/
+#EXTVLCOPT:http-origin=https://streamer.st
+https://p19-common-sign.indianservers.st/secure/PPiNIfKnsZDJktlVlFVPDcYveflYmlQm/1798562700/1798589700/eng_wat/index.m3u8
+#EXTINF:-1 tvg-id="ppv-34426" tvg-name="West Bromwich Albion vs. Preston North End (EFL Championship)" tvg-logo="https://upload.wikimedia.org/wikipedia/commons/2/28/Ion_logo.svg" group-title="Fútbol",West Bromwich Albion vs. Preston North End (EFL Championship)
+#EXTVLCOPT:http-referrer=https://streamer.st/
+#EXTVLCOPT:http-origin=https://streamer.st
+https://vishnu.indianservers.st/secure/evDpKNpUFXJnLAKbzwqLqtDFdLmCTEqO/1798562700/1798589700/eng_wba/index.m3u8
+#EXTINF:-1 tvg-id="ppv-34432" tvg-name="Wigan Athletic vs. Notts County (EFL League One)" tvg-logo="https://static.ppvservices.st/assets/thumb/ba43fed324342fab03890ddeda3b6641-thumbnail.jpg" group-title="Fútbol",Wigan Athletic vs. Notts County (EFL League One)
+#EXTVLCOPT:http-referrer=https://streamer.st/
+#EXTVLCOPT:http-origin=https://streamer.st
+https://bharat.indianservers.st/secure/CBwOjIECtKJpzomCcpfUNWLbAdJaEBes/1798562700/1798589700/eng_wga/index.m3u8
+
+# -------- HOCKEY HIELO --------
+#EXTINF:-1 tvg-id="ppv-34423" tvg-name="Finland vs. United States (IIHF World Juniors)" tvg-logo="https://static.ppvservices.st/assets/thumb/407a777f821db6d3b9c0cd3e00316654-thumbnail.jpg" group-title="Hockey Hielo",Finland vs. United States (IIHF World Juniors)
+#EXTVLCOPT:http-referrer=https://streamer.st/
+#EXTVLCOPT:http-origin=https://streamer.st
+https://p16-common-sign.indianservers.st/secure/yCANrbTnEMirCYrllQHwrcPyZhGsoHAR/1798565400/1798592400/tsn5/index.m3u8
+#EXTINF:-1 tvg-id="ppv-34424" tvg-name="Norway vs. Canada (IIHF World Juniors)" tvg-logo="https://static.ppvservices.st/assets/thumb/31024ab8cef297c6e2c1c9aef2f276b3-thumbnail.jpg" group-title="Hockey Hielo",Norway vs. Canada (IIHF World Juniors)
+#EXTVLCOPT:http-referrer=https://streamer.st/
+#EXTVLCOPT:http-origin=https://streamer.st
+https://p19-oec-general-useast5.indianservers.st/secure/aivYlSBpAzASArwcBNtoUDZKpTLSrcKY/1798574400/1798601400/tsn1/index.m3u8
