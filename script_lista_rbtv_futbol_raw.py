@@ -6,9 +6,7 @@ de reproductor MadPlay77/Superabbit descubiertos dinámicamente desde la API).
 Al acceder a estas URLs en el dominio de reproductor, la aplicación carga directamente
 el reproductor del partido sin el error 'no-data'.
 """
-import os
 import sys
-import time
 import json
 import logging
 import warnings
@@ -16,8 +14,6 @@ from datetime import datetime, timezone
 
 warnings.filterwarnings("ignore", category=UserWarning)
 
-import requests
-import blackboxprotobuf
 from script_lista_rbtv_futbol import (
     crear_session_optimizada,
     obtener_site_base,
@@ -25,7 +21,7 @@ from script_lista_rbtv_futbol import (
     obtener_partidos_futbol,
     parsear_partido,
     HEADERS,
-    REQUEST_TIMEOUT
+    REQUEST_TIMEOUT,
 )
 
 OUTPUT_FILE = "lista_rbtv_futbol_raw.m3u"
@@ -52,7 +48,7 @@ def rot47(s):
             x.append(chr(33 + ((j - 33 + 47) % 94)))
         else:
             x.append(s[i])
-    return ''.join(x)
+    return "".join(x)
 
 
 def obtener_player_domains_dinamicos(session, data_hosts):
@@ -62,19 +58,22 @@ def obtener_player_domains_dinamicos(session, data_hosts):
         url = f"{host}/api/common/params"
         try:
             resp = session.get(url, headers=HEADERS, timeout=REQUEST_TIMEOUT)
-            if resp.status_code == 200:
-                text_rot = rot47(resp.text)
-                data = json.loads(text_rot)
-                g_player = data.get("g_player_domains")
-                if g_player:
-                    parsed_g = json.loads(g_player)
-                    for key in ["foth", "snd", "trd", "fith"]:
-                        doms = parsed_g.get(key, [])
-                        for d in doms:
-                            if isinstance(d, str):
-                                d_clean = d.rstrip("/")
-                                if d_clean.startswith("http") and d_clean not in player_domains:
-                                    player_domains.append(d_clean)
+            if resp.status_code != 200:
+                logging.warning(f"HTTP {resp.status_code} al consultar {url}")
+                continue
+
+            text_rot = rot47(resp.text)
+            data = json.loads(text_rot)
+            g_player = data.get("g_player_domains")
+            if g_player:
+                parsed_g = json.loads(g_player)
+                for key in ["foth", "snd", "trd", "fith"]:
+                    doms = parsed_g.get(key, [])
+                    for d in doms:
+                        if isinstance(d, str):
+                            d_clean = d.rstrip("/")
+                            if d_clean.startswith("http") and d_clean not in player_domains:
+                                player_domains.append(d_clean)
         except Exception as e:
             logging.warning(f"Error extrayendo g_player_domains de {host}: {e}")
 
@@ -82,8 +81,9 @@ def obtener_player_domains_dinamicos(session, data_hosts):
         player_domains = [
             "https://jack39eo.mpgreatestclgczbmiddle.my",
             "https://nadia63bc.mp77g69ainei3gx2voxygen.ru",
-            "https://lola57.30nqt3mainfkyl16mirror.cfd"
+            "https://lola57.30nqt3mainfkyl16mirror.cfd",
         ]
+        logging.warning("No se obtuvieron dominios dinamicos; usando dominios de reproductor de reserva.")
 
     logging.info(f"Dominios de reproductor descubiertos ({len(player_domains)}): {player_domains}")
     return player_domains
@@ -101,11 +101,11 @@ def generar_m3u_raw(partidos_validos, player_domains, site_base):
         hora = p["kickoff"].strftime("%H:%M") if p["kickoff"] else "--:--"
         base_titulo = f"[{hora}] {p['liga']} - {p['home']} vs {p['away']}"
         logo = p["logo"] or ""
-        
+
         # Sustituir el dominio web base por el dominio de reproductor directo (MadPlay77 / Player domain)
         web_url = p.get("url", "")
         if web_url.startswith(site_base):
-            raw_url = web_url.replace(site_base, primary_domain)
+            raw_url = web_url.replace(site_base, primary_domain, 1)
         else:
             raw_url = web_url
 
@@ -125,7 +125,7 @@ def main():
     player_domains = obtener_player_domains_dinamicos(session, data_hosts)
 
     try:
-        partidos_raw = obtener_partidos_futbol(session, data_hosts)
+        partidos_raw = obtener_partidos_futbol(session, data_hosts, site_base)
     except Exception as e:
         logging.error(f"No se pudo generar la lista raw: {e}")
         sys.exit(1)
@@ -143,4 +143,3 @@ def main():
 
 if __name__ == "__main__":
     main()
-

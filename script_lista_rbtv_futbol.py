@@ -356,18 +356,25 @@ def configurar_logging():
     )
 
 
-def obtener_params_firma(session, base_host, code, sport_type, headers):
-    """Llama a /api/common/bs y extrae el segmento de firma 'sfver{params}'."""
-    url = f"{base_host}/api/common/bs"
-    params = {"code": code, "sportType": sport_type, "stream": "true"}
-    resp = session.get(url, params=params, headers=headers, timeout=REQUEST_TIMEOUT)
+def obtener_params_firma(session, base_host, code, sport_type):
+    """Llama a /api/common/bs/home y extrae la firma correspondiente al código indicado."""
+    url = f"{base_host}/api/common/bs/home"
+    params = {"sportType": sport_type, "stream": "true"}
+    resp = session.get(url, params=params, headers=HEADERS, timeout=REQUEST_TIMEOUT)
     resp.raise_for_status()
 
     msg, _ = blackboxprotobuf.decode_message(resp.content)
-    # PBResponse.data (campo "10") -> PBBodySignatureResp.kv (campo "1") -> {key: code, value: params}
-    entry = msg["10"]["1"]
-    valor = entry["2"]
-    return valor.decode() if isinstance(valor, bytes) else valor
+    # PBResponse.data (campo "10") -> PBBodySignatureResp.kv (campo "1") -> lista de {key: code, value: params}
+    kvs = msg.get("10", {}).get("1", [])
+    if isinstance(kvs, dict):
+        kvs = [kvs]
+
+    for entry in kvs:
+        if entry.get("1") == code:
+            valor = entry["2"]
+            return valor.decode() if isinstance(valor, bytes) else valor
+
+    raise ValueError(f"No se encontró firma para code={code} en /api/common/bs/home")
 
 
 def _texto(valor):
@@ -464,18 +471,17 @@ def decodificar_respuesta_partidos(buf):
     return partidos_raw
 
 
-def obtener_partidos_futbol(session, data_hosts, site_base):
+def obtener_partidos_futbol(session, data_hosts, site_base=None):
     """Descarga y decodifica la agenda de futbol probando los DATA_HOSTS dinamicos."""
-    api_headers = crear_headers_api(site_base)
     ultimo_error = None
     for host in data_hosts:
         try:
-            params = obtener_params_firma(session, host, BS_CODE_MATCH_LIVE, SPORT_TYPE_FOOTBALL, api_headers)
+            params = obtener_params_firma(session, host, BS_CODE_MATCH_LIVE, SPORT_TYPE_FOOTBALL)
             url = f"{host}/sfver{params}/api/match/live"
             resp = session.get(
                 url,
                 params={"sportType": SPORT_TYPE_FOOTBALL, "language": 0, "stream": "true"},
-                headers=api_headers,
+                headers=HEADERS,
                 timeout=REQUEST_TIMEOUT,
             )
             resp.raise_for_status()
@@ -488,7 +494,6 @@ def obtener_partidos_futbol(session, data_hosts, site_base):
             time.sleep(0.5)
 
     raise RuntimeError(f"No se pudo obtener la agenda de ningun host: {ultimo_error}")
-
 
 def parsear_partido(item, site_base, route_pattern=None):
     """Extrae los campos utiles de un item de PBDataMatch decodificado."""
