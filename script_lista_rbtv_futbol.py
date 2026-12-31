@@ -24,7 +24,7 @@ import subprocess
 import warnings
 from urllib.parse import urlparse
 from datetime import datetime, timezone
-from concurrent.futures import ThreadPoolExecutor, as_completed
+from concurrent.futures import ThreadPoolExecutor
 
 warnings.filterwarnings("ignore", category=UserWarning)
 
@@ -32,6 +32,12 @@ import requests
 from requests.adapters import HTTPAdapter
 from urllib3.util.retry import Retry
 import blackboxprotobuf
+
+try:
+    from curl_cffi import requests as cffi_requests
+    HAS_CURL_CFFI = True
+except ImportError:
+    HAS_CURL_CFFI = False
 
 # ==================== CONFIGURACION ====================
 OUTPUT_FILE = "lista_rbtv_futbol.m3u"
@@ -41,8 +47,8 @@ SPORT_TYPE_FOOTBALL = 1
 BS_CODE_MATCH_LIVE = 100
 
 HEADERS = {
-    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/120.0 Safari/537.36",
-    "Accept-Encoding": "gzip",
+    "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    "Accept-Encoding": "gzip, deflate, br",
 }
 
 REQUEST_TIMEOUT = 10
@@ -56,8 +62,36 @@ RE_APIS_DATA = re.compile(r'apis-data[a-zA-Z0-9.-]*\.[a-zA-Z]{2,}', re.IGNORECAS
 RE_ROUTE_PATTERN = re.compile(r'[\"\'\`]/[^\'\"\`]*:matchId[^\'\"\`]*\.html[\"\'\`]', re.IGNORECASE)
 
 
+def crear_headers_api(site_base=None):
+    """Construye cabeceras realistas de navegador incluyendo Origin y Referer dinámicos."""
+    headers = {
+        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+        "Accept": "*/*",
+        "Accept-Language": "es-ES,es;q=0.9,en;q=0.8",
+        "Accept-Encoding": "gzip, deflate, br",
+        "Sec-Fetch-Dest": "empty",
+        "Sec-Fetch-Mode": "cors",
+        "Sec-Fetch-Site": "cross-site",
+    }
+    if site_base:
+        base = site_base.rstrip("/")
+        headers["Origin"] = base
+        headers["Referer"] = f"{base}/"
+    return headers
+
+
 def crear_session_optimizada():
-    """Crea una sesión de requests optimizada con retries y connection pooling."""
+    """Crea una sesión HTTP (preferiblemente curl_cffi para evitar bloqueos TLS 423)."""
+    proxy = os.getenv("RBTV_PROXY")
+    proxies = {"http": proxy, "https": proxy} if proxy else None
+
+    if HAS_CURL_CFFI:
+        logging.info("Usando curl_cffi (impersonate=chrome) para peticiones HTTP")
+        session = cffi_requests.Session(impersonate="chrome")
+        if proxies:
+            session.proxies = proxies
+        return session
+
     session = requests.Session()
     retry_strategy = Retry(
         total=2,
@@ -67,6 +101,8 @@ def crear_session_optimizada():
     adapter = HTTPAdapter(max_retries=retry_strategy, pool_connections=15, pool_maxsize=15)
     session.mount("http://", adapter)
     session.mount("https://", adapter)
+    if proxies:
+        session.proxies.update(proxies)
     return session
 
 
@@ -174,7 +210,8 @@ def _probar_semilla(session, seed):
             parsed = urlparse(final_url)
             if parsed.scheme and parsed.netloc:
                 base = f"{parsed.scheme}://{parsed.netloc}"
-                is_redirected = len(resp.history) > 0 or parsed.netloc.lower() not in seed.lower()
+                redirected_count = len(getattr(resp, "history", []) or []) or getattr(resp, "redirect_count", 0)
+                is_redirected = redirected_count > 0 or parsed.netloc.lower() not in seed.lower()
                 has_football = "football" in resp.text.lower() or "football" in final_url.lower()
                 score = (2 if is_redirected else 0) + (1 if has_football else 0)
                 logging.debug(f"Semilla '{seed}' resuelta en '{base}' (score {score})")
@@ -319,11 +356,11 @@ def configurar_logging():
     )
 
 
-def obtener_params_firma(session, base_host, code, sport_type):
+def obtener_params_firma(session, base_host, code, sport_type, headers):
     """Llama a /api/common/bs y extrae el segmento de firma 'sfver{params}'."""
     url = f"{base_host}/api/common/bs"
     params = {"code": code, "sportType": sport_type, "stream": "true"}
-    resp = session.get(url, params=params, headers=HEADERS, timeout=REQUEST_TIMEOUT)
+    resp = session.get(url, params=params, headers=headers, timeout=REQUEST_TIMEOUT)
     resp.raise_for_status()
 
     msg, _ = blackboxprotobuf.decode_message(resp.content)
@@ -427,17 +464,18 @@ def decodificar_respuesta_partidos(buf):
     return partidos_raw
 
 
-def obtener_partidos_futbol(session, data_hosts):
+def obtener_partidos_futbol(session, data_hosts, site_base):
     """Descarga y decodifica la agenda de futbol probando los DATA_HOSTS dinamicos."""
+    api_headers = crear_headers_api(site_base)
     ultimo_error = None
     for host in data_hosts:
         try:
-            params = obtener_params_firma(session, host, BS_CODE_MATCH_LIVE, SPORT_TYPE_FOOTBALL)
+            params = obtener_params_firma(session, host, BS_CODE_MATCH_LIVE, SPORT_TYPE_FOOTBALL, api_headers)
             url = f"{host}/sfver{params}/api/match/live"
             resp = session.get(
                 url,
                 params={"sportType": SPORT_TYPE_FOOTBALL, "language": 0, "stream": "true"},
-                headers=HEADERS,
+                headers=api_headers,
                 timeout=REQUEST_TIMEOUT,
             )
             resp.raise_for_status()
@@ -542,7 +580,7 @@ def main():
     data_hosts, route_pattern = obtener_informacion_sitio_dinamica(session, site_base)
 
     try:
-        partidos_raw = obtener_partidos_futbol(session, data_hosts)
+        partidos_raw = obtener_partidos_futbol(session, data_hosts, site_base)
     except Exception as e:
         logging.error(f"No se pudo generar la lista: {e}")
         sys.exit(1)
