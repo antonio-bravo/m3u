@@ -1,7 +1,7 @@
-2026-12-31 15:47:54,093 [INFO] Usando curl_cffi (impersonate=chrome) para peticiones HTTP
-2026-12-31 15:47:54,197 [INFO] Semillas descubiertas dinamicamente (6): ['https://www.fctv33go.study', 'https://www.fctv33hd.host', 'https://www.fctv33hd.club', 'http://rbtv77.com', 'http://superabbit77.com', 'https://superabbit77.com']
-2026-12-31 15:47:55,057 [INFO] SITE_BASE resuelto dinamicamente (score 3) desde semilla 'https://www.fctv33go.study': https://www.fctv33go.surf
-2026-12-31 15:47:55,748 [INFO] Plantilla de ruta de partidos descubierta dinamicamente desde JS: '/football/:leagueLink([^/]+)-match-:matchId/:teamLink([^/]+)-:matchDateMMYYYY([^/]+)/:tabType.html'
-2026-12-31 15:47:55,748 [INFO] DATA_HOSTS extraidos dinamicamente desde JS (2): ['https://apis-data10.tcpwe138stya.ru', 'https://apis-data-defra10.tcpwe138stya.ru']
-2026-12-31 15:47:56,523 [INFO] OK https://apis-data10.tcpwe138stya.ru: 72 partidos recibidos
-2026-12-31 15:47:56,525 [INFO] Generado lista_rbtv_futbol.m3u con 72 partidos de futbol (SITE_BASE: https://www.fctv33go.surf)
+2026-12-31 21:36:09,996 [INFO] Usando curl_cffi (impersonate=chrome) para peticiones HTTP
+2026-12-31 21:36:10,022 [INFO] Semillas descubiertas dinamicamente (6): ['https://www.fctv33go.surf', 'https://www.fctv33hd.host', 'https://www.fctv33hd.club', 'http://rbtv77.com', 'http://superabbit77.com', 'https://superabbit77.com']
+2026-12-31 21:36:10,303 [INFO] SITE_BASE resuelto dinamicamente (score 3) desde semilla 'https://www.fctv33hd.host': https://www.fctv33go.surf
+2026-12-31 21:36:10,662 [INFO] Plantilla de ruta de partidos descubierta dinamicamente desde JS: '/football/:leagueLink([^/]+)-match-:matchId/:teamLink([^/]+)-:matchDateMMYYYY([^/]+)/:tabType.html'
+2026-12-31 21:36:10,663 [INFO] DATA_HOSTS extraidos dinamicamente desde JS (2): ['https://apis-data10.tcpwe138stya.ru', 'https://apis-data-defra10.tcpwe138stya.ru']
+2026-12-31 21:36:11,414 [INFO] OK https://apis-data10.tcpwe138stya.ru: 74 partidos recibidos
+2026-12-31 21:36:11,416 [INFO] Generado lista_rbtv_futbol.m3u con 74 partidos de futbol (SITE_BASE: https://www.fctv33go.surf)
