@@ -1,5 +1,9 @@
-2026-12-31 10:39:08,778 [INFO] 🚀 Iniciando extracción de Arena4Viewer...
-2026-12-31 10:39:08,778 [INFO] 📡 Probando servidor: https://www.arena4viewer.in
-2026-12-31 10:39:10,476 [INFO] ✅ ¡Éxito! Encontrados 143 canales en https://www.arena4viewer.in
-2026-12-31 10:39:10,476 [INFO] ✨ Archivo 'arena4viewer.m3u' generado correctamente.
-2026-12-31 10:39:10,476 [INFO] 📺 Rango de canales: 1 al 163
+2026-12-31 18:38:30,224 [INFO] 🚀 Iniciando extracción de Arena4Viewer...
+2026-12-31 18:38:30,224 [INFO] 📡 Probando servidor: https://www.arena4viewer.in
+2026-12-31 18:38:45,274 [ERROR] ❌ Error conectando a https://www.arena4viewer.in: HTTPSConnectionPool(host='www.arena4viewer.in', port=443): Max retries exceeded with url: /misguia2.php (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.arena4viewer.in', port=443) at 0x7f7d8cb242f0>, 'Connection to www.arena4viewer.in timed out. (connect timeout=15)'))
+2026-12-31 18:38:45,274 [INFO] 📡 Probando servidor: https://www.arena4viewer.pl
+2026-12-31 18:38:45,352 [ERROR] ❌ Error conectando a https://www.arena4viewer.pl: HTTPSConnectionPool(host='www.arena4viewer.pl', port=443): Max retries exceeded with url: /misguia2.php (Caused by NameResolutionError("HTTPSConnection(host='www.arena4viewer.pl', port=443): Failed to resolve 'www.arena4viewer.pl' ([Errno -2] Name or service not known)"))
+2026-12-31 18:38:45,352 [INFO] 📡 Probando servidor: https://www.arena4viewer.co.in
+2026-12-31 18:38:46,736 [INFO] ✅ ¡Éxito! Encontrados 143 canales en https://www.arena4viewer.co.in
+2026-12-31 18:38:46,737 [INFO] ✨ Archivo 'arena4viewer.m3u' generado correctamente.
+2026-12-31 18:38:46,737 [INFO] 📺 Rango de canales: 1 al 163
