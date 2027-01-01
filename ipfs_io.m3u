@@ -1,11 +1,14 @@
 #EXTM3U
-# IPFS Acestream Channels - 2027-01-01 00:27:24
-# Total Channels: 23
-# Generated: 2027-01-01T00:00:06Z
+# IPFS Acestream Channels - 2027-01-01 08:11:02
+# Total Channels: 24
+# Generated: 2027-01-01T08:00:04Z
 
 # -------- BALONCESTO --------
 #EXTINF:-1 tvg-id="DAZN Baloncesto 2" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2025/12/dazn-baloncesto-movistar-plus.png" group-title="BALONCESTO",DAZN Baloncesto 2 1080p **
 http://127.0.0.1:6878/ace/getstream?id=e99bab327262c621d57ada03898d17a3df820f3b
+
+#EXTINF:-1 tvg-id="M+ Baloncesto" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2026/04/baloncesto-movistar-plus-canales.jpg" group-title="BALONCESTO",M+ Baloncesto 720p **
+http://127.0.0.1:6878/ace/getstream?id=1377d30f3fd9b4f6fbfb69b9bae4035174c1effe
 
 #EXTINF:-1 tvg-id="M+ Baloncesto 2" tvg-logo="https://www.adslzone.net/app/uploads-adslzone.net/2026/04/baloncesto-movistar-plus-canales.jpg" group-title="BALONCESTO",M+ Baloncesto 2 1080p **
 http://127.0.0.1:6878/ace/getstream?id=b1d2600898cef21005f52c7bd918f2f9ec4b1e14
