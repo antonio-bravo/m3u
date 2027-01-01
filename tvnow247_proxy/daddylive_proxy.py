@@ -13,6 +13,7 @@ import json
 import logging
 import re
 import time
+import unicodedata
 import urllib.parse
 from typing import Any, Dict, List, Optional, Tuple
 from urllib.parse import urljoin
@@ -81,6 +82,13 @@ def classify_channel(name: str) -> str:
         return "Música"
 
     return "General"
+
+
+def slugify_channel(name: str) -> str:
+    """Convierte el nombre al identificador usado por las rutas de canales."""
+    ascii_name = unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode("ascii")
+    slug = re.sub(r"[^A-Za-z0-9\-]+", "-", ascii_name)
+    return re.sub(r"-+", "-", slug).strip("-")
 
 
 def _parse_playlist_body(text: str, base_media_url: str) -> Tuple[int, int, List[Tuple[str, str]]]:
@@ -153,15 +161,30 @@ class DaddyLiveManager:
         raw = re.sub(r",\s*([\]}])", r"\1", raw)
         return json.loads(raw)
 
+    async def _fetch_dlhd_text(self, url: str, timeout: float = 12.0) -> str:
+        client = self._get_client()
+        parts = urllib.parse.urlsplit(url)
+        origin = f"{parts.scheme}://{parts.netloc}"
+        headers = {
+            **BASE_HEADERS,
+            "Referer": f"{origin}/channel",
+            "X-Requested-With": "fetch",
+        }
+        r = await client.get(url, headers=headers, timeout=timeout)
+        r.raise_for_status()
+        return r.text
+
     async def _fetch_from_mirrors(self) -> List[Dict[str, Any]]:
         client = self._get_client()
         active_domain: Optional[str] = None
+        channel_html = ""
 
         for domain in DLHD_DOMAINS:
             try:
                 r = await client.get(f"{domain}/channel", timeout=6.0)
                 if r.status_code == 200:
                     active_domain = domain
+                    channel_html = r.text
                     break
             except Exception:
                 continue
@@ -169,12 +192,66 @@ class DaddyLiveManager:
         if not active_domain:
             active_domain = DLHD_DOMAINS[0]
 
+        channels: List[Dict[str, Any]] = []
+        seen_urls = set()
+
+        # 1. Catálogo dinámico de /channel (misma lógica que script_daddylive.py)
+        try:
+            if not channel_html:
+                channel_html = await self._fetch_dlhd_text(f"{active_domain}/channel", timeout=15.0)
+            token_match = re.search(r'var\s+CHJ\s*=\s*"([^"]+)"', channel_html)
+            lists_match = re.search(r'var\s+enabledLists\s*=\s*(\[[^\]]+\])', channel_html)
+            if not token_match or not lists_match:
+                raise ValueError("No se encontró el token CHJ o las listas dinámicas enabledLists")
+
+            token = token_match.group(1)
+            list_ids = json.loads(lists_match.group(1))
+
+            for list_id in list_ids:
+                data_url = (
+                    f"{active_domain}/channel?action=chdata"
+                    f"&l={urllib.parse.quote(str(list_id))}"
+                    f"&t={urllib.parse.quote(token)}"
+                )
+                data = await self._fetch_dlhd_json(data_url, timeout=12.0)
+                if not isinstance(data, list):
+                    continue
+
+                for item in data:
+                    if not isinstance(item, dict):
+                        continue
+                    name = str(item.get("name", "")).strip()
+                    direct_url = str(item.get("url", "")).strip()
+                    channel_id = slugify_channel(name)
+                    if direct_url and ".m3u8" in direct_url.lower():
+                        stream_url = direct_url
+                    elif channel_id:
+                        stream_url = f"{active_domain}/player/embed.php?id={urllib.parse.quote(channel_id)}"
+                    else:
+                        continue
+
+                    if not name or stream_url in seen_urls:
+                        continue
+                    seen_urls.add(stream_url)
+                    cid = str(len(channels) + 1)
+                    channels.append({
+                        "id": cid,
+                        "name": name,
+                        "url": stream_url,
+                        "logo": "",
+                        "group": classify_channel(name),
+                    })
+        except Exception as e:
+            logger.warning(f"Error al cargar catálogo dinámico DaddyLiveHD: {e}")
+
+        if channels:
+            return channels
+
+        # 2. Fallback legacy a player9.json (canales directos .m3u8)
         data = await self._fetch_dlhd_json(f"{active_domain}/player/player9.json", timeout=15.0)
         if not isinstance(data, list):
             return []
 
-        channels: List[Dict[str, Any]] = []
-        seen_urls = set()
         for item in data:
             if not isinstance(item, dict):
                 continue
@@ -217,7 +294,12 @@ class DaddyLiveManager:
                 curr_logo = m_logo.group(1) if m_logo else ""
                 curr_name = line.split(",", 1)[1].strip() if "," in line else "Canal"
             elif not line.startswith("#"):
-                if ".m3u8" in line.lower() and line not in seen_urls and curr_name:
+                lower_line = line.lower()
+                if (
+                    (".m3u8" in lower_line or "embed.php?id=" in lower_line or "/embed/" in lower_line)
+                    and line not in seen_urls
+                    and curr_name
+                ):
                     seen_urls.add(line)
                     cid = str(len(channels) + 1)
                     channels.append({
