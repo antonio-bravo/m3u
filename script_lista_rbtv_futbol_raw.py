@@ -15,6 +15,7 @@ from datetime import datetime, timezone
 warnings.filterwarnings("ignore", category=UserWarning)
 
 from script_lista_rbtv_futbol import (
+    crear_headers_api,
     crear_session_optimizada,
     obtener_site_base,
     obtener_informacion_sitio_dinamica,
@@ -51,29 +52,36 @@ def rot47(s):
     return "".join(x)
 
 
-def obtener_player_domains_dinamicos(session, data_hosts):
+def obtener_player_domains_dinamicos(session, data_hosts, site_base=None):
     """Extrae dinámicamente los dominios del reproductor desofuscando el JSON ROT-47 de /api/common/params."""
+    api_headers = crear_headers_api(site_base) if site_base else HEADERS
     player_domains = []
     for host in data_hosts:
         url = f"{host}/api/common/params"
         try:
-            resp = session.get(url, headers=HEADERS, timeout=REQUEST_TIMEOUT)
+            resp = session.get(url, headers=api_headers, timeout=REQUEST_TIMEOUT)
             if resp.status_code != 200:
                 logging.warning(f"HTTP {resp.status_code} al consultar {url}")
                 continue
 
-            text_rot = rot47(resp.text)
+            raw_text = (resp.text or "").strip()
+            if not raw_text:
+                logging.warning(f"Respuesta vacía al consultar {url}")
+                continue
+
+            text_rot = rot47(raw_text)
             data = json.loads(text_rot)
             g_player = data.get("g_player_domains")
             if g_player:
-                parsed_g = json.loads(g_player)
-                for key in ["foth", "snd", "trd", "fith"]:
-                    doms = parsed_g.get(key, [])
-                    for d in doms:
-                        if isinstance(d, str):
-                            d_clean = d.rstrip("/")
-                            if d_clean.startswith("http") and d_clean not in player_domains:
-                                player_domains.append(d_clean)
+                parsed_g = json.loads(g_player) if isinstance(g_player, str) else g_player
+                if isinstance(parsed_g, dict):
+                    for key in ["foth", "snd", "trd", "fith"]:
+                        doms = parsed_g.get(key, [])
+                        for d in doms:
+                            if isinstance(d, str):
+                                d_clean = d.rstrip("/")
+                                if d_clean.startswith("http") and d_clean not in player_domains:
+                                    player_domains.append(d_clean)
         except Exception as e:
             logging.warning(f"Error extrayendo g_player_domains de {host}: {e}")
 
@@ -92,6 +100,7 @@ def obtener_player_domains_dinamicos(session, data_hosts):
 def generar_m3u_raw(partidos_validos, player_domains, site_base):
     """Construye las entradas M3U con URLs directas de reproductor."""
     primary_domain = player_domains[0] if player_domains else site_base
+    football_page = f"{site_base}/football.html"
     partidos_validos.sort(key=lambda p: (p["liga"], p["kickoff"] or datetime.max.replace(tzinfo=timezone.utc)))
 
     lineas = ["#EXTM3U"]
@@ -103,7 +112,7 @@ def generar_m3u_raw(partidos_validos, player_domains, site_base):
         logo = p["logo"] or ""
 
         # Sustituir el dominio web base por el dominio de reproductor directo (MadPlay77 / Player domain)
-        web_url = p.get("url", "")
+        web_url = p.get("url") or f"{football_page}?matchId={p['match_id']}"
         if web_url.startswith(site_base):
             raw_url = web_url.replace(site_base, primary_domain, 1)
         else:
@@ -122,7 +131,7 @@ def main():
 
     site_base = obtener_site_base(session)
     data_hosts, route_pattern = obtener_informacion_sitio_dinamica(session, site_base)
-    player_domains = obtener_player_domains_dinamicos(session, data_hosts)
+    player_domains = obtener_player_domains_dinamicos(session, data_hosts, site_base)
 
     try:
         partidos_raw = obtener_partidos_futbol(session, data_hosts, site_base)
