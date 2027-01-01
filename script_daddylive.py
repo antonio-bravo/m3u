@@ -17,6 +17,7 @@ import re
 import os
 import sys
 import time
+import unicodedata
 from typing import List, Dict, Any, Tuple
 
 # Dominios candidatos con auto-fallback
@@ -66,6 +67,28 @@ def fetch_json(url: str, timeout: int = 12) -> Any:
         # Corregir posibles comas finales antes de llaves
         raw = re.sub(r",\s*([\]}])", r"\1", raw)
         return json.loads(raw)
+
+
+def fetch_text(url: str, timeout: int = 12) -> str:
+    """Descarga texto con las cabeceras requeridas por DaddyLive."""
+    ctx = get_ssl_context()
+    parts = urllib.parse.urlsplit(url)
+    origin = f"{parts.scheme}://{parts.netloc}"
+    headers = {
+        **HEADERS,
+        "Referer": f"{origin}/channel",
+        "X-Requested-With": "fetch",
+    }
+    req = urllib.request.Request(url, headers=headers)
+    with urllib.request.urlopen(req, timeout=timeout, context=ctx) as r:
+        return r.read().decode("utf-8", errors="ignore")
+
+
+def slugify_channel(name: str) -> str:
+    """Convierte el nombre al identificador usado por las rutas de canales."""
+    ascii_name = unicodedata.normalize("NFKD", name).encode("ascii", "ignore").decode("ascii")
+    slug = re.sub(r"[^A-Za-z0-9\-]+", "-", ascii_name)
+    return re.sub(r"-+", "-", slug).strip("-")
 
 
 def find_active_domain() -> str:
@@ -137,68 +160,46 @@ def extract_247_channels(base_domain: str) -> List[Dict[str, str]]:
     channels = []
     seen_urls = set()
 
-    # 1. Player 9: Canales directos HLS (.m3u8)
     try:
-        url_p9 = f"{base_domain}/player/player9.json"
-        print(f"📥 Descargando catálogo 24/7 de {url_p9}...")
-        p9_data = fetch_json(url_p9, timeout=15)
-        print(f"   -> {len(p9_data)} canales cargados desde Player 9.")
-        for item in p9_data:
-            name = item.get("name", "").strip()
-            stream_url = item.get("url", "").strip()
-            if not name or not stream_url or stream_url in seen_urls:
+        channel_page_url = f"{base_domain}/channel"
+        print(f"📥 Descargando catálogo 24/7 de {channel_page_url}...")
+        channel_html = fetch_text(channel_page_url, timeout=15)
+        token_match = re.search(r'var\s+CHJ\s*=\s*"([^"]+)"', channel_html)
+        lists_match = re.search(r'var\s+enabledLists\s*=\s*(\[[^\]]+\])', channel_html)
+        if not token_match or not lists_match:
+            raise ValueError("No se encontró el token o las listas dinámicas")
+
+        token = token_match.group(1)
+        list_ids = json.loads(lists_match.group(1).replace('"', '"'))
+
+        for list_id in list_ids:
+            data_url = (
+                f"{base_domain}/channel?action=chdata"
+                f"&l={urllib.parse.quote(list_id)}"
+                f"&t={urllib.parse.quote(token)}"
+            )
+            data = fetch_json(data_url, timeout=12)
+            if not isinstance(data, list):
                 continue
-            seen_urls.add(stream_url)
-            group = classify_channel(name, stream_url)
-            channels.append({
-                "id": f"dlhd_{len(channels)+1}",
-                "name": name,
-                "url": stream_url,
-                "logo": "",
-                "group": group
-            })
-    except Exception as e:
-        print(f"   [Error] Player 9: {e}")
 
-    # 2. Player 2: Canales ESPN
-    try:
-        url_p2 = f"{base_domain}/player/player2.json"
-        p2_data = fetch_json(url_p2, timeout=8)
-        print(f"   -> {len(p2_data)} canales cargados desde Player 2.")
-        for item in p2_data:
-            name = item.get("name", "").strip()
-            stream_url = item.get("url1") or item.get("url2") or ""
-            if name and stream_url and stream_url not in seen_urls:
+            for item in data:
+                name = item.get("name", "").strip()
+                channel_id = slugify_channel(name)
+                stream_url = f"{base_domain}/player/embed.php?id={urllib.parse.quote(channel_id)}"
+                if not name or not channel_id or stream_url in seen_urls:
+                    continue
                 seen_urls.add(stream_url)
                 channels.append({
                     "id": f"dlhd_{len(channels)+1}",
-                    "name": f"DaddyLive: {name}",
+                    "name": name,
                     "url": stream_url,
                     "logo": "",
-                    "group": "Deportes"
+                    "group": classify_channel(name, stream_url)
                 })
-    except Exception as e:
-        print(f"   [Error] Player 2: {e}")
 
-    # 3. Player 6: beIN Sports
-    try:
-        url_p6 = f"{base_domain}/player/player6.json"
-        p6_data = fetch_json(url_p6, timeout=8)
-        print(f"   -> {len(p6_data)} canales cargados desde Player 6.")
-        for item in p6_data:
-            name = item.get("name", "").strip()
-            stream_url = item.get("url1") or item.get("url2") or ""
-            if name and stream_url and stream_url not in seen_urls:
-                seen_urls.add(stream_url)
-                channels.append({
-                    "id": f"dlhd_{len(channels)+1}",
-                    "name": f"DaddyLive: {name}",
-                    "url": stream_url,
-                    "logo": "",
-                    "group": "Deportes"
-                })
+        print(f"   -> {len(channels)} canales cargados desde las listas dinámicas.")
     except Exception as e:
-        print(f"   [Error] Player 6: {e}")
+        print(f"   [Error] Catálogo dinámico: {e}")
 
     return channels
 
