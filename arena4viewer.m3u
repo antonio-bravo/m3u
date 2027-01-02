@@ -1,30 +1,54 @@
 #EXTM3U
-# Arena4Viewer - Actualizado: 2027-01-02 03:22:37
+# Arena4Viewer - Actualizado: 2027-01-02 11:21:41
 # Fuente: https://www.arena4viewer.in
 
 #EXTINF:-1 tvg-id="AV1" tvg-logo="" group-title="VACIO",AV1 
-http://127.0.0.1:6878/ace/getstream?id=d0e1a6380dc39814557b5ba404589d30679ead16
+http://127.0.0.1:6878/ace/getstream?id=249d1232183e723e026f7ec51023c5822256e3ce
 
 #EXTINF:-1 tvg-id="AV2" tvg-logo="" group-title="VACIO",AV2 
-http://127.0.0.1:6878/ace/getstream?id=b728f9b88b69c1893b070b3659d4901254ef32ed
+http://127.0.0.1:6878/ace/getstream?id=01c52b5bb76beab34cf2c72112c5e0911007cedc
 
 #EXTINF:-1 tvg-id="AV3" tvg-logo="" group-title="VACIO",AV3 
 http://127.0.0.1:6878/ace/getstream?id=55d02b3940db68dd135a7b1a054b509ef3858d2c
 
 #EXTINF:-1 tvg-id="AV4" tvg-logo="" group-title="VACIO",AV4 
-http://127.0.0.1:6878/ace/getstream?id=15852cecf1e0876f66d3c0de79781cf0739071f0
+http://127.0.0.1:6878/ace/getstream?id=7b0f97e8d2ec4dcbdd44a8f31f6953731c015eaa
 
 #EXTINF:-1 tvg-id="AV5" tvg-logo="" group-title="VACIO",AV5 
-http://127.0.0.1:6878/ace/getstream?id=b5f896829456913312c29e602cfbe1b97e2628b5
+http://127.0.0.1:6878/ace/getstream?id=b270594dac0252780d2836a2ead7898c15034925
 
 #EXTINF:-1 tvg-id="AV6" tvg-logo="" group-title="VACIO",AV6 
 http://127.0.0.1:6878/ace/getstream?id=ddbaea5fa3e707d2bd3f94b1dca30c1130f86783
 
 #EXTINF:-1 tvg-id="AV7" tvg-logo="" group-title="SOCCER",AV 7 - SOCCER - SPANISH LEAGUE - REAL SOCIEDAD-OSASUNA [02/01/2027 - 18:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=1e1e7dbb0bef4d470f81f748cee7bfbd1a09c8ce
+http://127.0.0.1:6878/ace/getstream?id=1c84ba900e71ef6b1a29594bd545d762c2c4350a
+
+#EXTINF:-1 tvg-id="AV7" tvg-logo="" group-title="SOCCER",AV 7 - SOCCER - SPANISH LEAGUE - VILLARREAL-SEVILLA FC [03/01/2027 - 14:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=1c84ba900e71ef6b1a29594bd545d762c2c4350a
+
+#EXTINF:-1 tvg-id="AV7" tvg-logo="" group-title="SOCCER",AV 7 - SOCCER - SPANISH LEAGUE - REAL MADRID-GETAFE [03/01/2027 - 16:15 CET]
+http://127.0.0.1:6878/ace/getstream?id=1c84ba900e71ef6b1a29594bd545d762c2c4350a
+
+#EXTINF:-1 tvg-id="AV7" tvg-logo="" group-title="SOCCER",AV 7 - SOCCER - SPANISH LEAGUE - RACING SANTANDER-ATHLETIC CLUB [03/01/2027 - 18:30 CET]
+http://127.0.0.1:6878/ace/getstream?id=1c84ba900e71ef6b1a29594bd545d762c2c4350a
+
+#EXTINF:-1 tvg-id="AV7" tvg-logo="" group-title="SOCCER",AV 7 - SOCCER - SPANISH LEAGUE - CELTA-DEPORTIVO [03/01/2027 - 21:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=1c84ba900e71ef6b1a29594bd545d762c2c4350a
 
 #EXTINF:-1 tvg-id="AV8" tvg-logo="" group-title="SOCCER",AV 8 - SOCCER - SPANISH LEAGUE - REAL SOCIEDAD-OSASUNA [02/01/2027 - 18:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=ddd884f86c37903653289331408e3d7dd0651ebc
+http://127.0.0.1:6878/ace/getstream?id=29d8da6d849f37d694a2b84fca30acbf90fae357
+
+#EXTINF:-1 tvg-id="AV8" tvg-logo="" group-title="SOCCER",AV 8 - SOCCER - SPANISH LEAGUE - VILLARREAL-SEVILLA FC [03/01/2027 - 14:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=29d8da6d849f37d694a2b84fca30acbf90fae357
+
+#EXTINF:-1 tvg-id="AV8" tvg-logo="" group-title="SOCCER",AV 8 - SOCCER - SPANISH LEAGUE - REAL MADRID-GETAFE [03/01/2027 - 16:15 CET]
+http://127.0.0.1:6878/ace/getstream?id=29d8da6d849f37d694a2b84fca30acbf90fae357
+
+#EXTINF:-1 tvg-id="AV8" tvg-logo="" group-title="SOCCER",AV 8 - SOCCER - SPANISH LEAGUE - RACING SANTANDER-ATHLETIC CLUB [03/01/2027 - 18:30 CET]
+http://127.0.0.1:6878/ace/getstream?id=29d8da6d849f37d694a2b84fca30acbf90fae357
+
+#EXTINF:-1 tvg-id="AV8" tvg-logo="" group-title="SOCCER",AV 8 - SOCCER - SPANISH LEAGUE - CELTA-DEPORTIVO [03/01/2027 - 21:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=29d8da6d849f37d694a2b84fca30acbf90fae357
 
 #EXTINF:-1 tvg-id="AV9" tvg-logo="" group-title="VACIO",AV9 
 http://127.0.0.1:6878/ace/getstream?id=256ad4cae5d7fc4474413e2383becdcedb4ef328
@@ -32,10 +56,10 @@ http://127.0.0.1:6878/ace/getstream?id=256ad4cae5d7fc4474413e2383becdcedb4ef328
 #EXTINF:-1 tvg-id="AV10" tvg-logo="" group-title="VACIO",AV10 
 http://127.0.0.1:6878/ace/getstream?id=0450cfe843d17850f0f007935f622ab5e367dbf8
 
-#EXTINF:-1 tvg-id="AV11" tvg-logo="" group-title="SOCCER",AV 11 - SOCCER - ENGLISH PREMIER LEAGUE - BRIGHTON-MANCHESTER UNITED [02/01/2027 - 13:30 CET]
+#EXTINF:-1 tvg-id="AV11" tvg-logo="" group-title="VACIO",AV11 
 http://127.0.0.1:6878/ace/getstream?id=5ff2b3e747cab7934d96df3f60e91703596130b0
 
-#EXTINF:-1 tvg-id="AV12" tvg-logo="" group-title="SOCCER",AV 12 - SOCCER - ENGLISH PREMIER LEAGUE - BRIGHTON-MANCHESTER UNITED [02/01/2027 - 13:30 CET]
+#EXTINF:-1 tvg-id="AV12" tvg-logo="" group-title="VACIO",AV12 
 http://127.0.0.1:6878/ace/getstream?id=10004a01b4ea9b0b8e83638108599c2c37ec649d
 
 #EXTINF:-1 tvg-id="AV13" tvg-logo="" group-title="VACIO",AV13 
@@ -44,23 +68,23 @@ http://127.0.0.1:6878/ace/getstream?id=ca4c740884a8ef8d1ddd4bc798cabdc4e0f7bb93
 #EXTINF:-1 tvg-id="AV14" tvg-logo="" group-title="VACIO",AV14 
 http://127.0.0.1:6878/ace/getstream?id=8a832152e45dd5c775744336b7dcf0e41f2a851c
 
-#EXTINF:-1 tvg-id="AV15" tvg-logo="" group-title="SOCCER",AV 15 - SOCCER - ITALIAN LEAGUE - MONZA-AC MILAN [02/01/2027 - 20:45 CET]
+#EXTINF:-1 tvg-id="AV15" tvg-logo="" group-title="BASKETBALL",AV 15 - BASKETBALL - SPANISH LEAGUE - VALENCIA BASKET-REAL MADRID BALONCETO [04/01/2027 - 20:00 CET]
 http://127.0.0.1:6878/ace/getstream?id=e88d527a51ec7de63cc9383f16ff4fd94dde2de5
 
-#EXTINF:-1 tvg-id="AV16" tvg-logo="" group-title="SOCCER",AV 16 - SOCCER - ITALIAN LEAGUE - MONZA-AC MILAN [02/01/2027 - 20:45 CET]
+#EXTINF:-1 tvg-id="AV16" tvg-logo="" group-title="BASKETBALL",AV 16 - BASKETBALL - SPANISH LEAGUE - VALENCIA BASKET-REAL MADRID BALONCETO [04/01/2027 - 20:00 CET]
 http://127.0.0.1:6878/ace/getstream?id=1c5268027b75c59b8df4bebd4cc66ea2355086ed
 
 #EXTINF:-1 tvg-id="AV17" tvg-logo="" group-title="VACIO",AV17 
-http://127.0.0.1:6878/ace/getstream?id=6de7764bf0f6cd94dc858413dec16807a3dd29ea
+http://127.0.0.1:6878/ace/getstream?id=96d92d5aac52b606c423a1353e46a3640e6f1a9f
 
 #EXTINF:-1 tvg-id="AV18" tvg-logo="" group-title="VACIO",AV18 
 http://127.0.0.1:6878/ace/getstream?id=af85c801f14e814d30a6449c591edb489329ce9d
 
 #EXTINF:-1 tvg-id="AV19" tvg-logo="" group-title="VACIO",AV19 
-http://127.0.0.1:6878/ace/getstream?id=8800c9caefe80f98927c29697b0510b7c52778a2
+http://127.0.0.1:6878/ace/getstream?id=47160ba2811b9704d0f23c75d75ce55b19e551ab
 
 #EXTINF:-1 tvg-id="AV20" tvg-logo="" group-title="VACIO",AV20 
-http://127.0.0.1:6878/ace/getstream?id=00ca63adffcb11487a14f11aa875c5cbb04874dc
+http://127.0.0.1:6878/ace/getstream?id=43131c2af2100b158d90d630e010e897159adc4c
 
 #EXTINF:-1 tvg-id="AV21" tvg-logo="" group-title="VACIO",AV21 
 http://127.0.0.1:6878/ace/getstream?id=2a882697c1122e0b96e7d8751ead9c3633bee2da
@@ -69,10 +93,10 @@ http://127.0.0.1:6878/ace/getstream?id=2a882697c1122e0b96e7d8751ead9c3633bee2da
 http://127.0.0.1:6878/ace/getstream?id=43d5330ee399cbd02d2ec5ea1a89bee2f093158c
 
 #EXTINF:-1 tvg-id="AV23" tvg-logo="" group-title="VACIO",AV23 
-http://127.0.0.1:6878/ace/getstream?id=b1f28dde9011539b5820729d02fe6742bab11af4
+http://127.0.0.1:6878/ace/getstream?id=43bff902f5caee547b0efa9e409e0ec5baaf4952
 
 #EXTINF:-1 tvg-id="AV24" tvg-logo="" group-title="VACIO",AV24 
-http://127.0.0.1:6878/ace/getstream?id=0f8bcaa894b356af3668185c53c2f51b7c17d61f
+http://127.0.0.1:6878/ace/getstream?id=9d4be936ff7b8afb564a56451fa0d26f0c9e8296
 
 #EXTINF:-1 tvg-id="AV25" tvg-logo="" group-title="VACIO",AV25 
 http://127.0.0.1:6878/ace/getstream?id=f8b0eae8fda973cf426311541d1668aa592f0a8c
@@ -96,33 +120,33 @@ http://127.0.0.1:6878/ace/getstream?id=7bd9d072b65919352bda907b472961641e6e2930
 http://127.0.0.1:6878/ace/getstream?id=7a8c26ece4d1ce106225a2bc66260f6a5b9be913
 
 #EXTINF:-1 tvg-id="AV32" tvg-logo="" group-title="VACIO",AV32 
-http://127.0.0.1:6878/ace/getstream?id=57ce9531eec9d0a9cee95b472b9162358dd4db05
+http://127.0.0.1:6878/ace/getstream?id=e6487241f2c4568fea1d5c7fc1f6b778a9323526
 
 #EXTINF:-1 tvg-id="AV33" tvg-logo="" group-title="VACIO",AV33 
-http://127.0.0.1:6878/ace/getstream?id=be44c3064143fe25d72982f89841dd166d0517dc
+http://127.0.0.1:6878/ace/getstream?id=a85e7e4e663910ee1d5b166335277c6d2b63bb9c
 
-#EXTINF:-1 tvg-id="AV34" tvg-logo="" group-title="CYCLING",AV 34 - CYCLING - X2O TROFEE CYCLOCROSS - BAAL / GP SVEN NYS - WOMEN [01/01/2027 - 13:45 CET]
+#EXTINF:-1 tvg-id="AV34" tvg-logo="" group-title="CYCLING",AV 34 - CYCLING - SUPERPRESTIGE CYCLOCROSS - (BELGICA) WOMEN RACE [02/01/2027 - 13:40 CET]
 http://127.0.0.1:6878/ace/getstream?id=c86a645257052206ef3a6b70e8c1519e0b6642a4
 
-#EXTINF:-1 tvg-id="AV34" tvg-logo="" group-title="CYCLING",AV 34 - CYCLING - X2O TROFEE CYCLOCROSS - BAAL / GP SVEN NYS - MEN [01/01/2027 - 15:00 CET]
+#EXTINF:-1 tvg-id="AV34" tvg-logo="" group-title="CYCLING",AV 34 - CYCLING - SUPERPRESTIGE CYCLOCROSS - (BELGIUM) MEN RACE [02/01/2027 - 15:10 CET]
 http://127.0.0.1:6878/ace/getstream?id=c86a645257052206ef3a6b70e8c1519e0b6642a4
 
-#EXTINF:-1 tvg-id="AV34" tvg-logo="" group-title="CYCLING",AV 34 - CYCLING - SUPERPRESTIGE CYCLOCROSS - GULLEGEM - WOMEN [02/01/2027 - 13:40 CET]
+#EXTINF:-1 tvg-id="AV34" tvg-logo="" group-title="CYCLING",AV 34 - CYCLING - CYCLOCROSS WORLDCUP - (BELGIUM) WOMEN RACE [03/01/2027 - 14:10 CET]
 http://127.0.0.1:6878/ace/getstream?id=c86a645257052206ef3a6b70e8c1519e0b6642a4
 
-#EXTINF:-1 tvg-id="AV34" tvg-logo="" group-title="CYCLING",AV 34 - CYCLING - SUPERPRESTIGE CYCLOCROSS - GULLEGEM - MEN [02/01/2027 - 15:10 CET]
+#EXTINF:-1 tvg-id="AV34" tvg-logo="" group-title="CYCLING",AV 34 - CYCLING - CYCLOCROSS WORLDCUP - ZONHOVEN (BELGIUM) MEN RACE [03/01/2027 - 15:00 CET]
 http://127.0.0.1:6878/ace/getstream?id=c86a645257052206ef3a6b70e8c1519e0b6642a4
 
-#EXTINF:-1 tvg-id="AV35" tvg-logo="" group-title="CYCLING",AV 35 - CYCLING - X2O TROFEE CYCLOCROSS - BAAL / GP SVEN NYS - WOMEN [01/01/2027 - 13:45 CET]
+#EXTINF:-1 tvg-id="AV35" tvg-logo="" group-title="CYCLING",AV 35 - CYCLING - SUPERPRESTIGE CYCLOCROSS - (BELGICA) WOMEN RACE [02/01/2027 - 13:40 CET]
 http://127.0.0.1:6878/ace/getstream?id=747e86f40c533b414f2299132aa2e04794eb233d
 
-#EXTINF:-1 tvg-id="AV35" tvg-logo="" group-title="CYCLING",AV 35 - CYCLING - X2O TROFEE CYCLOCROSS - BAAL / GP SVEN NYS - MEN [01/01/2027 - 15:00 CET]
+#EXTINF:-1 tvg-id="AV35" tvg-logo="" group-title="CYCLING",AV 35 - CYCLING - SUPERPRESTIGE CYCLOCROSS - (BELGIUM) MEN RACE [02/01/2027 - 15:10 CET]
 http://127.0.0.1:6878/ace/getstream?id=747e86f40c533b414f2299132aa2e04794eb233d
 
-#EXTINF:-1 tvg-id="AV35" tvg-logo="" group-title="CYCLING",AV 35 - CYCLING - SUPERPRESTIGE CYCLOCROSS - GULLEGEM - WOMEN [02/01/2027 - 13:40 CET]
+#EXTINF:-1 tvg-id="AV35" tvg-logo="" group-title="CYCLING",AV 35 - CYCLING - CYCLOCROSS WORLDCUP - (BELGIUM) WOMEN RACE [03/01/2027 - 14:10 CET]
 http://127.0.0.1:6878/ace/getstream?id=747e86f40c533b414f2299132aa2e04794eb233d
 
-#EXTINF:-1 tvg-id="AV35" tvg-logo="" group-title="CYCLING",AV 35 - CYCLING - SUPERPRESTIGE CYCLOCROSS - GULLEGEM - MEN [02/01/2027 - 15:10 CET]
+#EXTINF:-1 tvg-id="AV35" tvg-logo="" group-title="CYCLING",AV 35 - CYCLING - CYCLOCROSS WORLDCUP - ZONHOVEN (BELGIUM) MEN RACE [03/01/2027 - 15:00 CET]
 http://127.0.0.1:6878/ace/getstream?id=747e86f40c533b414f2299132aa2e04794eb233d
 
 #EXTINF:-1 tvg-id="AV36" tvg-logo="" group-title="VACIO",AV36 
@@ -153,10 +177,10 @@ http://127.0.0.1:6878/ace/getstream?id=97239e41ac9557a57522f5f6425d7628858629af
 http://127.0.0.1:6878/ace/getstream?id=84d4a97e05e2bd5885eb9b0bc07aa95e8f4f079d
 
 #EXTINF:-1 tvg-id="AV45" tvg-logo="" group-title="VACIO",AV45 
-http://127.0.0.1:6878/ace/getstream?id=a145b50f28f98e32d99bc71a0844d2e42c4bc844
+http://127.0.0.1:6878/ace/getstream?id=1437bdf7c96d94598416fa86700706b0e2a12653
 
 #EXTINF:-1 tvg-id="AV46" tvg-logo="" group-title="VACIO",AV46 
-http://127.0.0.1:6878/ace/getstream?id=11a5757ade4845e9aa1c7821e80f403bdee447cc
+http://127.0.0.1:6878/ace/getstream?id=4f3f216005ea405b9be7feed6f3c7c0efae4aa9b
 
 #EXTINF:-1 tvg-id="AV47" tvg-logo="" group-title="VACIO",AV47 
 http://127.0.0.1:6878/ace/getstream?id=14484825d9a568e0de0624ac2b6119d5c640eb21
@@ -171,10 +195,10 @@ http://127.0.0.1:6878/ace/getstream?id=efc4960e2db6c451893cfd159779a32e944392db
 http://127.0.0.1:6878/ace/getstream?id=103960d205a386d093beb4b220ca94d0050aea1e
 
 #EXTINF:-1 tvg-id="AV51" tvg-logo="" group-title="VACIO",AV51 
-http://127.0.0.1:6878/ace/getstream?id=a437c5c401d6d76f7527f67faba0b26a5a8031f2
+http://127.0.0.1:6878/ace/getstream?id=17473e40117baa71d5bd506d8ccca8f08767b2a7
 
 #EXTINF:-1 tvg-id="AV52" tvg-logo="" group-title="VACIO",AV52 
-http://127.0.0.1:6878/ace/getstream?id=1c0f4f88ea6fb3b163c1d26202c31d26ed5d310e
+http://127.0.0.1:6878/ace/getstream?id=c8b82c3c359087ff13821e5f5d9b2c9b8bc07434
 
 #EXTINF:-1 tvg-id="AV53" tvg-logo="" group-title="VACIO",AV53 
 http://127.0.0.1:6878/ace/getstream?id=a7cd1708631b7a3f8ed689a27cd460a93aaa34da
@@ -218,29 +242,65 @@ http://127.0.0.1:6878/ace/getstream?id=0f4128dfadd0d4a1af293a0729991b5f49c10007
 #EXTINF:-1 tvg-id="AV66" tvg-logo="" group-title="VACIO",AV66 
 http://127.0.0.1:6878/ace/getstream?id=8308bca81e6e712089b1b42b4a4cc29f7cb2c0d0
 
-#EXTINF:-1 tvg-id="AV67" tvg-logo="" group-title="SOCCER",AV 67 - SOCCER - PRIMERA FEDERACION - MIRANDES-CULTURAL LEONESA [02/01/2027 - 13:00 CET]
+#EXTINF:-1 tvg-id="AV67" tvg-logo="" group-title="SOCCER",AV 67 - SOCCER - 1ST REF - MIRANDES-CULTURAL LEONESA [02/01/2027 - 13:00 CET]
 http://127.0.0.1:6878/ace/getstream?id=57eb4b35991ecd21af01ceadfad3fc5e8888944a
 
-#EXTINF:-1 tvg-id="AV67" tvg-logo="" group-title="SOCCER",AV 67 - SOCCER - PRIMERA FEDERACION - RM CASTILLA-EUROPA [02/01/2027 - 16:30 CET]
+#EXTINF:-1 tvg-id="AV67" tvg-logo="" group-title="SOCCER",AV 67 - SOCCER - 1ST REF - RM CASTILLA-CE EUROPA [02/01/2027 - 16:30 CET]
 http://127.0.0.1:6878/ace/getstream?id=57eb4b35991ecd21af01ceadfad3fc5e8888944a
 
-#EXTINF:-1 tvg-id="AV67" tvg-logo="" group-title="SOCCER",AV 67 - SOCCER - PRIMERA FEDERACION - UNIONISTAS-LOGROÃ‘ES [02/01/2027 - 18:45 CET]
+#EXTINF:-1 tvg-id="AV67" tvg-logo="" group-title="SOCCER",AV 67 - SOCCER - 1ST REF - UNIONISTAS-UD LOGROÑES [02/01/2027 - 18:45 CET]
 http://127.0.0.1:6878/ace/getstream?id=57eb4b35991ecd21af01ceadfad3fc5e8888944a
 
-#EXTINF:-1 tvg-id="AV67" tvg-logo="" group-title="SOCCER",AV 67 - SOCCER - PRIMERA FEDERACION - HERCULES-ALCORCON [02/01/2027 - 21:00 CET]
+#EXTINF:-1 tvg-id="AV67" tvg-logo="" group-title="SOCCER",AV 67 - SOCCER - 1ST REF - HERCULES-ALCORCÃ“N [02/01/2027 - 21:00 CET]
 http://127.0.0.1:6878/ace/getstream?id=57eb4b35991ecd21af01ceadfad3fc5e8888944a
 
-#EXTINF:-1 tvg-id="AV68" tvg-logo="" group-title="SOCCER",AV 68 - SOCCER - PRIMERA FEDERACION - MIRANDES-CULTURAL LEONESA [02/01/2027 - 13:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=183840022cdfce258c512000552559143b76f11f
+#EXTINF:-1 tvg-id="AV67" tvg-logo="" group-title="SOCCER",AV 67 - SOCCER - 1ST REF - FC CARTAGENA-HUESCA [03/01/2027 - 12:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=57eb4b35991ecd21af01ceadfad3fc5e8888944a
 
-#EXTINF:-1 tvg-id="AV68" tvg-logo="" group-title="SOCCER",AV 68 - SOCCER - PRIMERA FEDERACION - RM CASTILLA-EUROPA [02/01/2027 - 16:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=183840022cdfce258c512000552559143b76f11f
+#EXTINF:-1 tvg-id="AV67" tvg-logo="" group-title="SOCCER",AV 67 - SOCCER - 1ST REF - ALGECIRAS CF-REAL ZARAGOZA [03/01/2027 - 16:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=57eb4b35991ecd21af01ceadfad3fc5e8888944a
 
-#EXTINF:-1 tvg-id="AV68" tvg-logo="" group-title="SOCCER",AV 68 - SOCCER - PRIMERA FEDERACION - UNIONISTAS-LOGROÃ‘ES [02/01/2027 - 18:45 CET]
-http://127.0.0.1:6878/ace/getstream?id=183840022cdfce258c512000552559143b76f11f
+#EXTINF:-1 tvg-id="AV67" tvg-logo="" group-title="SOCCER",AV 67 - SOCCER - 1ST REF - SANT ANDREU-REAL JAEN [03/01/2027 - 18:15 CET]
+http://127.0.0.1:6878/ace/getstream?id=57eb4b35991ecd21af01ceadfad3fc5e8888944a
 
-#EXTINF:-1 tvg-id="AV68" tvg-logo="" group-title="SOCCER",AV 68 - SOCCER - PRIMERA FEDERACION - HERCULES-ALCORCON [02/01/2027 - 21:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=183840022cdfce258c512000552559143b76f11f
+#EXTINF:-1 tvg-id="AV67" tvg-logo="" group-title="SOCCER",AV 67 - SOCCER - 1ST REF - BARAKALDO-AD MERIDA [03/01/2027 - 20:30 CET]
+http://127.0.0.1:6878/ace/getstream?id=57eb4b35991ecd21af01ceadfad3fc5e8888944a
+
+#EXTINF:-1 tvg-id="AV67" tvg-logo="" group-title="SOCCER",AV 67 - SOCCER - 1ST REF - BILBAO ATHLETIC-LUGO [04/01/2027 - 19:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=57eb4b35991ecd21af01ceadfad3fc5e8888944a
+
+#EXTINF:-1 tvg-id="AV67" tvg-logo="" group-title="SOCCER",AV 67 - SOCCER - 1ST REF - REAL MURCIA-VILLARREAL B [04/01/2027 - 21:15 CET]
+http://127.0.0.1:6878/ace/getstream?id=57eb4b35991ecd21af01ceadfad3fc5e8888944a
+
+#EXTINF:-1 tvg-id="AV68" tvg-logo="" group-title="SOCCER",AV 68 - SOCCER - 1ST REF - MIRANDES-CULTURAL LEONESA [02/01/2027 - 13:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=f6953f55d8bc785aead6505f1f8e9c408f292ea2
+
+#EXTINF:-1 tvg-id="AV68" tvg-logo="" group-title="SOCCER",AV 68 - SOCCER - 1ST REF - RM CASTILLA-CE EUROPA [02/01/2027 - 16:30 CET]
+http://127.0.0.1:6878/ace/getstream?id=f6953f55d8bc785aead6505f1f8e9c408f292ea2
+
+#EXTINF:-1 tvg-id="AV68" tvg-logo="" group-title="SOCCER",AV 68 - SOCCER - 1ST REF - UNIONISTAS-UD LOGROÑES [02/01/2027 - 18:45 CET]
+http://127.0.0.1:6878/ace/getstream?id=f6953f55d8bc785aead6505f1f8e9c408f292ea2
+
+#EXTINF:-1 tvg-id="AV68" tvg-logo="" group-title="SOCCER",AV 68 - SOCCER - 1ST REF - HERCULES-ALCORCÃ“N [02/01/2027 - 21:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=f6953f55d8bc785aead6505f1f8e9c408f292ea2
+
+#EXTINF:-1 tvg-id="AV68" tvg-logo="" group-title="SOCCER",AV 68 - SOCCER - 1ST REF - FC CARTAGENA-HUESCA [03/01/2027 - 12:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=f6953f55d8bc785aead6505f1f8e9c408f292ea2
+
+#EXTINF:-1 tvg-id="AV68" tvg-logo="" group-title="SOCCER",AV 68 - SOCCER - 1ST REF - ALGECIRAS CF-REAL ZARAGOZA [03/01/2027 - 16:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=f6953f55d8bc785aead6505f1f8e9c408f292ea2
+
+#EXTINF:-1 tvg-id="AV68" tvg-logo="" group-title="SOCCER",AV 68 - SOCCER - 1ST REF - SANT ANDREU-REAL JAEN [03/01/2027 - 18:15 CET]
+http://127.0.0.1:6878/ace/getstream?id=f6953f55d8bc785aead6505f1f8e9c408f292ea2
+
+#EXTINF:-1 tvg-id="AV68" tvg-logo="" group-title="SOCCER",AV 68 - SOCCER - 1ST REF - BARAKALDO-AD MERIDA [03/01/2027 - 20:30 CET]
+http://127.0.0.1:6878/ace/getstream?id=f6953f55d8bc785aead6505f1f8e9c408f292ea2
+
+#EXTINF:-1 tvg-id="AV68" tvg-logo="" group-title="SOCCER",AV 68 - SOCCER - 1ST REF - BILBAO ATHLETIC-LUGO [04/01/2027 - 19:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=f6953f55d8bc785aead6505f1f8e9c408f292ea2
+
+#EXTINF:-1 tvg-id="AV68" tvg-logo="" group-title="SOCCER",AV 68 - SOCCER - 1ST REF - REAL MURCIA-VILLARREAL B [04/01/2027 - 21:15 CET]
+http://127.0.0.1:6878/ace/getstream?id=f6953f55d8bc785aead6505f1f8e9c408f292ea2
 
 #EXTINF:-1 tvg-id="AV69" tvg-logo="" group-title="VACIO",AV69 
 http://127.0.0.1:6878/ace/getstream?id=95ced66c1268717c19c1e3e020e3b23b0f02e504
@@ -251,10 +311,10 @@ http://127.0.0.1:6878/ace/getstream?id=bb3e741aabbff89d7742f85c11630bef23a0c39d
 #EXTINF:-1 tvg-id="AV71" tvg-logo="" group-title="VACIO",AV71 
 http://127.0.0.1:6878/ace/getstream?id=3d225a957a38de94dcc6801538bbe6d1d185d8cc
 
-#EXTINF:-1 tvg-id="AV72" tvg-logo="" group-title="SOCCER",AV 72 - SOCCER - ITALIAN LEAGUE - MONZA-AC MILAN [02/01/2027 - 20:45 CET]
+#EXTINF:-1 tvg-id="AV72" tvg-logo="" group-title="BASKETBALL",AV 72 - BASKETBALL - SPANISH LEAGUE - VALENCIA BASKET-REAL MADRID BALONCETO [04/01/2027 - 20:00 CET]
 http://127.0.0.1:6878/ace/getstream?id=4ba0f2df9f0d26bc52be38e5f1540a9bddc6a926
 
-#EXTINF:-1 tvg-id="AV73" tvg-logo="" group-title="SOCCER",AV 73 - SOCCER - ITALIAN LEAGUE - MONZA-AC MILAN [02/01/2027 - 20:45 CET]
+#EXTINF:-1 tvg-id="AV73" tvg-logo="" group-title="BASKETBALL",AV 73 - BASKETBALL - SPANISH LEAGUE - VALENCIA BASKET-REAL MADRID BALONCETO [04/01/2027 - 20:00 CET]
 http://127.0.0.1:6878/ace/getstream?id=6d18622c8e610ac89103797d814d32e2369b7f79
 
 #EXTINF:-1 tvg-id="AV74" tvg-logo="" group-title="VACIO",AV74 
@@ -275,92 +335,188 @@ http://127.0.0.1:6878/ace/getstream?id=6f02acfff801293b7b64b377533dc8676294c479
 #EXTINF:-1 tvg-id="AV79" tvg-logo="" group-title="VACIO",AV79 
 http://127.0.0.1:6878/ace/getstream?id=9769aadd250b0701c0bcda94a407f9a2bcc9e207
 
-#EXTINF:-1 tvg-id="AV80" tvg-logo="" group-title="SOCCER",AV 80 - SOCCER - SPANISH LEAGUE - RAYO VALLECANO-ATLETICO MADRID [02/01/2027 - 14:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=9586d1349312c0e7dd9090d6218f84f9f65392ad
+#EXTINF:-1 tvg-id="AV80" tvg-logo="" group-title="SOCCER",AV 80 - SOCCER - SPANISH LEAGUE - RAYO VALLECANO-AT: MADRID [02/01/2027 - 14:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=fa65d52c0a29174f2035507a30f94dd41c567419
 
-#EXTINF:-1 tvg-id="AV80" tvg-logo="" group-title="SOCCER",AV 80 - SOCCER - SPANISH LEAGUE - LEVANTE-VALENCIA [02/01/2027 - 16:15 CET]
-http://127.0.0.1:6878/ace/getstream?id=9586d1349312c0e7dd9090d6218f84f9f65392ad
+#EXTINF:-1 tvg-id="AV80" tvg-logo="" group-title="SOCCER",AV 80 - SOCCER - SPANISH LEAGUE - LEVANTE-VALENCIA CF [02/01/2027 - 16:15 CET]
+http://127.0.0.1:6878/ace/getstream?id=fa65d52c0a29174f2035507a30f94dd41c567419
 
-#EXTINF:-1 tvg-id="AV80" tvg-logo="" group-title="SOCCER",AV 80 - SOCCER - SPANISH LEAGUE - ESPANYOL-BARCELONA [02/01/2027 - 21:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=9586d1349312c0e7dd9090d6218f84f9f65392ad
+#EXTINF:-1 tvg-id="AV80" tvg-logo="" group-title="SOCCER",AV 80 - SOCCER - SPANISH LEAGUE - ESPANYOL-FC BARCELONA [02/01/2027 - 21:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=fa65d52c0a29174f2035507a30f94dd41c567419
 
-#EXTINF:-1 tvg-id="AV81" tvg-logo="" group-title="SOCCER",AV 81 - SOCCER - SPANISH LEAGUE - RAYO VALLECANO-ATLETICO MADRID [02/01/2027 - 14:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=5b2a5ede1ace7f0cec7a50bbb19981856ec4964b
+#EXTINF:-1 tvg-id="AV80" tvg-logo="" group-title="SOCCER",AV 80 - SOCCER - SPANISH LEAGUE - MALAGA-ELCHE [03/01/2027 - 18:30 CET]
+http://127.0.0.1:6878/ace/getstream?id=fa65d52c0a29174f2035507a30f94dd41c567419
 
-#EXTINF:-1 tvg-id="AV81" tvg-logo="" group-title="SOCCER",AV 81 - SOCCER - SPANISH LEAGUE - LEVANTE-VALENCIA [02/01/2027 - 16:15 CET]
-http://127.0.0.1:6878/ace/getstream?id=5b2a5ede1ace7f0cec7a50bbb19981856ec4964b
+#EXTINF:-1 tvg-id="AV80" tvg-logo="" group-title="SOCCER",AV 80 - SOCCER - SPANISH LEAGUE - REAL BETIS-ALAVÃ‰S [04/01/2027 - 21:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=fa65d52c0a29174f2035507a30f94dd41c567419
 
-#EXTINF:-1 tvg-id="AV81" tvg-logo="" group-title="SOCCER",AV 81 - SOCCER - SPANISH LEAGUE - ESPANYOL-BARCELONA [02/01/2027 - 21:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=5b2a5ede1ace7f0cec7a50bbb19981856ec4964b
+#EXTINF:-1 tvg-id="AV81" tvg-logo="" group-title="SOCCER",AV 81 - SOCCER - SPANISH LEAGUE - RAYO VALLECANO-AT: MADRID [02/01/2027 - 14:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=dbc7248acd28774541173f6ed30cbd51d13e08be
+
+#EXTINF:-1 tvg-id="AV81" tvg-logo="" group-title="SOCCER",AV 81 - SOCCER - SPANISH LEAGUE - LEVANTE-VALENCIA CF [02/01/2027 - 16:15 CET]
+http://127.0.0.1:6878/ace/getstream?id=dbc7248acd28774541173f6ed30cbd51d13e08be
+
+#EXTINF:-1 tvg-id="AV81" tvg-logo="" group-title="SOCCER",AV 81 - SOCCER - SPANISH LEAGUE - ESPANYOL-FC BARCELONA [02/01/2027 - 21:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=dbc7248acd28774541173f6ed30cbd51d13e08be
+
+#EXTINF:-1 tvg-id="AV81" tvg-logo="" group-title="SOCCER",AV 81 - SOCCER - SPANISH LEAGUE - MALAGA-ELCHE [03/01/2027 - 18:30 CET]
+http://127.0.0.1:6878/ace/getstream?id=dbc7248acd28774541173f6ed30cbd51d13e08be
+
+#EXTINF:-1 tvg-id="AV81" tvg-logo="" group-title="SOCCER",AV 81 - SOCCER - SPANISH LEAGUE - REAL BETIS-ALAVÃ‰S [04/01/2027 - 21:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=dbc7248acd28774541173f6ed30cbd51d13e08be
 
 #EXTINF:-1 tvg-id="AV82" tvg-logo="" group-title="VACIO",AV82 
-http://127.0.0.1:6878/ace/getstream?id=15790b6889e74ba5fa887ae4a4881ddfabc0f05f
+http://127.0.0.1:6878/ace/getstream?id=d0d124e4974dca075154ccaf94e26b6be01b98ae
 
 #EXTINF:-1 tvg-id="AV83" tvg-logo="" group-title="VACIO",AV83 
-http://127.0.0.1:6878/ace/getstream?id=0911b4367bbc98e9e4cdc21dbd4cfa6e1ac294dd
+http://127.0.0.1:6878/ace/getstream?id=15689d0fcb3fa8f39738b8dfb75920b6bddfaa05
 
 #EXTINF:-1 tvg-id="AV84" tvg-logo="" group-title="VACIO",AV84 
 http://127.0.0.1:6878/ace/getstream?id=4eebe422997f06d1b4cb4ef61577338a42947d42
 
-#EXTINF:-1 tvg-id="AV85" tvg-logo="" group-title="SOCCER",AV 85 - SOCCER - SPANISH 2ND DIVISION - EIBAR-REAL SOCIEDAD B [02/01/2027 - 14:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=0e716c1089c911cf0fc531dd111c88a017d94a6a
+#EXTINF:-1 tvg-id="AV85" tvg-logo="" group-title="SOCCER",AV 85 - SOCCER - SPANISH LEAGUE 2 - EIBAR-REAL SOCIEDAD B [02/01/2027 - 14:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=4ec1a0823be8bfe40426fdec515b3ff8f7a701e9
 
-#EXTINF:-1 tvg-id="AV85" tvg-logo="" group-title="SOCCER",AV 85 - SOCCER - SPANISH 2ND DIVISION - GIRONA-SABADELL [02/01/2027 - 16:15 CET]
-http://127.0.0.1:6878/ace/getstream?id=0e716c1089c911cf0fc531dd111c88a017d94a6a
+#EXTINF:-1 tvg-id="AV85" tvg-logo="" group-title="SOCCER",AV 85 - SOCCER - SPANISH LEAGUE 2 - GIRONA-SABADELL [02/01/2027 - 16:15 CET]
+http://127.0.0.1:6878/ace/getstream?id=4ec1a0823be8bfe40426fdec515b3ff8f7a701e9
 
-#EXTINF:-1 tvg-id="AV85" tvg-logo="" group-title="SOCCER",AV 85 - SOCCER - SPANISH 2ND DIVISION - REAL VALLADOLID-BURGOS [02/01/2027 - 18:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=0e716c1089c911cf0fc531dd111c88a017d94a6a
+#EXTINF:-1 tvg-id="AV85" tvg-logo="" group-title="SOCCER",AV 85 - SOCCER - SPANISH LEAGUE 2 - REAL VALLADOLID-BURGOS CF [02/01/2027 - 18:30 CET]
+http://127.0.0.1:6878/ace/getstream?id=4ec1a0823be8bfe40426fdec515b3ff8f7a701e9
 
-#EXTINF:-1 tvg-id="AV85" tvg-logo="" group-title="SOCCER",AV 85 - SOCCER - SPANISH 2ND DIVISION - GRANADA-ALMERIA [02/01/2027 - 21:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=0e716c1089c911cf0fc531dd111c88a017d94a6a
+#EXTINF:-1 tvg-id="AV85" tvg-logo="" group-title="SOCCER",AV 85 - SOCCER - SPANISH LEAGUE 2 - GRANADA CF-UD ALMERIA [02/01/2027 - 21:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=4ec1a0823be8bfe40426fdec515b3ff8f7a701e9
 
-#EXTINF:-1 tvg-id="AV86" tvg-logo="" group-title="SOCCER",AV 86 - SOCCER - SPANISH 2ND DIVISION - EIBAR-REAL SOCIEDAD B [02/01/2027 - 14:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=143365f98dbe6c62d0be1e48403f2a31a060e725
+#EXTINF:-1 tvg-id="AV85" tvg-logo="" group-title="SOCCER",AV 85 - SOCCER - SPANISH LEAGUE 2 - CORDOBA-FC ANDORRA [03/01/2027 - 14:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=4ec1a0823be8bfe40426fdec515b3ff8f7a701e9
 
-#EXTINF:-1 tvg-id="AV86" tvg-logo="" group-title="SOCCER",AV 86 - SOCCER - SPANISH 2ND DIVISION - GIRONA-SABADELL [02/01/2027 - 16:15 CET]
-http://127.0.0.1:6878/ace/getstream?id=143365f98dbe6c62d0be1e48403f2a31a060e725
+#EXTINF:-1 tvg-id="AV85" tvg-logo="" group-title="SOCCER",AV 85 - SOCCER - SPANISH LEAGUE 2 - CÃDIZ CF-ALBACETE [03/01/2027 - 16:15 CET]
+http://127.0.0.1:6878/ace/getstream?id=4ec1a0823be8bfe40426fdec515b3ff8f7a701e9
 
-#EXTINF:-1 tvg-id="AV86" tvg-logo="" group-title="SOCCER",AV 86 - SOCCER - SPANISH 2ND DIVISION - REAL VALLADOLID-BURGOS [02/01/2027 - 18:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=143365f98dbe6c62d0be1e48403f2a31a060e725
+#EXTINF:-1 tvg-id="AV85" tvg-logo="" group-title="SOCCER",AV 85 - SOCCER - SPANISH LEAGUE 2 - UD LAS PALMAS-CD TENERIFE [03/01/2027 - 18:30 CET]
+http://127.0.0.1:6878/ace/getstream?id=4ec1a0823be8bfe40426fdec515b3ff8f7a701e9
 
-#EXTINF:-1 tvg-id="AV86" tvg-logo="" group-title="SOCCER",AV 86 - SOCCER - SPANISH 2ND DIVISION - GRANADA-ALMERIA [02/01/2027 - 21:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=143365f98dbe6c62d0be1e48403f2a31a060e725
+#EXTINF:-1 tvg-id="AV85" tvg-logo="" group-title="SOCCER",AV 85 - SOCCER - SPANISH LEAGUE 2 - REAL OVIEDO-CD CASTELLON [03/01/2027 - 18:30 CET]
+http://127.0.0.1:6878/ace/getstream?id=4ec1a0823be8bfe40426fdec515b3ff8f7a701e9
+
+#EXTINF:-1 tvg-id="AV85" tvg-logo="" group-title="SOCCER",AV 85 - SOCCER - SPANISH LEAGUE 2 - MALLORCA-SPORTING GIJÃ“N [03/01/2027 - 21:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=4ec1a0823be8bfe40426fdec515b3ff8f7a701e9
+
+#EXTINF:-1 tvg-id="AV85" tvg-logo="" group-title="SOCCER",AV 85 - SOCCER - SPANISH LEAGUE 2 - LEGANES-CELTA B [04/01/2027 - 19:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=4ec1a0823be8bfe40426fdec515b3ff8f7a701e9
+
+#EXTINF:-1 tvg-id="AV85" tvg-logo="" group-title="SOCCER",AV 85 - SOCCER - SPANISH LEAGUE 2 - ELDENSE-AD CEUTA [04/01/2027 - 21:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=4ec1a0823be8bfe40426fdec515b3ff8f7a701e9
+
+#EXTINF:-1 tvg-id="AV86" tvg-logo="" group-title="SOCCER",AV 86 - SOCCER - SPANISH LEAGUE 2 - EIBAR-REAL SOCIEDAD B [02/01/2027 - 14:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=ba3c50834062895723a4d4cb0271c60fc027b94f
+
+#EXTINF:-1 tvg-id="AV86" tvg-logo="" group-title="SOCCER",AV 86 - SOCCER - SPANISH LEAGUE 2 - GIRONA-SABADELL [02/01/2027 - 16:15 CET]
+http://127.0.0.1:6878/ace/getstream?id=ba3c50834062895723a4d4cb0271c60fc027b94f
+
+#EXTINF:-1 tvg-id="AV86" tvg-logo="" group-title="SOCCER",AV 86 - SOCCER - SPANISH LEAGUE 2 - REAL VALLADOLID-BURGOS CF [02/01/2027 - 18:30 CET]
+http://127.0.0.1:6878/ace/getstream?id=ba3c50834062895723a4d4cb0271c60fc027b94f
+
+#EXTINF:-1 tvg-id="AV86" tvg-logo="" group-title="SOCCER",AV 86 - SOCCER - SPANISH LEAGUE 2 - GRANADA CF-UD ALMERIA [02/01/2027 - 21:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=ba3c50834062895723a4d4cb0271c60fc027b94f
+
+#EXTINF:-1 tvg-id="AV86" tvg-logo="" group-title="SOCCER",AV 86 - SOCCER - SPANISH LEAGUE 2 - CORDOBA-FC ANDORRA [03/01/2027 - 14:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=ba3c50834062895723a4d4cb0271c60fc027b94f
+
+#EXTINF:-1 tvg-id="AV86" tvg-logo="" group-title="SOCCER",AV 86 - SOCCER - SPANISH LEAGUE 2 - CÃDIZ CF-ALBACETE [03/01/2027 - 16:15 CET]
+http://127.0.0.1:6878/ace/getstream?id=ba3c50834062895723a4d4cb0271c60fc027b94f
+
+#EXTINF:-1 tvg-id="AV86" tvg-logo="" group-title="SOCCER",AV 86 - SOCCER - SPANISH LEAGUE 2 - UD LAS PALMAS-CD TENERIFE [03/01/2027 - 18:30 CET]
+http://127.0.0.1:6878/ace/getstream?id=ba3c50834062895723a4d4cb0271c60fc027b94f
+
+#EXTINF:-1 tvg-id="AV86" tvg-logo="" group-title="SOCCER",AV 86 - SOCCER - SPANISH LEAGUE 2 - REAL OVIEDO-CD CASTELLON [03/01/2027 - 18:30 CET]
+http://127.0.0.1:6878/ace/getstream?id=ba3c50834062895723a4d4cb0271c60fc027b94f
+
+#EXTINF:-1 tvg-id="AV86" tvg-logo="" group-title="SOCCER",AV 86 - SOCCER - SPANISH LEAGUE 2 - MALLORCA-SPORTING GIJÃ“N [03/01/2027 - 21:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=ba3c50834062895723a4d4cb0271c60fc027b94f
+
+#EXTINF:-1 tvg-id="AV86" tvg-logo="" group-title="SOCCER",AV 86 - SOCCER - SPANISH LEAGUE 2 - LEGANES-CELTA B [04/01/2027 - 19:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=ba3c50834062895723a4d4cb0271c60fc027b94f
+
+#EXTINF:-1 tvg-id="AV86" tvg-logo="" group-title="SOCCER",AV 86 - SOCCER - SPANISH LEAGUE 2 - ELDENSE-AD CEUTA [04/01/2027 - 21:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=ba3c50834062895723a4d4cb0271c60fc027b94f
 
 #EXTINF:-1 tvg-id="AV87" tvg-logo="" group-title="VACIO",AV87 
-http://127.0.0.1:6878/ace/getstream?id=497712562a3f9458f10bd1a570435b687efc2c6a
+http://127.0.0.1:6878/ace/getstream?id=9695ea9034709fe0bfb269a67221bb91051f4f13
 
 #EXTINF:-1 tvg-id="AV88" tvg-logo="" group-title="VACIO",AV88 
-http://127.0.0.1:6878/ace/getstream?id=beea96fc5734b68347c4f1f52866f9be60a44a33
+http://127.0.0.1:6878/ace/getstream?id=c26c612aff7f3789e2810bda4c4da4499fd7abfe
 
-#EXTINF:-1 tvg-id="AV89" tvg-logo="" group-title="SOCCER",AV 89 - SOCCER - SPANISH LEAGUE - RAYO VALLECANO-ATLETICO MADRID [02/01/2027 - 14:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=d2d9c09710d4eac40e962d14a37047fa4412811c
+#EXTINF:-1 tvg-id="AV89" tvg-logo="" group-title="SOCCER",AV 89 - SOCCER - SPANISH LEAGUE - RAYO VALLECANO-AT: MADRID [02/01/2027 - 14:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=c620d278a31268adb2bf37b4db2e99dab718af8c
 
-#EXTINF:-1 tvg-id="AV89" tvg-logo="" group-title="SOCCER",AV 89 - SOCCER - SPANISH LEAGUE - LEVANTE-VALENCIA [02/01/2027 - 16:15 CET]
-http://127.0.0.1:6878/ace/getstream?id=d2d9c09710d4eac40e962d14a37047fa4412811c
+#EXTINF:-1 tvg-id="AV89" tvg-logo="" group-title="SOCCER",AV 89 - SOCCER - SPANISH LEAGUE - LEVANTE-VALENCIA CF [02/01/2027 - 16:15 CET]
+http://127.0.0.1:6878/ace/getstream?id=c620d278a31268adb2bf37b4db2e99dab718af8c
 
-#EXTINF:-1 tvg-id="AV89" tvg-logo="" group-title="SOCCER",AV 89 - SOCCER - SPANISH LEAGUE - ESPANYOL-BARCELONA [02/01/2027 - 21:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=d2d9c09710d4eac40e962d14a37047fa4412811c
+#EXTINF:-1 tvg-id="AV89" tvg-logo="" group-title="SOCCER",AV 89 - SOCCER - SPANISH LEAGUE - ESPANYOL-FC BARCELONA [02/01/2027 - 21:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=c620d278a31268adb2bf37b4db2e99dab718af8c
+
+#EXTINF:-1 tvg-id="AV89" tvg-logo="" group-title="SOCCER",AV 89 - SOCCER - SPANISH LEAGUE - MALAGA-ELCHE [03/01/2027 - 18:30 CET]
+http://127.0.0.1:6878/ace/getstream?id=c620d278a31268adb2bf37b4db2e99dab718af8c
+
+#EXTINF:-1 tvg-id="AV89" tvg-logo="" group-title="SOCCER",AV 89 - SOCCER - SPANISH LEAGUE - REAL BETIS-ALAVÃ‰S [04/01/2027 - 21:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=c620d278a31268adb2bf37b4db2e99dab718af8c
 
 #EXTINF:-1 tvg-id="AV90" tvg-logo="" group-title="SOCCER",AV 90 - SOCCER - SPANISH LEAGUE - REAL SOCIEDAD-OSASUNA [02/01/2027 - 18:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=b8db6df917cadb103ae94482ebd50ca4fe089ceb
+http://127.0.0.1:6878/ace/getstream?id=7da833de6dab3751eb0772638685628a0c92e54d
+
+#EXTINF:-1 tvg-id="AV90" tvg-logo="" group-title="SOCCER",AV 90 - SOCCER - SPANISH LEAGUE - VILLARREAL-SEVILLA FC [03/01/2027 - 14:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=7da833de6dab3751eb0772638685628a0c92e54d
+
+#EXTINF:-1 tvg-id="AV90" tvg-logo="" group-title="SOCCER",AV 90 - SOCCER - SPANISH LEAGUE - REAL MADRID-GETAFE [03/01/2027 - 16:15 CET]
+http://127.0.0.1:6878/ace/getstream?id=7da833de6dab3751eb0772638685628a0c92e54d
+
+#EXTINF:-1 tvg-id="AV90" tvg-logo="" group-title="SOCCER",AV 90 - SOCCER - SPANISH LEAGUE - RACING SANTANDER-ATHLETIC CLUB [03/01/2027 - 18:30 CET]
+http://127.0.0.1:6878/ace/getstream?id=7da833de6dab3751eb0772638685628a0c92e54d
+
+#EXTINF:-1 tvg-id="AV90" tvg-logo="" group-title="SOCCER",AV 90 - SOCCER - SPANISH LEAGUE - CELTA-DEPORTIVO [03/01/2027 - 21:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=7da833de6dab3751eb0772638685628a0c92e54d
 
 #EXTINF:-1 tvg-id="AV91" tvg-logo="" group-title="SOCCER",AV 91 - SOCCER - SPANISH LEAGUE - REAL SOCIEDAD-OSASUNA [02/01/2027 - 18:30 CET]
 http://127.0.0.1:6878/ace/getstream?id=e21fad511c4de5bbb07f0e16fda7d3841f5d9c63
 
-#EXTINF:-1 tvg-id="AV92" tvg-logo="" group-title="SOCCER",AV 92 - SOCCER - ENGLISH PREMIER LEAGUE - BRIGHTON-MANCHESTER UNITED [02/01/2027 - 13:30 CET]
+#EXTINF:-1 tvg-id="AV91" tvg-logo="" group-title="SOCCER",AV 91 - SOCCER - SPANISH LEAGUE - VILLARREAL-SEVILLA FC [03/01/2027 - 14:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=e21fad511c4de5bbb07f0e16fda7d3841f5d9c63
+
+#EXTINF:-1 tvg-id="AV91" tvg-logo="" group-title="SOCCER",AV 91 - SOCCER - SPANISH LEAGUE - REAL MADRID-GETAFE [03/01/2027 - 16:15 CET]
+http://127.0.0.1:6878/ace/getstream?id=e21fad511c4de5bbb07f0e16fda7d3841f5d9c63
+
+#EXTINF:-1 tvg-id="AV91" tvg-logo="" group-title="SOCCER",AV 91 - SOCCER - SPANISH LEAGUE - RACING SANTANDER-ATHLETIC CLUB [03/01/2027 - 18:30 CET]
+http://127.0.0.1:6878/ace/getstream?id=e21fad511c4de5bbb07f0e16fda7d3841f5d9c63
+
+#EXTINF:-1 tvg-id="AV91" tvg-logo="" group-title="SOCCER",AV 91 - SOCCER - SPANISH LEAGUE - CELTA-DEPORTIVO [03/01/2027 - 21:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=e21fad511c4de5bbb07f0e16fda7d3841f5d9c63
+
+#EXTINF:-1 tvg-id="AV92" tvg-logo="" group-title="VACIO",AV92 
 http://127.0.0.1:6878/ace/getstream?id=84aa25c3e6189b6e1ebdfb86b24715f8fedb2ed1
 
-#EXTINF:-1 tvg-id="AV93" tvg-logo="" group-title="SOCCER",AV 93 - SOCCER - ENGLISH PREMIER LEAGUE - BRIGHTON-MANCHESTER UNITED [02/01/2027 - 13:30 CET]
+#EXTINF:-1 tvg-id="AV93" tvg-logo="" group-title="VACIO",AV93 
 http://127.0.0.1:6878/ace/getstream?id=98d6e1ceca94e76521035953d6d7486e8d3b33c7
 
 #EXTINF:-1 tvg-id="AV94" tvg-logo="" group-title="VACIO",AV94 
 http://127.0.0.1:6878/ace/getstream?id=56ef80b811b65df74edae1f2a23805c45600caad
 
-#EXTINF:-1 tvg-id="AV95" tvg-logo="" group-title="VACIO",AV95 
-http://127.0.0.1:6878/ace/getstream?id=07ea7bea31a583195ddd86e39723566cc7ef31b3
+#EXTINF:-1 tvg-id="AV95" tvg-logo="" group-title="HANDBALL",AV 95 - HANDBALL - SPANISH LEAGUE - CBF ELDA PRESTIGIO-BM MORVEDRE [03/01/2027 - 12:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=5ae7238d59f5ee27fcc4be8f3b4c219b3146d270
 
-#EXTINF:-1 tvg-id="AV96" tvg-logo="" group-title="VACIO",AV96 
-http://127.0.0.1:6878/ace/getstream?id=8a82bd04204e55a3f2b3257b8ff2727fb0ca941f
+#EXTINF:-1 tvg-id="AV95" tvg-logo="" group-title="CYCLING",AV 95 - CYCLING - CYCLOCROSS WORLDCUP - (BELGIUM) WOMEN RACE [03/01/2027 - 14:10 CET]
+http://127.0.0.1:6878/ace/getstream?id=5ae7238d59f5ee27fcc4be8f3b4c219b3146d270
+
+#EXTINF:-1 tvg-id="AV95" tvg-logo="" group-title="CYCLING",AV 95 - CYCLING - CYCLOCROSS WORLDCUP - ZONHOVEN (BELGIUM) MEN RACE [03/01/2027 - 15:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=5ae7238d59f5ee27fcc4be8f3b4c219b3146d270
+
+#EXTINF:-1 tvg-id="AV96" tvg-logo="" group-title="HANDBALL",AV 96 - HANDBALL - SPANISH LEAGUE - CBF ELDA PRESTIGIO-BM MORVEDRE [03/01/2027 - 12:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=4b1b04ebbe568dd80933290baee04180a8dab55f
+
+#EXTINF:-1 tvg-id="AV96" tvg-logo="" group-title="CYCLING",AV 96 - CYCLING - CYCLOCROSS WORLDCUP - (BELGIUM) WOMEN RACE [03/01/2027 - 14:10 CET]
+http://127.0.0.1:6878/ace/getstream?id=4b1b04ebbe568dd80933290baee04180a8dab55f
+
+#EXTINF:-1 tvg-id="AV96" tvg-logo="" group-title="CYCLING",AV 96 - CYCLING - CYCLOCROSS WORLDCUP - ZONHOVEN (BELGIUM) MEN RACE [03/01/2027 - 15:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=4b1b04ebbe568dd80933290baee04180a8dab55f
 
 #EXTINF:-1 tvg-id="AV97" tvg-logo="" group-title="VACIO",AV97 
 http://127.0.0.1:6878/ace/getstream?id=83f884f0c0c38389de6156fe3f40941551864cda
@@ -387,16 +543,16 @@ http://127.0.0.1:6878/ace/getstream?id=b96a9b23b5343ca748e126c9257f42e204d3f52c
 http://127.0.0.1:6878/ace/getstream?id=0e50439e68aa2435b38f0563bb2f2e98f32ff4b1
 
 #EXTINF:-1 tvg-id="AV106" tvg-logo="" group-title="VACIO",AV106 
-http://127.0.0.1:6878/ace/getstream?id=36193c35f8b8e6a14476ed262fd4142780aa78e8
+http://127.0.0.1:6878/ace/getstream?id=0ef47b65780d15a8c00c08fb9e58b49beafdb516
 
 #EXTINF:-1 tvg-id="AV107" tvg-logo="" group-title="VACIO",AV107 
-http://127.0.0.1:6878/ace/getstream?id=c3c081a27fc1c88bb4e61094bd588ec3fee744f2
+http://127.0.0.1:6878/ace/getstream?id=a45d443d9f6989240ba4eae48c0b4c9688e8362f
 
 #EXTINF:-1 tvg-id="AV108" tvg-logo="" group-title="VACIO",AV108 
-http://127.0.0.1:6878/ace/getstream?id=dc524be636a9c7c03dfe2ba0570191a72caf0b90
+http://127.0.0.1:6878/ace/getstream?id=4b5cd36b8042c2e62487cc89dbfe55d2688934bf
 
 #EXTINF:-1 tvg-id="AV109" tvg-logo="" group-title="VACIO",AV109 
-http://127.0.0.1:6878/ace/getstream?id=3f8f83bcf2a76be7f67a30b16307f0c7a6b15117
+http://127.0.0.1:6878/ace/getstream?id=26b1981310b1580d67744bdff86f1a23199cf8c3
 
 #EXTINF:-1 tvg-id="AV110" tvg-logo="" group-title="VACIO",AV110 
 http://127.0.0.1:6878/ace/getstream?id=c333c7ef26860304de941220009e324d4cee04b8
@@ -411,7 +567,7 @@ http://127.0.0.1:6878/ace/getstream?id=e99bab327262c621d57ada03898d17a3df820f3b
 http://127.0.0.1:6878/ace/getstream?id=1f27d3db59045af121e4d8ffdf38b2ff71f75bdb
 
 #EXTINF:-1 tvg-id="AV114" tvg-logo="" group-title="VACIO",AV114 
-http://127.0.0.1:6878/ace/getstream?id=1377d30f3fd9b4f6fbfb69b9bae4035174c1effe
+http://127.0.0.1:6878/ace/getstream?id=6f590bae3fe933824feb8bf41a796dd40eb3005c
 
 #EXTINF:-1 tvg-id="AV115" tvg-logo="" group-title="VACIO",AV115 
 http://127.0.0.1:6878/ace/getstream?id=b1d2600898cef21005f52c7bd918f2f9ec4b1e14
@@ -419,28 +575,64 @@ http://127.0.0.1:6878/ace/getstream?id=b1d2600898cef21005f52c7bd918f2f9ec4b1e14
 #EXTINF:-1 tvg-id="AV116" tvg-logo="" group-title="VACIO",AV116 
 http://127.0.0.1:6878/ace/getstream?id=1f27d3db59045af121e4d8ffdf38b2ff71f75bdb
 
-#EXTINF:-1 tvg-id="AV117" tvg-logo="" group-title="SOCCER",AV 117 - SOCCER - PRIMERA FEDERACION - MIRANDES-CULTURAL LEONESA [02/01/2027 - 13:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=4fe951cd4dc91df863533b9f4475064d4937b6e7
+#EXTINF:-1 tvg-id="AV117" tvg-logo="" group-title="SOCCER",AV 117 - SOCCER - 1ST REF - MIRANDES-CULTURAL LEONESA [02/01/2027 - 13:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=63bb52e3ca32af2967b031b1e4d42d8d08680070
 
-#EXTINF:-1 tvg-id="AV117" tvg-logo="" group-title="SOCCER",AV 117 - SOCCER - PRIMERA FEDERACION - RM CASTILLA-EUROPA [02/01/2027 - 16:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=4fe951cd4dc91df863533b9f4475064d4937b6e7
+#EXTINF:-1 tvg-id="AV117" tvg-logo="" group-title="SOCCER",AV 117 - SOCCER - 1ST REF - RM CASTILLA-CE EUROPA [02/01/2027 - 16:30 CET]
+http://127.0.0.1:6878/ace/getstream?id=63bb52e3ca32af2967b031b1e4d42d8d08680070
 
-#EXTINF:-1 tvg-id="AV117" tvg-logo="" group-title="SOCCER",AV 117 - SOCCER - PRIMERA FEDERACION - UNIONISTAS-LOGROÃ‘ES [02/01/2027 - 18:45 CET]
-http://127.0.0.1:6878/ace/getstream?id=4fe951cd4dc91df863533b9f4475064d4937b6e7
+#EXTINF:-1 tvg-id="AV117" tvg-logo="" group-title="SOCCER",AV 117 - SOCCER - 1ST REF - UNIONISTAS-UD LOGROÑES [02/01/2027 - 18:45 CET]
+http://127.0.0.1:6878/ace/getstream?id=63bb52e3ca32af2967b031b1e4d42d8d08680070
 
-#EXTINF:-1 tvg-id="AV117" tvg-logo="" group-title="SOCCER",AV 117 - SOCCER - PRIMERA FEDERACION - HERCULES-ALCORCON [02/01/2027 - 21:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=4fe951cd4dc91df863533b9f4475064d4937b6e7
+#EXTINF:-1 tvg-id="AV117" tvg-logo="" group-title="SOCCER",AV 117 - SOCCER - 1ST REF - HERCULES-ALCORCÃ“N [02/01/2027 - 21:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=63bb52e3ca32af2967b031b1e4d42d8d08680070
 
-#EXTINF:-1 tvg-id="AV118" tvg-logo="" group-title="SOCCER",AV 118 - SOCCER - PRIMERA FEDERACION - MIRANDES-CULTURAL LEONESA [02/01/2027 - 13:00 CET]
+#EXTINF:-1 tvg-id="AV117" tvg-logo="" group-title="SOCCER",AV 117 - SOCCER - 1ST REF - FC CARTAGENA-HUESCA [03/01/2027 - 12:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=63bb52e3ca32af2967b031b1e4d42d8d08680070
+
+#EXTINF:-1 tvg-id="AV117" tvg-logo="" group-title="SOCCER",AV 117 - SOCCER - 1ST REF - ALGECIRAS CF-REAL ZARAGOZA [03/01/2027 - 16:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=63bb52e3ca32af2967b031b1e4d42d8d08680070
+
+#EXTINF:-1 tvg-id="AV117" tvg-logo="" group-title="SOCCER",AV 117 - SOCCER - 1ST REF - SANT ANDREU-REAL JAEN [03/01/2027 - 18:15 CET]
+http://127.0.0.1:6878/ace/getstream?id=63bb52e3ca32af2967b031b1e4d42d8d08680070
+
+#EXTINF:-1 tvg-id="AV117" tvg-logo="" group-title="SOCCER",AV 117 - SOCCER - 1ST REF - BARAKALDO-AD MERIDA [03/01/2027 - 20:30 CET]
+http://127.0.0.1:6878/ace/getstream?id=63bb52e3ca32af2967b031b1e4d42d8d08680070
+
+#EXTINF:-1 tvg-id="AV117" tvg-logo="" group-title="SOCCER",AV 117 - SOCCER - 1ST REF - BILBAO ATHLETIC-LUGO [04/01/2027 - 19:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=63bb52e3ca32af2967b031b1e4d42d8d08680070
+
+#EXTINF:-1 tvg-id="AV117" tvg-logo="" group-title="SOCCER",AV 117 - SOCCER - 1ST REF - REAL MURCIA-VILLARREAL B [04/01/2027 - 21:15 CET]
+http://127.0.0.1:6878/ace/getstream?id=63bb52e3ca32af2967b031b1e4d42d8d08680070
+
+#EXTINF:-1 tvg-id="AV118" tvg-logo="" group-title="SOCCER",AV 118 - SOCCER - 1ST REF - MIRANDES-CULTURAL LEONESA [02/01/2027 - 13:00 CET]
 http://127.0.0.1:6878/ace/getstream?id=64b6821813c0a169dfae4a26080d8bc552088dc3
 
-#EXTINF:-1 tvg-id="AV118" tvg-logo="" group-title="SOCCER",AV 118 - SOCCER - PRIMERA FEDERACION - RM CASTILLA-EUROPA [02/01/2027 - 16:30 CET]
+#EXTINF:-1 tvg-id="AV118" tvg-logo="" group-title="SOCCER",AV 118 - SOCCER - 1ST REF - RM CASTILLA-CE EUROPA [02/01/2027 - 16:30 CET]
 http://127.0.0.1:6878/ace/getstream?id=64b6821813c0a169dfae4a26080d8bc552088dc3
 
-#EXTINF:-1 tvg-id="AV118" tvg-logo="" group-title="SOCCER",AV 118 - SOCCER - PRIMERA FEDERACION - UNIONISTAS-LOGROÃ‘ES [02/01/2027 - 18:45 CET]
+#EXTINF:-1 tvg-id="AV118" tvg-logo="" group-title="SOCCER",AV 118 - SOCCER - 1ST REF - UNIONISTAS-UD LOGROÑES [02/01/2027 - 18:45 CET]
 http://127.0.0.1:6878/ace/getstream?id=64b6821813c0a169dfae4a26080d8bc552088dc3
 
-#EXTINF:-1 tvg-id="AV118" tvg-logo="" group-title="SOCCER",AV 118 - SOCCER - PRIMERA FEDERACION - HERCULES-ALCORCON [02/01/2027 - 21:00 CET]
+#EXTINF:-1 tvg-id="AV118" tvg-logo="" group-title="SOCCER",AV 118 - SOCCER - 1ST REF - HERCULES-ALCORCÃ“N [02/01/2027 - 21:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=64b6821813c0a169dfae4a26080d8bc552088dc3
+
+#EXTINF:-1 tvg-id="AV118" tvg-logo="" group-title="SOCCER",AV 118 - SOCCER - 1ST REF - FC CARTAGENA-HUESCA [03/01/2027 - 12:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=64b6821813c0a169dfae4a26080d8bc552088dc3
+
+#EXTINF:-1 tvg-id="AV118" tvg-logo="" group-title="SOCCER",AV 118 - SOCCER - 1ST REF - ALGECIRAS CF-REAL ZARAGOZA [03/01/2027 - 16:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=64b6821813c0a169dfae4a26080d8bc552088dc3
+
+#EXTINF:-1 tvg-id="AV118" tvg-logo="" group-title="SOCCER",AV 118 - SOCCER - 1ST REF - SANT ANDREU-REAL JAEN [03/01/2027 - 18:15 CET]
+http://127.0.0.1:6878/ace/getstream?id=64b6821813c0a169dfae4a26080d8bc552088dc3
+
+#EXTINF:-1 tvg-id="AV118" tvg-logo="" group-title="SOCCER",AV 118 - SOCCER - 1ST REF - BARAKALDO-AD MERIDA [03/01/2027 - 20:30 CET]
+http://127.0.0.1:6878/ace/getstream?id=64b6821813c0a169dfae4a26080d8bc552088dc3
+
+#EXTINF:-1 tvg-id="AV118" tvg-logo="" group-title="SOCCER",AV 118 - SOCCER - 1ST REF - BILBAO ATHLETIC-LUGO [04/01/2027 - 19:00 CET]
+http://127.0.0.1:6878/ace/getstream?id=64b6821813c0a169dfae4a26080d8bc552088dc3
+
+#EXTINF:-1 tvg-id="AV118" tvg-logo="" group-title="SOCCER",AV 118 - SOCCER - 1ST REF - REAL MURCIA-VILLARREAL B [04/01/2027 - 21:15 CET]
 http://127.0.0.1:6878/ace/getstream?id=64b6821813c0a169dfae4a26080d8bc552088dc3
 
 #EXTINF:-1 tvg-id="AV119" tvg-logo="" group-title="VACIO",AV119 
@@ -489,7 +681,7 @@ http://127.0.0.1:6878/ace/getstream?id=61a38b6c3b6c3fdffcb2f61053f3437e569eb666
 http://127.0.0.1:6878/ace/getstream?id=4a714c436cb67d53cf197f9038239fddab2d8b20
 
 #EXTINF:-1 tvg-id="AV150" tvg-logo="" group-title="VACIO",AV150 
-http://127.0.0.1:6878/ace/getstream?id=17a9a4296258cb93e73e9d895799ee1c40aa0f4c
+http://127.0.0.1:6878/ace/getstream?id=65593dc6ff9ed5b01613236cfb26c1147aa93f15
 
 #EXTINF:-1 tvg-id="AV151" tvg-logo="" group-title="VACIO",AV151 
 http://127.0.0.1:6878/ace/getstream?id=07f8e78a1a3caf3b0af7f53bf421f974483c0db5
@@ -509,158 +701,14 @@ http://127.0.0.1:6878/ace/getstream?id=e9eff9989316fa8e661cbacc533b4b8cf49d049f
 #EXTINF:-1 tvg-id="AV156" tvg-logo="" group-title="VACIO",AV156 
 http://127.0.0.1:6878/ace/getstream?id=e02060b418cd678fe2167f9c445e005f94a9f54a
 
-#EXTINF:-1 tvg-id="AV160" tvg-logo="" group-title="BASKETBALL",AV 160 - BASKETBALL - NBA - CHARLOTTE HORNETS-SAN ANTONIO SPURS [31/12/2026 - 19:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=42b4f6ca4f93668dd616ced67e98c8d6b94eebbf
+#EXTINF:-1 tvg-id="AV160" tvg-logo="" group-title="VACIO",AV160 
+http://127.0.0.1:6878/ace/getstream?id=05180538b687c8105a47f0c74ff8dc7b4a8b291d
 
-#EXTINF:-1 tvg-id="AV160" tvg-logo="" group-title="BASKETBALL",AV 160 - BASKETBALL - NBA - INDIANA PACERS-ORLANDO MAGIC [31/12/2026 - 21:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=42b4f6ca4f93668dd616ced67e98c8d6b94eebbf
+#EXTINF:-1 tvg-id="AV161" tvg-logo="" group-title="VACIO",AV161 
+http://127.0.0.1:6878/ace/getstream?id=85c6f544f6519a929cbb7602b7e86c39a4d95fb3
 
-#EXTINF:-1 tvg-id="AV160" tvg-logo="" group-title="BASKETBALL",AV 160 - BASKETBALL - NBA - CLEVELAND CAVALIERS-LOS ANGELES CLIPPERS [31/12/2026 - 21:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=42b4f6ca4f93668dd616ced67e98c8d6b94eebbf
-
-#EXTINF:-1 tvg-id="AV160" tvg-logo="" group-title="BASKETBALL",AV 160 - BASKETBALL - NBA - ATLANTA HAWKS-MILWAUKEE BUCKS [31/12/2026 - 21:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=42b4f6ca4f93668dd616ced67e98c8d6b94eebbf
-
-#EXTINF:-1 tvg-id="AV160" tvg-logo="" group-title="BASKETBALL",AV 160 - BASKETBALL - NBA - MINNESOTA TIMBERWOLVES-DENVER NUGGETS [31/12/2026 - 22:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=42b4f6ca4f93668dd616ced67e98c8d6b94eebbf
-
-#EXTINF:-1 tvg-id="AV160" tvg-logo="" group-title="BASKETBALL",AV 160 - BASKETBALL - NBA - SACRAMENTO KINGS-BROOKLYN NETS [01/01/2027 - 00:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=42b4f6ca4f93668dd616ced67e98c8d6b94eebbf
-
-#EXTINF:-1 tvg-id="AV160" tvg-logo="" group-title="BASKETBALL",AV 160 - BASKETBALL - NBA - NEW ORLEANS PELICANS-LOS ANGELES LAKERS [01/01/2027 - 02:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=42b4f6ca4f93668dd616ced67e98c8d6b94eebbf
-
-#EXTINF:-1 tvg-id="AV160" tvg-logo="" group-title="BASKETBALL",AV 160 - BASKETBALL - NBA - OKLAHOMA CITY THUNDER-MIAMI HEAT [01/01/2027 - 02:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=42b4f6ca4f93668dd616ced67e98c8d6b94eebbf
-
-#EXTINF:-1 tvg-id="AV160" tvg-logo="" group-title="BASKETBALL",AV 160 - BASKETBALL - NBA - PHOENIX SUNS-NEW YORK KNICKS [01/01/2027 - 03:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=42b4f6ca4f93668dd616ced67e98c8d6b94eebbf
-
-#EXTINF:-1 tvg-id="AV160" tvg-logo="" group-title="BASKETBALL",AV 160 - BASKETBALL - NBA - WASHINGTON WIZARDS-SAN ANTONIO SPURS [01/01/2027 - 23:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=42b4f6ca4f93668dd616ced67e98c8d6b94eebbf
-
-#EXTINF:-1 tvg-id="AV160" tvg-logo="" group-title="BASKETBALL",AV 160 - BASKETBALL - NBA - TORONTO RAPTORS-LOS ANGELES CLIPPERS [02/01/2027 - 01:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=42b4f6ca4f93668dd616ced67e98c8d6b94eebbf
-
-#EXTINF:-1 tvg-id="AV160" tvg-logo="" group-title="BASKETBALL",AV 160 - BASKETBALL - NBA - DETROIT PISTONS-ORLANDO MAGIC [02/01/2027 - 01:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=42b4f6ca4f93668dd616ced67e98c8d6b94eebbf
-
-#EXTINF:-1 tvg-id="AV160" tvg-logo="" group-title="BASKETBALL",AV 160 - BASKETBALL - NBA - MILWAUKEE BUCKS-PHILADELPHIA 76ERS [02/01/2027 - 02:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=42b4f6ca4f93668dd616ced67e98c8d6b94eebbf
-
-#EXTINF:-1 tvg-id="AV160" tvg-logo="" group-title="BASKETBALL",AV 160 - BASKETBALL - NBA - HOUSTON ROCKETS-DALLAS MAVERICKS [02/01/2027 - 02:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=42b4f6ca4f93668dd616ced67e98c8d6b94eebbf
-
-#EXTINF:-1 tvg-id="AV160" tvg-logo="" group-title="BASKETBALL",AV 160 - BASKETBALL - NBA - UTAH JAZZ-BOSTON CELTICS [02/01/2027 - 03:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=42b4f6ca4f93668dd616ced67e98c8d6b94eebbf
-
-#EXTINF:-1 tvg-id="AV160" tvg-logo="" group-title="BASKETBALL",AV 160 - BASKETBALL - NBA - CHARLOTTE HORNETS-CLEVELAND CAVALIERS [02/01/2027 - 19:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=42b4f6ca4f93668dd616ced67e98c8d6b94eebbf
-
-#EXTINF:-1 tvg-id="AV160" tvg-logo="" group-title="BASKETBALL",AV 160 - BASKETBALL - NBA - DENVER NUGGETS-NEW YORK KNICKS [02/01/2027 - 23:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=42b4f6ca4f93668dd616ced67e98c8d6b94eebbf
-
-#EXTINF:-1 tvg-id="AV161" tvg-logo="" group-title="BASKETBALL",AV 161 - BASKETBALL - NBA - CHARLOTTE HORNETS-SAN ANTONIO SPURS [31/12/2026 - 19:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=27f6e669a7a546d570c6068e8e548f10b3925be9
-
-#EXTINF:-1 tvg-id="AV161" tvg-logo="" group-title="BASKETBALL",AV 161 - BASKETBALL - NBA - INDIANA PACERS-ORLANDO MAGIC [31/12/2026 - 21:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=27f6e669a7a546d570c6068e8e548f10b3925be9
-
-#EXTINF:-1 tvg-id="AV161" tvg-logo="" group-title="BASKETBALL",AV 161 - BASKETBALL - NBA - CLEVELAND CAVALIERS-LOS ANGELES CLIPPERS [31/12/2026 - 21:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=27f6e669a7a546d570c6068e8e548f10b3925be9
-
-#EXTINF:-1 tvg-id="AV161" tvg-logo="" group-title="BASKETBALL",AV 161 - BASKETBALL - NBA - ATLANTA HAWKS-MILWAUKEE BUCKS [31/12/2026 - 21:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=27f6e669a7a546d570c6068e8e548f10b3925be9
-
-#EXTINF:-1 tvg-id="AV161" tvg-logo="" group-title="BASKETBALL",AV 161 - BASKETBALL - NBA - MINNESOTA TIMBERWOLVES-DENVER NUGGETS [31/12/2026 - 22:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=27f6e669a7a546d570c6068e8e548f10b3925be9
-
-#EXTINF:-1 tvg-id="AV161" tvg-logo="" group-title="BASKETBALL",AV 161 - BASKETBALL - NBA - SACRAMENTO KINGS-BROOKLYN NETS [01/01/2027 - 00:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=27f6e669a7a546d570c6068e8e548f10b3925be9
-
-#EXTINF:-1 tvg-id="AV161" tvg-logo="" group-title="BASKETBALL",AV 161 - BASKETBALL - NBA - NEW ORLEANS PELICANS-LOS ANGELES LAKERS [01/01/2027 - 02:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=27f6e669a7a546d570c6068e8e548f10b3925be9
-
-#EXTINF:-1 tvg-id="AV161" tvg-logo="" group-title="BASKETBALL",AV 161 - BASKETBALL - NBA - OKLAHOMA CITY THUNDER-MIAMI HEAT [01/01/2027 - 02:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=27f6e669a7a546d570c6068e8e548f10b3925be9
-
-#EXTINF:-1 tvg-id="AV161" tvg-logo="" group-title="BASKETBALL",AV 161 - BASKETBALL - NBA - PHOENIX SUNS-NEW YORK KNICKS [01/01/2027 - 03:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=27f6e669a7a546d570c6068e8e548f10b3925be9
-
-#EXTINF:-1 tvg-id="AV161" tvg-logo="" group-title="BASKETBALL",AV 161 - BASKETBALL - NBA - WASHINGTON WIZARDS-SAN ANTONIO SPURS [01/01/2027 - 23:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=27f6e669a7a546d570c6068e8e548f10b3925be9
-
-#EXTINF:-1 tvg-id="AV161" tvg-logo="" group-title="BASKETBALL",AV 161 - BASKETBALL - NBA - TORONTO RAPTORS-LOS ANGELES CLIPPERS [02/01/2027 - 01:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=27f6e669a7a546d570c6068e8e548f10b3925be9
-
-#EXTINF:-1 tvg-id="AV161" tvg-logo="" group-title="BASKETBALL",AV 161 - BASKETBALL - NBA - DETROIT PISTONS-ORLANDO MAGIC [02/01/2027 - 01:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=27f6e669a7a546d570c6068e8e548f10b3925be9
-
-#EXTINF:-1 tvg-id="AV161" tvg-logo="" group-title="BASKETBALL",AV 161 - BASKETBALL - NBA - MILWAUKEE BUCKS-PHILADELPHIA 76ERS [02/01/2027 - 02:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=27f6e669a7a546d570c6068e8e548f10b3925be9
-
-#EXTINF:-1 tvg-id="AV161" tvg-logo="" group-title="BASKETBALL",AV 161 - BASKETBALL - NBA - HOUSTON ROCKETS-DALLAS MAVERICKS [02/01/2027 - 02:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=27f6e669a7a546d570c6068e8e548f10b3925be9
-
-#EXTINF:-1 tvg-id="AV161" tvg-logo="" group-title="BASKETBALL",AV 161 - BASKETBALL - NBA - UTAH JAZZ-BOSTON CELTICS [02/01/2027 - 03:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=27f6e669a7a546d570c6068e8e548f10b3925be9
-
-#EXTINF:-1 tvg-id="AV161" tvg-logo="" group-title="BASKETBALL",AV 161 - BASKETBALL - NBA - CHARLOTTE HORNETS-CLEVELAND CAVALIERS [02/01/2027 - 19:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=27f6e669a7a546d570c6068e8e548f10b3925be9
-
-#EXTINF:-1 tvg-id="AV161" tvg-logo="" group-title="BASKETBALL",AV 161 - BASKETBALL - NBA - DENVER NUGGETS-NEW YORK KNICKS [02/01/2027 - 23:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=27f6e669a7a546d570c6068e8e548f10b3925be9
-
-#EXTINF:-1 tvg-id="AV162" tvg-logo="" group-title="BASKETBALL",AV 162 - BASKETBALL - NBA - CHARLOTTE HORNETS-SAN ANTONIO SPURS [31/12/2026 - 19:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=028d70c04683ddf083788ffdc7cfef47ca53f451
-
-#EXTINF:-1 tvg-id="AV162" tvg-logo="" group-title="BASKETBALL",AV 162 - BASKETBALL - NBA - INDIANA PACERS-ORLANDO MAGIC [31/12/2026 - 21:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=028d70c04683ddf083788ffdc7cfef47ca53f451
-
-#EXTINF:-1 tvg-id="AV162" tvg-logo="" group-title="BASKETBALL",AV 162 - BASKETBALL - NBA - CLEVELAND CAVALIERS-LOS ANGELES CLIPPERS [31/12/2026 - 21:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=028d70c04683ddf083788ffdc7cfef47ca53f451
-
-#EXTINF:-1 tvg-id="AV162" tvg-logo="" group-title="BASKETBALL",AV 162 - BASKETBALL - NBA - ATLANTA HAWKS-MILWAUKEE BUCKS [31/12/2026 - 21:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=028d70c04683ddf083788ffdc7cfef47ca53f451
-
-#EXTINF:-1 tvg-id="AV162" tvg-logo="" group-title="BASKETBALL",AV 162 - BASKETBALL - NBA - MINNESOTA TIMBERWOLVES-DENVER NUGGETS [31/12/2026 - 22:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=028d70c04683ddf083788ffdc7cfef47ca53f451
-
-#EXTINF:-1 tvg-id="AV162" tvg-logo="" group-title="BASKETBALL",AV 162 - BASKETBALL - NBA - SACRAMENTO KINGS-BROOKLYN NETS [01/01/2027 - 00:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=028d70c04683ddf083788ffdc7cfef47ca53f451
-
-#EXTINF:-1 tvg-id="AV162" tvg-logo="" group-title="BASKETBALL",AV 162 - BASKETBALL - NBA - NEW ORLEANS PELICANS-LOS ANGELES LAKERS [01/01/2027 - 02:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=028d70c04683ddf083788ffdc7cfef47ca53f451
-
-#EXTINF:-1 tvg-id="AV162" tvg-logo="" group-title="BASKETBALL",AV 162 - BASKETBALL - NBA - OKLAHOMA CITY THUNDER-MIAMI HEAT [01/01/2027 - 02:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=028d70c04683ddf083788ffdc7cfef47ca53f451
-
-#EXTINF:-1 tvg-id="AV162" tvg-logo="" group-title="BASKETBALL",AV 162 - BASKETBALL - NBA - PHOENIX SUNS-NEW YORK KNICKS [01/01/2027 - 03:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=028d70c04683ddf083788ffdc7cfef47ca53f451
-
-#EXTINF:-1 tvg-id="AV162" tvg-logo="" group-title="BASKETBALL",AV 162 - BASKETBALL - NBA - WASHINGTON WIZARDS-SAN ANTONIO SPURS [01/01/2027 - 23:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=028d70c04683ddf083788ffdc7cfef47ca53f451
-
-#EXTINF:-1 tvg-id="AV162" tvg-logo="" group-title="BASKETBALL",AV 162 - BASKETBALL - NBA - TORONTO RAPTORS-LOS ANGELES CLIPPERS [02/01/2027 - 01:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=028d70c04683ddf083788ffdc7cfef47ca53f451
-
-#EXTINF:-1 tvg-id="AV162" tvg-logo="" group-title="BASKETBALL",AV 162 - BASKETBALL - NBA - DETROIT PISTONS-ORLANDO MAGIC [02/01/2027 - 01:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=028d70c04683ddf083788ffdc7cfef47ca53f451
-
-#EXTINF:-1 tvg-id="AV162" tvg-logo="" group-title="BASKETBALL",AV 162 - BASKETBALL - NBA - MILWAUKEE BUCKS-PHILADELPHIA 76ERS [02/01/2027 - 02:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=028d70c04683ddf083788ffdc7cfef47ca53f451
-
-#EXTINF:-1 tvg-id="AV162" tvg-logo="" group-title="BASKETBALL",AV 162 - BASKETBALL - NBA - HOUSTON ROCKETS-DALLAS MAVERICKS [02/01/2027 - 02:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=028d70c04683ddf083788ffdc7cfef47ca53f451
-
-#EXTINF:-1 tvg-id="AV162" tvg-logo="" group-title="BASKETBALL",AV 162 - BASKETBALL - NBA - UTAH JAZZ-BOSTON CELTICS [02/01/2027 - 03:30 CET]
-http://127.0.0.1:6878/ace/getstream?id=028d70c04683ddf083788ffdc7cfef47ca53f451
-
-#EXTINF:-1 tvg-id="AV162" tvg-logo="" group-title="BASKETBALL",AV 162 - BASKETBALL - NBA - CHARLOTTE HORNETS-CLEVELAND CAVALIERS [02/01/2027 - 19:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=028d70c04683ddf083788ffdc7cfef47ca53f451
-
-#EXTINF:-1 tvg-id="AV162" tvg-logo="" group-title="BASKETBALL",AV 162 - BASKETBALL - NBA - DENVER NUGGETS-NEW YORK KNICKS [02/01/2027 - 23:00 CET]
-http://127.0.0.1:6878/ace/getstream?id=028d70c04683ddf083788ffdc7cfef47ca53f451
+#EXTINF:-1 tvg-id="AV162" tvg-logo="" group-title="VACIO",AV162 
+http://127.0.0.1:6878/ace/getstream?id=2cc690214856030707a81f102e109cb768c06816
 
 #EXTINF:-1 tvg-id="AV163" tvg-logo="" group-title="VACIO",AV163 
 http://127.0.0.1:6878/ace/getstream?id=7ac4ac67c57882b0aef80a1b9d27c8ae1ca8ca00
